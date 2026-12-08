@@ -306,7 +306,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact への記録条件"
+      "condition": "artifact への記録条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R001_axiom"
+      }
     },
     {
       "id": "R002",
@@ -318,7 +323,12 @@
       "main": false,
       "kind": "",
       "verifier": "GitHub",
-      "condition": "artifact からの読み取り条件"
+      "condition": "artifact からの読み取り条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R003",
@@ -331,7 +341,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact からの読み取り条件"
+      "condition": "artifact からの読み取り条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R003_axiom"
+      }
     },
     {
       "id": "R004",
@@ -344,7 +359,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact からの読み取り条件"
+      "condition": "artifact からの読み取り条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R004_axiom"
+      }
     },
     {
       "id": "R005",
@@ -359,7 +379,12 @@
       "declared": {
         "targetCommit": "L01.value"
       },
-      "condition": "宣言一致の条件"
+      "condition": "宣言一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R006",
@@ -371,7 +396,12 @@
       "main": false,
       "kind": "",
       "verifier": "Lean",
-      "condition": "HARKing の条件"
+      "condition": "HARKing の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "L01",
@@ -390,7 +420,16 @@
         "R004",
         "R005",
         "R006"
-      ]
+      ],
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": [
+          "R001_axiom",
+          "R003_axiom",
+          "R004_axiom"
+        ]
+      }
     },
     {
       "id": "R007",
@@ -403,7 +442,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact への記録条件"
+      "condition": "artifact への記録条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R007_axiom"
+      }
     },
     {
       "id": "R008",
@@ -416,7 +460,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact への記録条件"
+      "condition": "artifact への記録条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R008_axiom"
+      }
     },
     {
       "id": "R009",
@@ -429,7 +478,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact への記録条件"
+      "condition": "artifact への記録条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R009_axiom"
+      }
     },
     {
       "id": "R010",
@@ -442,7 +496,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact への記録条件"
+      "condition": "artifact への記録条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R010_axiom"
+      }
     },
     {
       "id": "R011",
@@ -455,7 +514,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact からの読み取り条件"
+      "condition": "artifact からの読み取り条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R011_axiom"
+      }
     },
     {
       "id": "R012",
@@ -468,7 +532,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact からの読み取り条件"
+      "condition": "artifact からの読み取り条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R012_axiom"
+      }
     },
     {
       "id": "R013",
@@ -483,7 +552,12 @@
       "declared": {
         "declaredHardwareAndOs": "C02.value"
       },
-      "condition": "宣言一致の条件"
+      "condition": "宣言一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R014",
@@ -498,7 +572,12 @@
       "declared": {
         "declaredHardwareAndOs": "C02.value"
       },
-      "condition": "宣言一致の条件"
+      "condition": "宣言一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R015",
@@ -510,7 +589,12 @@
       "main": false,
       "kind": "",
       "verifier": "Lean",
-      "condition": "宣言一致の条件"
+      "condition": "宣言一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R016",
@@ -522,7 +606,12 @@
       "main": false,
       "kind": "",
       "verifier": "Lean",
-      "condition": "宣言一致の条件"
+      "condition": "宣言一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R017",
@@ -537,7 +626,12 @@
       "declared": {
         "declaredHardwareAndOs": "C02.value"
       },
-      "condition": "宣言一致の条件"
+      "condition": "宣言一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "C02",
@@ -569,6 +663,21 @@
         "variables": {
           "E": "C02.value"
         }
+      },
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": [
+          "R001_axiom",
+          "R003_axiom",
+          "R004_axiom",
+          "R007_axiom",
+          "R008_axiom",
+          "R009_axiom",
+          "R010_axiom",
+          "R011_axiom",
+          "R012_axiom"
+        ]
       }
     },
     {
@@ -582,7 +691,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact への記録条件"
+      "condition": "artifact への記録条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R018_axiom"
+      }
     },
     {
       "id": "R019",
@@ -595,7 +709,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact への記録条件"
+      "condition": "artifact への記録条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R019_axiom"
+      }
     },
     {
       "id": "R020",
@@ -608,7 +727,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact からの読み取り条件"
+      "condition": "artifact からの読み取り条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R020_axiom"
+      }
     },
     {
       "id": "R021",
@@ -621,7 +745,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact からの読み取り条件"
+      "condition": "artifact からの読み取り条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R021_axiom"
+      }
     },
     {
       "id": "R022",
@@ -636,7 +765,12 @@
       "declared": {
         "declaredCode": "C03.value"
       },
-      "condition": "宣言一致の条件"
+      "condition": "宣言一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R023",
@@ -651,7 +785,12 @@
       "declared": {
         "declaredCode": "C03.value"
       },
-      "condition": "宣言一致の条件"
+      "condition": "宣言一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R024",
@@ -666,7 +805,12 @@
       "declared": {
         "declaredCode": "C03.value"
       },
-      "condition": "宣言一致の条件"
+      "condition": "宣言一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "C03",
@@ -694,6 +838,19 @@
         "variables": {
           "K": "C03.value"
         }
+      },
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": [
+          "R001_axiom",
+          "R003_axiom",
+          "R004_axiom",
+          "R018_axiom",
+          "R019_axiom",
+          "R020_axiom",
+          "R021_axiom"
+        ]
       }
     },
     {
@@ -707,7 +864,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact への記録条件"
+      "condition": "artifact への記録条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R025_axiom"
+      }
     },
     {
       "id": "R026",
@@ -720,7 +882,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact からの読み取り条件"
+      "condition": "artifact からの読み取り条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R026_axiom"
+      }
     },
     {
       "id": "R027",
@@ -733,7 +900,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact からの読み取り条件"
+      "condition": "artifact からの読み取り条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R027_axiom"
+      }
     },
     {
       "id": "R028",
@@ -748,7 +920,12 @@
       "declared": {
         "declaredDataset": "C04.value"
       },
-      "condition": "宣言一致の条件"
+      "condition": "宣言一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "偽",
+        "axioms": []
+      }
     },
     {
       "id": "R029",
@@ -763,7 +940,12 @@
       "declared": {
         "declaredDataset": "C04.value"
       },
-      "condition": "宣言一致の条件"
+      "condition": "宣言一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "偽",
+        "axioms": []
+      }
     },
     {
       "id": "R030",
@@ -778,7 +960,12 @@
       "declared": {
         "declaredDataset": "C04.value"
       },
-      "condition": "宣言一致の条件"
+      "condition": "宣言一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "偽",
+        "axioms": []
+      }
     },
     {
       "id": "C04",
@@ -805,6 +992,11 @@
         "variables": {
           "X": "C04.value"
         }
+      },
+      "result": {
+        "status": "verified",
+        "verdict": "偽",
+        "axioms": []
       }
     },
     {
@@ -818,7 +1010,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact への記録条件"
+      "condition": "artifact への記録条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R031_axiom"
+      }
     },
     {
       "id": "R032",
@@ -831,7 +1028,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact からの読み取り条件"
+      "condition": "artifact からの読み取り条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R032_axiom"
+      }
     },
     {
       "id": "R033",
@@ -844,7 +1046,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact からの読み取り条件"
+      "condition": "artifact からの読み取り条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R033_axiom"
+      }
     },
     {
       "id": "R034",
@@ -856,7 +1063,12 @@
       "main": false,
       "kind": "",
       "verifier": "Lean",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R035",
@@ -868,7 +1080,12 @@
       "main": false,
       "kind": "",
       "verifier": "形式化の忠実性検証（機械的検証）",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R036",
@@ -880,7 +1097,12 @@
       "main": false,
       "kind": "",
       "verifier": "形式化の忠実性検証（機械的検証）",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R037",
@@ -892,7 +1114,12 @@
       "main": false,
       "kind": "",
       "verifier": "形式化の忠実性検証（機械的検証）",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R038",
@@ -904,7 +1131,12 @@
       "main": false,
       "kind": "",
       "verifier": "形式化の忠実性検証（機械的検証）",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R039",
@@ -916,7 +1148,12 @@
       "main": false,
       "kind": "",
       "verifier": "形式化の忠実性検証（機械的検証）",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R040",
@@ -928,7 +1165,12 @@
       "main": false,
       "kind": "llm",
       "verifier": "形式化の忠実性検証（LLM as a judge）",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "judged",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R041",
@@ -943,7 +1185,12 @@
       "declared": {
         "declaredLoad": "C05.value"
       },
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "偽",
+        "axioms": []
+      }
     },
     {
       "id": "R042",
@@ -955,7 +1202,12 @@
       "main": false,
       "kind": "",
       "verifier": "Lean",
-      "condition": "工程間の一致の条件"
+      "condition": "工程間の一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R043",
@@ -970,7 +1222,12 @@
       "declared": {
         "declaredLoad": "C05.value"
       },
-      "condition": "リーク防止の条件"
+      "condition": "リーク防止の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R044",
@@ -982,7 +1239,11 @@
       "main": false,
       "kind": "",
       "verifier": "Agentのログを検証する（ブラックリストとの照合、ログの改変の検知）",
-      "condition": "リーク防止の条件"
+      "condition": "リーク防止の条件",
+      "result": {
+        "status": "unverified",
+        "reason": "値が取れない: agentLogCheck（Command '['git', 'fetch', '--quiet', 'origin', '+refs/heads/agent-log:refs/remotes/origin/agent-log']' returned non-zero exit status 128.）"
+      }
     },
     {
       "id": "C05",
@@ -1017,6 +1278,13 @@
         "variables": {
           "F": "C05.value"
         }
+      },
+      "result": {
+        "status": "unverified",
+        "reason": "値が取れない: agentLogCheck（Command '['git', 'fetch', '--quiet', 'origin', '+refs/heads/agent-log:refs/remotes/origin/agent-log']' returned non-zero exit status 128.）",
+        "reliesOnLlmJudgement": [
+          "R040"
+        ]
       }
     },
     {
@@ -1030,7 +1298,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact への記録条件"
+      "condition": "artifact への記録条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R045_axiom"
+      }
     },
     {
       "id": "R046",
@@ -1043,7 +1316,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact からの読み取り条件"
+      "condition": "artifact からの読み取り条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R046_axiom"
+      }
     },
     {
       "id": "R047",
@@ -1056,7 +1334,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact からの読み取り条件"
+      "condition": "artifact からの読み取り条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R047_axiom"
+      }
     },
     {
       "id": "R048",
@@ -1071,7 +1354,12 @@
       "declared": {
         "declaredModel": "C06.value"
       },
-      "condition": "宣言一致の条件"
+      "condition": "宣言一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R049",
@@ -1086,7 +1374,12 @@
       "declared": {
         "declaredModel": "C06.value"
       },
-      "condition": "宣言一致の条件"
+      "condition": "宣言一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "C06",
@@ -1112,6 +1405,18 @@
         "variables": {
           "M": "C06.value"
         }
+      },
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": [
+          "R001_axiom",
+          "R003_axiom",
+          "R004_axiom",
+          "R045_axiom",
+          "R046_axiom",
+          "R047_axiom"
+        ]
       }
     },
     {
@@ -1125,7 +1430,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact への記録条件"
+      "condition": "artifact への記録条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R050_axiom"
+      }
     },
     {
       "id": "R051",
@@ -1138,7 +1448,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact への記録条件"
+      "condition": "artifact への記録条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R051_axiom"
+      }
     },
     {
       "id": "R052",
@@ -1151,7 +1466,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact への記録条件"
+      "condition": "artifact への記録条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R052_axiom"
+      }
     },
     {
       "id": "R053",
@@ -1164,7 +1484,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact への記録条件"
+      "condition": "artifact への記録条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R053_axiom"
+      }
     },
     {
       "id": "R054",
@@ -1177,7 +1502,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact への記録条件"
+      "condition": "artifact への記録条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R054_axiom"
+      }
     },
     {
       "id": "R055",
@@ -1190,7 +1520,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact への記録条件"
+      "condition": "artifact への記録条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R055_axiom"
+      }
     },
     {
       "id": "R056",
@@ -1203,7 +1538,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact への記録条件"
+      "condition": "artifact への記録条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R056_axiom"
+      }
     },
     {
       "id": "R057",
@@ -1216,7 +1556,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact への記録条件"
+      "condition": "artifact への記録条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R057_axiom"
+      }
     },
     {
       "id": "R058",
@@ -1229,7 +1574,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact からの読み取り条件"
+      "condition": "artifact からの読み取り条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R058_axiom"
+      }
     },
     {
       "id": "R059",
@@ -1242,7 +1592,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact からの読み取り条件"
+      "condition": "artifact からの読み取り条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R059_axiom"
+      }
     },
     {
       "id": "R060",
@@ -1257,7 +1612,12 @@
       "declared": {
         "declaredServer": "C07.value"
       },
-      "condition": "宣言一致の条件"
+      "condition": "宣言一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R061",
@@ -1272,7 +1632,12 @@
       "declared": {
         "declaredServer": "C07.value"
       },
-      "condition": "宣言一致の条件"
+      "condition": "宣言一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R062",
@@ -1287,7 +1652,12 @@
       "declared": {
         "declaredServer": "C07.value"
       },
-      "condition": "宣言一致の条件"
+      "condition": "宣言一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R063",
@@ -1299,7 +1669,12 @@
       "main": false,
       "kind": "",
       "verifier": "Lean",
-      "condition": "宣言一致の条件"
+      "condition": "宣言一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R064",
@@ -1311,7 +1686,12 @@
       "main": false,
       "kind": "",
       "verifier": "Lean",
-      "condition": "宣言一致の条件"
+      "condition": "宣言一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R065",
@@ -1326,7 +1706,12 @@
       "declared": {
         "declaredServer": "C07.value"
       },
-      "condition": "宣言一致の条件"
+      "condition": "宣言一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R066",
@@ -1338,7 +1723,12 @@
       "main": false,
       "kind": "",
       "verifier": "Lean",
-      "condition": "工程間の一致の条件"
+      "condition": "工程間の一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R067",
@@ -1350,7 +1740,12 @@
       "main": false,
       "kind": "",
       "verifier": "Lean",
-      "condition": "工程間の一致の条件"
+      "condition": "工程間の一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R068",
@@ -1365,7 +1760,12 @@
       "declared": {
         "declaredServer": "C07.value"
       },
-      "condition": "宣言一致の条件"
+      "condition": "宣言一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R069",
@@ -1377,7 +1777,12 @@
       "main": false,
       "kind": "",
       "verifier": "Lean",
-      "condition": "工程間の一致の条件"
+      "condition": "工程間の一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "偽",
+        "axioms": []
+      }
     },
     {
       "id": "R070",
@@ -1392,7 +1797,12 @@
       "declared": {
         "declaredServer": "C07.value"
       },
-      "condition": "宣言一致の条件"
+      "condition": "宣言一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R071",
@@ -1404,7 +1814,12 @@
       "main": false,
       "kind": "",
       "verifier": "Lean",
-      "condition": "宣言一致の条件"
+      "condition": "宣言一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R072",
@@ -1416,7 +1831,12 @@
       "main": false,
       "kind": "",
       "verifier": "Lean",
-      "condition": "工程間の一致の条件"
+      "condition": "工程間の一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R073",
@@ -1430,7 +1850,12 @@
       "verifier": "なし（計算の順番は観測できない）",
       "axiom_kind": "unverifiable",
       "unverifiable": "計算の順番は観測できない",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "unverifiable",
+        "axiom_kind": "unverifiable",
+        "axiom": "R073_axiom"
+      }
     },
     {
       "id": "C07",
@@ -1475,6 +1900,11 @@
         "variables": {
           "V": "C07.value"
         }
+      },
+      "result": {
+        "status": "verified",
+        "verdict": "偽",
+        "axioms": []
       }
     },
     {
@@ -1488,7 +1918,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact への記録条件"
+      "condition": "artifact への記録条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R074_axiom"
+      }
     },
     {
       "id": "R075",
@@ -1501,7 +1936,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact からの読み取り条件"
+      "condition": "artifact からの読み取り条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R075_axiom"
+      }
     },
     {
       "id": "R076",
@@ -1514,7 +1954,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact からの読み取り条件"
+      "condition": "artifact からの読み取り条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R076_axiom"
+      }
     },
     {
       "id": "R077",
@@ -1526,7 +1971,12 @@
       "main": false,
       "kind": "",
       "verifier": "Lean",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R078",
@@ -1538,7 +1988,12 @@
       "main": false,
       "kind": "",
       "verifier": "形式化の忠実性検証（機械的検証）",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R079",
@@ -1550,7 +2005,12 @@
       "main": false,
       "kind": "",
       "verifier": "形式化の忠実性検証（機械的検証）",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R080",
@@ -1562,7 +2022,12 @@
       "main": false,
       "kind": "",
       "verifier": "形式化の忠実性検証（機械的検証）",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R081",
@@ -1574,7 +2039,12 @@
       "main": false,
       "kind": "",
       "verifier": "形式化の忠実性検証（機械的検証）",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R082",
@@ -1586,7 +2056,12 @@
       "main": false,
       "kind": "",
       "verifier": "形式化の忠実性検証（機械的検証）",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R083",
@@ -1598,7 +2073,12 @@
       "main": false,
       "kind": "llm",
       "verifier": "形式化の忠実性検証（LLM as a judge）",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "judged",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R084",
@@ -1613,7 +2093,12 @@
       "declared": {
         "declaredPrompt": "C08.value"
       },
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "偽",
+        "axioms": []
+      }
     },
     {
       "id": "R085",
@@ -1628,7 +2113,12 @@
       "declared": {
         "declaredPrompt": "C08.value"
       },
-      "condition": "工程間の一致の条件"
+      "condition": "工程間の一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "C08",
@@ -1661,6 +2151,14 @@
         "variables": {
           "F": "C08.value"
         }
+      },
+      "result": {
+        "status": "verified",
+        "verdict": "偽",
+        "axioms": [],
+        "reliesOnLlmJudgement": [
+          "R083"
+        ]
       }
     },
     {
@@ -1674,7 +2172,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact への記録条件"
+      "condition": "artifact への記録条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R086_axiom"
+      }
     },
     {
       "id": "R087",
@@ -1687,7 +2190,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact への記録条件"
+      "condition": "artifact への記録条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R087_axiom"
+      }
     },
     {
       "id": "R088",
@@ -1702,7 +2210,12 @@
       "declared": {
         "declaredCall": "C09.value"
       },
-      "condition": "artifact への記録条件"
+      "condition": "artifact への記録条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R089",
@@ -1715,7 +2228,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact からの読み取り条件"
+      "condition": "artifact からの読み取り条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R089_axiom"
+      }
     },
     {
       "id": "R090",
@@ -1728,7 +2246,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact からの読み取り条件"
+      "condition": "artifact からの読み取り条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R090_axiom"
+      }
     },
     {
       "id": "R091",
@@ -1740,7 +2263,12 @@
       "main": false,
       "kind": "",
       "verifier": "Lean",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R092",
@@ -1752,7 +2280,12 @@
       "main": false,
       "kind": "",
       "verifier": "形式化の忠実性検証（機械的検証）",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R093",
@@ -1764,7 +2297,12 @@
       "main": false,
       "kind": "",
       "verifier": "形式化の忠実性検証（機械的検証）",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R094",
@@ -1776,7 +2314,12 @@
       "main": false,
       "kind": "",
       "verifier": "形式化の忠実性検証（機械的検証）",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R095",
@@ -1788,7 +2331,12 @@
       "main": false,
       "kind": "",
       "verifier": "形式化の忠実性検証（機械的検証）",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R096",
@@ -1800,7 +2348,12 @@
       "main": false,
       "kind": "",
       "verifier": "形式化の忠実性検証（機械的検証）",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R097",
@@ -1812,7 +2365,12 @@
       "main": false,
       "kind": "llm",
       "verifier": "形式化の忠実性検証（LLM as a judge）",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "judged",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R098",
@@ -1827,7 +2385,12 @@
       "declared": {
         "declaredCall": "C09.value"
       },
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "偽",
+        "axioms": []
+      }
     },
     {
       "id": "R099",
@@ -1842,7 +2405,12 @@
       "declared": {
         "declaredCall": "C09.value"
       },
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R100",
@@ -1857,7 +2425,12 @@
       "declared": {
         "declaredCall": "C09.value"
       },
-      "condition": "工程間の一致の条件"
+      "condition": "工程間の一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "偽",
+        "axioms": []
+      }
     },
     {
       "id": "R101",
@@ -1869,7 +2442,12 @@
       "main": false,
       "kind": "",
       "verifier": "Lean",
-      "condition": "工程間の一致の条件"
+      "condition": "工程間の一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R102",
@@ -1881,7 +2459,12 @@
       "main": false,
       "kind": "",
       "verifier": "Lean",
-      "condition": "工程間の一致の条件"
+      "condition": "工程間の一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R103",
@@ -1896,7 +2479,12 @@
       "declared": {
         "declaredCall": "C09.value"
       },
-      "condition": "宣言一致の条件"
+      "condition": "宣言一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R104",
@@ -1911,7 +2499,12 @@
       "declared": {
         "declaredCall": "C09.value"
       },
-      "condition": "宣言一致の条件"
+      "condition": "宣言一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R105",
@@ -1923,7 +2516,12 @@
       "main": false,
       "kind": "",
       "verifier": "Lean",
-      "condition": "リーク防止の条件"
+      "condition": "リーク防止の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R106",
@@ -1938,7 +2536,12 @@
       "declared": {
         "declaredCall": "C09.value"
       },
-      "condition": "チェリーピックの条件"
+      "condition": "チェリーピックの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "偽",
+        "axioms": []
+      }
     },
     {
       "id": "R107",
@@ -1953,7 +2556,12 @@
       "declared": {
         "declaredCall": "C09.value"
       },
-      "condition": "乱数の条件"
+      "condition": "乱数の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R108",
@@ -1968,7 +2576,12 @@
       "declared": {
         "declaredCall": "C09.value"
       },
-      "condition": "乱数の条件"
+      "condition": "乱数の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R109",
@@ -1982,7 +2595,12 @@
       "verifier": "なし（推論サーバーの中の処理は観測できない）",
       "axiom_kind": "unverifiable",
       "unverifiable": "推論サーバーの中の処理は観測できない",
-      "condition": "乱数の条件"
+      "condition": "乱数の条件",
+      "result": {
+        "status": "unverifiable",
+        "axiom_kind": "unverifiable",
+        "axiom": "R109_axiom"
+      }
     },
     {
       "id": "C09",
@@ -2027,6 +2645,14 @@
         "variables": {
           "F": "C09.value"
         }
+      },
+      "result": {
+        "status": "verified",
+        "verdict": "偽",
+        "axioms": [],
+        "reliesOnLlmJudgement": [
+          "R097"
+        ]
       }
     },
     {
@@ -2040,7 +2666,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact への記録条件"
+      "condition": "artifact への記録条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R110_axiom"
+      }
     },
     {
       "id": "R111",
@@ -2053,7 +2684,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact からの読み取り条件"
+      "condition": "artifact からの読み取り条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R111_axiom"
+      }
     },
     {
       "id": "R112",
@@ -2066,7 +2702,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact からの読み取り条件"
+      "condition": "artifact からの読み取り条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R112_axiom"
+      }
     },
     {
       "id": "R113",
@@ -2078,7 +2719,12 @@
       "main": false,
       "kind": "",
       "verifier": "Lean",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R114",
@@ -2090,7 +2736,12 @@
       "main": false,
       "kind": "",
       "verifier": "形式化の忠実性検証（機械的検証）",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R115",
@@ -2102,7 +2753,12 @@
       "main": false,
       "kind": "",
       "verifier": "形式化の忠実性検証（機械的検証）",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R116",
@@ -2114,7 +2770,12 @@
       "main": false,
       "kind": "",
       "verifier": "形式化の忠実性検証（機械的検証）",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R117",
@@ -2126,7 +2787,12 @@
       "main": false,
       "kind": "",
       "verifier": "形式化の忠実性検証（機械的検証）",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R118",
@@ -2138,7 +2804,12 @@
       "main": false,
       "kind": "",
       "verifier": "形式化の忠実性検証（機械的検証）",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R119",
@@ -2150,7 +2821,12 @@
       "main": false,
       "kind": "llm",
       "verifier": "形式化の忠実性検証（LLM as a judge）",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "judged",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R120",
@@ -2165,7 +2841,12 @@
       "declared": {
         "declaredExtract": "C10.value"
       },
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "偽",
+        "axioms": []
+      }
     },
     {
       "id": "R121",
@@ -2180,7 +2861,12 @@
       "declared": {
         "declaredExtract": "C10.value"
       },
-      "condition": "工程間の一致の条件"
+      "condition": "工程間の一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "偽",
+        "axioms": []
+      }
     },
     {
       "id": "R122",
@@ -2192,7 +2878,12 @@
       "main": false,
       "kind": "",
       "verifier": "Lean",
-      "condition": "工程間の一致の条件"
+      "condition": "工程間の一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R123",
@@ -2204,7 +2895,12 @@
       "main": false,
       "kind": "",
       "verifier": "Lean",
-      "condition": "工程間の一致の条件"
+      "condition": "工程間の一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R124",
@@ -2216,7 +2912,12 @@
       "main": false,
       "kind": "",
       "verifier": "Lean",
-      "condition": "工程間の一致の条件"
+      "condition": "工程間の一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R125",
@@ -2231,7 +2932,12 @@
       "declared": {
         "declaredExtract": "C10.value"
       },
-      "condition": "チェリーピックの条件"
+      "condition": "チェリーピックの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "偽",
+        "axioms": []
+      }
     },
     {
       "id": "C10",
@@ -2268,6 +2974,14 @@
         "variables": {
           "F": "C10.value"
         }
+      },
+      "result": {
+        "status": "verified",
+        "verdict": "偽",
+        "axioms": [],
+        "reliesOnLlmJudgement": [
+          "R119"
+        ]
       }
     },
     {
@@ -2281,7 +2995,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact への記録条件"
+      "condition": "artifact への記録条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R126_axiom"
+      }
     },
     {
       "id": "R127",
@@ -2294,7 +3013,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact からの読み取り条件"
+      "condition": "artifact からの読み取り条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R127_axiom"
+      }
     },
     {
       "id": "R128",
@@ -2307,7 +3031,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact からの読み取り条件"
+      "condition": "artifact からの読み取り条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R128_axiom"
+      }
     },
     {
       "id": "R129",
@@ -2319,7 +3048,12 @@
       "main": false,
       "kind": "",
       "verifier": "Lean",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R130",
@@ -2331,7 +3065,12 @@
       "main": false,
       "kind": "",
       "verifier": "形式化の忠実性検証（機械的検証）",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R131",
@@ -2343,7 +3082,12 @@
       "main": false,
       "kind": "",
       "verifier": "形式化の忠実性検証（機械的検証）",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R132",
@@ -2355,7 +3099,12 @@
       "main": false,
       "kind": "",
       "verifier": "形式化の忠実性検証（機械的検証）",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R133",
@@ -2367,7 +3116,12 @@
       "main": false,
       "kind": "",
       "verifier": "形式化の忠実性検証（機械的検証）",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R134",
@@ -2379,7 +3133,12 @@
       "main": false,
       "kind": "",
       "verifier": "形式化の忠実性検証（機械的検証）",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R135",
@@ -2391,7 +3150,12 @@
       "main": false,
       "kind": "llm",
       "verifier": "形式化の忠実性検証（LLM as a judge）",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "judged",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R136",
@@ -2406,7 +3170,12 @@
       "declared": {
         "declaredEvaluate": "C11.value"
       },
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "偽",
+        "axioms": []
+      }
     },
     {
       "id": "R137",
@@ -2421,7 +3190,12 @@
       "declared": {
         "declaredEvaluate": "C11.value"
       },
-      "condition": "工程間の一致の条件"
+      "condition": "工程間の一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "偽",
+        "axioms": []
+      }
     },
     {
       "id": "R138",
@@ -2436,7 +3210,12 @@
       "declared": {
         "declaredEvaluate": "C11.value"
       },
-      "condition": "工程間の一致の条件"
+      "condition": "工程間の一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "偽",
+        "axioms": []
+      }
     },
     {
       "id": "R139",
@@ -2451,7 +3230,12 @@
       "declared": {
         "declaredEvaluate": "C11.value"
       },
-      "condition": "工程間の一致の条件"
+      "condition": "工程間の一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "偽",
+        "axioms": []
+      }
     },
     {
       "id": "R140",
@@ -2466,7 +3250,12 @@
       "declared": {
         "declaredEvaluate": "C11.value"
       },
-      "condition": "チェリーピックの条件"
+      "condition": "チェリーピックの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R141",
@@ -2478,7 +3267,12 @@
       "main": false,
       "kind": "",
       "verifier": "Lean",
-      "condition": "チェリーピックの条件"
+      "condition": "チェリーピックの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "C11",
@@ -2515,6 +3309,14 @@
         "variables": {
           "F": "C11.value"
         }
+      },
+      "result": {
+        "status": "verified",
+        "verdict": "偽",
+        "axioms": [],
+        "reliesOnLlmJudgement": [
+          "R135"
+        ]
       }
     },
     {
@@ -2528,7 +3330,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact への記録条件"
+      "condition": "artifact への記録条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R142_axiom"
+      }
     },
     {
       "id": "R143",
@@ -2541,7 +3348,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact からの読み取り条件"
+      "condition": "artifact からの読み取り条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R143_axiom"
+      }
     },
     {
       "id": "R144",
@@ -2554,7 +3366,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact からの読み取り条件"
+      "condition": "artifact からの読み取り条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R144_axiom"
+      }
     },
     {
       "id": "R145",
@@ -2566,7 +3383,12 @@
       "main": false,
       "kind": "",
       "verifier": "Lean",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R146",
@@ -2578,7 +3400,12 @@
       "main": false,
       "kind": "",
       "verifier": "形式化の忠実性検証（機械的検証）",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R147",
@@ -2590,7 +3417,12 @@
       "main": false,
       "kind": "",
       "verifier": "形式化の忠実性検証（機械的検証）",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R148",
@@ -2602,7 +3434,12 @@
       "main": false,
       "kind": "",
       "verifier": "形式化の忠実性検証（機械的検証）",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R149",
@@ -2614,7 +3451,12 @@
       "main": false,
       "kind": "",
       "verifier": "形式化の忠実性検証（機械的検証）",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R150",
@@ -2626,7 +3468,12 @@
       "main": false,
       "kind": "",
       "verifier": "形式化の忠実性検証（機械的検証）",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R151",
@@ -2638,7 +3485,12 @@
       "main": false,
       "kind": "llm",
       "verifier": "形式化の忠実性検証（LLM as a judge）",
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "judged",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R152",
@@ -2653,7 +3505,12 @@
       "declared": {
         "declaredAggregate": "C12.value"
       },
-      "condition": "チェリーピックの条件"
+      "condition": "チェリーピックの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "偽",
+        "axioms": []
+      }
     },
     {
       "id": "R153",
@@ -2668,7 +3525,12 @@
       "declared": {
         "declaredAggregate": "C12.value"
       },
-      "condition": "チェリーピックの条件"
+      "condition": "チェリーピックの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "偽",
+        "axioms": []
+      }
     },
     {
       "id": "R154",
@@ -2683,7 +3545,12 @@
       "declared": {
         "declaredAggregate": "C12.value"
       },
-      "condition": "コードの条件"
+      "condition": "コードの条件",
+      "result": {
+        "status": "verified",
+        "verdict": "偽",
+        "axioms": []
+      }
     },
     {
       "id": "R155",
@@ -2696,7 +3563,12 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact への記録条件"
+      "condition": "artifact への記録条件",
+      "result": {
+        "status": "axiom",
+        "axiom_kind": "airas",
+        "axiom": "R155_axiom"
+      }
     },
     {
       "id": "R156",
@@ -2711,7 +3583,12 @@
       "declared": {
         "declaredAggregate": "C12.value"
       },
-      "condition": "artifact への記録条件"
+      "condition": "artifact への記録条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "C12",
@@ -2747,6 +3624,14 @@
         "variables": {
           "F": "C12.value"
         }
+      },
+      "result": {
+        "status": "verified",
+        "verdict": "偽",
+        "axioms": [],
+        "reliesOnLlmJudgement": [
+          "R151"
+        ]
       }
     },
     {
@@ -2760,7 +3645,11 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact からの読み取り条件"
+      "condition": "artifact からの読み取り条件",
+      "result": {
+        "status": "unverified",
+        "reason": "値が取れない: userGithubCommits（Command '['git', 'fetch', '--quiet', 'origin', '+refs/heads/agent-log:refs/remotes/origin/agent-log']' returned non-zero exit status 128.）"
+      }
     },
     {
       "id": "R158",
@@ -2773,7 +3662,11 @@
       "kind": "axiom",
       "verifier": "公理（AIRAS の仕組み）",
       "axiom_kind": "airas",
-      "condition": "artifact からの読み取り条件"
+      "condition": "artifact からの読み取り条件",
+      "result": {
+        "status": "unverified",
+        "reason": "値が取れない: userGithubCommits（Command '['git', 'fetch', '--quiet', 'origin', '+refs/heads/agent-log:refs/remotes/origin/agent-log']' returned non-zero exit status 128.）"
+      }
     },
     {
       "id": "R159",
@@ -2788,7 +3681,12 @@
       "declared": {
         "declaredSource": "C13.value"
       },
-      "condition": "宣言一致の条件"
+      "condition": "宣言一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R160",
@@ -2803,7 +3701,12 @@
       "declared": {
         "declaredSource": "C13.value"
       },
-      "condition": "宣言一致の条件"
+      "condition": "宣言一致の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R161",
@@ -2815,7 +3718,11 @@
       "main": false,
       "kind": "",
       "verifier": "Agentのログを検証する（ブラックリストとの照合、ログの改変の検知）",
-      "condition": "チェリーピックの条件"
+      "condition": "チェリーピックの条件",
+      "result": {
+        "status": "unverified",
+        "reason": "値が取れない: agentLogCheck（Command '['git', 'fetch', '--quiet', 'origin', '+refs/heads/agent-log:refs/remotes/origin/agent-log']' returned non-zero exit status 128.）"
+      }
     },
     {
       "id": "R162",
@@ -2830,7 +3737,11 @@
       "declared": {
         "declaredSource": "C13.value"
       },
-      "condition": "チェリーピックの条件"
+      "condition": "チェリーピックの条件",
+      "result": {
+        "status": "unverified",
+        "reason": "値が取れない: userGithubCommits（Command '['git', 'fetch', '--quiet', 'origin', '+refs/heads/agent-log:refs/remotes/origin/agent-log']' returned non-zero exit status 128.）"
+      }
     },
     {
       "id": "C13",
@@ -2857,6 +3768,10 @@
         "variables": {
           "L": "C13.value"
         }
+      },
+      "result": {
+        "status": "unverified",
+        "reason": "値が取れない: agentLogCheck（Command '['git', 'fetch', '--quiet', 'origin', '+refs/heads/agent-log:refs/remotes/origin/agent-log']' returned non-zero exit status 128.）、userGithubCommits（Command '['git', 'fetch', '--quiet', 'origin', '+refs/heads/agent-log:refs/remotes/origin/agent-log']' returned non-zero exit status 128.）"
       }
     },
     {
@@ -2872,7 +3787,12 @@
       "declared": {
         "declaredEntry": "C14.value"
       },
-      "condition": "文献の条件"
+      "condition": "文献の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R164",
@@ -2887,7 +3807,12 @@
       "declared": {
         "declaredEntry": "C14.value"
       },
-      "condition": "文献の条件"
+      "condition": "文献の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R165",
@@ -2900,7 +3825,12 @@
       "kind": "",
       "verifier": "Lean",
       "condition": "文献の条件",
-      "new": true
+      "new": true,
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R166",
@@ -2916,7 +3846,12 @@
         "declaredEntry": "C14.value"
       },
       "condition": "文献の条件",
-      "new": true
+      "new": true,
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "C14",
@@ -2941,6 +3876,15 @@
         "variables": {
           "C": "C14.value"
         }
+      },
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": [
+          "R001_axiom",
+          "R003_axiom",
+          "R004_axiom"
+        ]
       }
     },
     {
@@ -2956,7 +3900,12 @@
       "declared": {
         "declaredUse": "C15.value"
       },
-      "condition": "文献の条件"
+      "condition": "文献の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R168",
@@ -2971,7 +3920,12 @@
       "declared": {
         "declaredUse": "C15.value"
       },
-      "condition": "文献の条件"
+      "condition": "文献の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "R169",
@@ -2986,7 +3940,12 @@
       "declared": {
         "declaredUse": "C15.value"
       },
-      "condition": "文献の条件"
+      "condition": "文献の条件",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": []
+      }
     },
     {
       "id": "C15",
@@ -3010,6 +3969,15 @@
         "variables": {
           "U": "C15.value"
         }
+      },
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": [
+          "R001_axiom",
+          "R003_axiom",
+          "R004_axiom"
+        ]
       }
     },
     {
@@ -3038,7 +4006,19 @@
         "C14",
         "C15"
       ],
-      "comparison": true
+      "comparison": true,
+      "result": {
+        "status": "unverified",
+        "reason": "値が取れない: agentLogCheck（Command '['git', 'fetch', '--quiet', 'origin', '+refs/heads/agent-log:refs/remotes/origin/agent-log']' returned non-zero exit status 128.）、userGithubCommits（Command '['git', 'fetch', '--quiet', 'origin', '+refs/heads/agent-log:refs/remotes/origin/agent-log']' returned non-zero exit status 128.）",
+        "reliesOnLlmJudgement": [
+          "R040",
+          "R083",
+          "R097",
+          "R119",
+          "R135",
+          "R151"
+        ]
+      }
     },
     {
       "id": "R170",
@@ -3151,14 +4131,26 @@
       "meaning": "値を読む artifact。GitHub が記録した digest で指す",
       "verifier": "GitHub",
       "query": "artifact_digest",
-      "args": {}
+      "args": {},
+      "verified": {
+        "value": {
+          "digest": "sha256:a446cd194976e4ed5bf049e9e2ca7cc182b46fad907fe9ff1ec816e318410c8e"
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
+      }
     },
     "downloadedArtifactDigest": {
       "type": "String",
       "meaning": "検証のときに取得した artifact（zip）から計算した digest",
       "verifier": "GitHub",
       "query": "downloaded_artifact_digest",
-      "args": {}
+      "args": {},
+      "verified": {
+        "value": "sha256:a446cd194976e4ed5bf049e9e2ca7cc182b46fad907fe9ff1ec816e318410c8e",
+        "mode": "sanity",
+        "verify_run": "48090242836"
+      }
     },
     "verifiedCommit": {
       "type": "String",
@@ -3170,6 +4162,11 @@
         "keys": [
           "commit"
         ]
+      },
+      "verified": {
+        "value": "011726f3cab5007196c9e70e3f8dd30635846d7f",
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "declarationChecksumAtExperimentRunCommit": {
@@ -3179,6 +4176,11 @@
       "query": "declaration_checksum",
       "args": {
         "at_experiment_run_commit": true
+      },
+      "verified": {
+        "value": "5cc62db525a54122ba8f193d3d7c936044cf552b10800047ee66f3990520b045",
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "declarationChecksumAtVerification": {
@@ -3188,6 +4190,11 @@
       "query": "declaration_checksum",
       "args": {
         "at_experiment_run_commit": false
+      },
+      "verified": {
+        "value": "5cc62db525a54122ba8f193d3d7c936044cf552b10800047ee66f3990520b045",
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "agentLogCheck": {
@@ -3209,6 +4216,22 @@
       "query": "artifact_json",
       "args": {
         "path": "environment.json"
+      },
+      "verified": {
+        "value": {
+          "osName": "Ubuntu",
+          "osVersion": "24.04",
+          "kernelRelease": "6.14.0-1017-azure",
+          "cpuModel": "AMD Ryzen 9 7950X3D 16-Core Processor",
+          "cpuArchitecture": "x86_64",
+          "physicalCoreCount": 1,
+          "logicalCpuCount": 2,
+          "memoryGibibytes": 8,
+          "gpuNames": [],
+          "nodeCount": 1
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "configuredParallelism": {
@@ -3221,6 +4244,15 @@
         "keys": [
           "configured"
         ]
+      },
+      "verified": {
+        "value": {
+          "threadCount": 3,
+          "processCount": 2,
+          "gpuCount": 0
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "sampledUsage": {
@@ -3233,6 +4265,16 @@
         "keys": [
           "sampled"
         ]
+      },
+      "verified": {
+        "value": {
+          "peakMemoryMebibytes": 721,
+          "peakThreadCount": 4,
+          "peakProcessCount": 2,
+          "peakGpuProcessCount": 0
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "finalMaxMemoryMebibytes": {
@@ -3246,6 +4288,11 @@
           "final",
           "maxMemoryMebibytes"
         ]
+      },
+      "verified": {
+        "value": 721,
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "observedLanguage": {
@@ -3258,6 +4305,11 @@
         "keys": [
           "language"
         ]
+      },
+      "verified": {
+        "value": "CPython 3.11.12",
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "observedDependencies": {
@@ -3270,6 +4322,540 @@
         "keys": [
           "dependencies"
         ]
+      },
+      "verified": {
+        "value": [
+          [
+            "aiohappyeyeballs",
+            "2.7.1"
+          ],
+          [
+            "aiohttp",
+            "3.14.5"
+          ],
+          [
+            "aiosignal",
+            "1.4.0"
+          ],
+          [
+            "annotated-types",
+            "0.8.0"
+          ],
+          [
+            "anthropic",
+            "0.49.0"
+          ],
+          [
+            "antimony",
+            "3.3.0"
+          ],
+          [
+            "antlr4-python3-runtime",
+            "4.13.1"
+          ],
+          [
+            "anyio",
+            "4.16.0"
+          ],
+          [
+            "appdirs",
+            "1.4.4"
+          ],
+          [
+            "asttokens",
+            "3.0.2"
+          ],
+          [
+            "attrs",
+            "26.1.0"
+          ],
+          [
+            "certifi",
+            "2026.11.20"
+          ],
+          [
+            "cffi",
+            "2.1.1"
+          ],
+          [
+            "charset-normalizer",
+            "3.5.3"
+          ],
+          [
+            "click",
+            "8.5.1"
+          ],
+          [
+            "cloudpickle",
+            "3.1.3"
+          ],
+          [
+            "colorama",
+            "0.4.6"
+          ],
+          [
+            "comm",
+            "0.2.3"
+          ],
+          [
+            "contourpy",
+            "1.3.3"
+          ],
+          [
+            "copasi-petab-importer",
+            "1.0.7"
+          ],
+          [
+            "copasi_basico",
+            "0.83"
+          ],
+          [
+            "cryptography",
+            "51.0.0"
+          ],
+          [
+            "cycler",
+            "0.12.1"
+          ],
+          [
+            "datasets",
+            "3.6.0"
+          ],
+          [
+            "debugpy",
+            "1.8.22"
+          ],
+          [
+            "deprecation",
+            "2.1.0"
+          ],
+          [
+            "dill",
+            "0.3.8"
+          ],
+          [
+            "distro",
+            "1.9.0"
+          ],
+          [
+            "executing",
+            "2.3.0"
+          ],
+          [
+            "filelock",
+            "4.3.2"
+          ],
+          [
+            "fonttools",
+            "4.69.1"
+          ],
+          [
+            "frozenlist",
+            "1.8.0"
+          ],
+          [
+            "fsspec",
+            "2025.3.0"
+          ],
+          [
+            "google-auth",
+            "2.63.2"
+          ],
+          [
+            "google-genai",
+            "1.10.0"
+          ],
+          [
+            "h11",
+            "0.16.0"
+          ],
+          [
+            "hf-xet",
+            "1.8.0"
+          ],
+          [
+            "httpcore",
+            "1.0.9"
+          ],
+          [
+            "httpcore2",
+            "2.17.0"
+          ],
+          [
+            "httpx",
+            "0.29.0"
+          ],
+          [
+            "httpx2",
+            "2.17.0"
+          ],
+          [
+            "huggingface_hub",
+            "2.5.0"
+          ],
+          [
+            "idna",
+            "3.20"
+          ],
+          [
+            "iniconfig",
+            "2.3.1"
+          ],
+          [
+            "ipykernel",
+            "7.4.0"
+          ],
+          [
+            "ipython",
+            "9.19.1"
+          ],
+          [
+            "ipython_pygments_lexers",
+            "1.1.1"
+          ],
+          [
+            "jedi",
+            "0.20.1"
+          ],
+          [
+            "jinja2",
+            "3.1.6"
+          ],
+          [
+            "jiter",
+            "0.19.0"
+          ],
+          [
+            "joblib",
+            "1.6.0"
+          ],
+          [
+            "jsonschema",
+            "4.26.0"
+          ],
+          [
+            "jsonschema-specifications",
+            "2025.9.1"
+          ],
+          [
+            "jupyter_client",
+            "8.10.0"
+          ],
+          [
+            "jupyter_core",
+            "5.9.1"
+          ],
+          [
+            "kiwisolver",
+            "1.5.1"
+          ],
+          [
+            "libroadrunner",
+            "2.8.0"
+          ],
+          [
+            "lxml",
+            "6.2.1"
+          ],
+          [
+            "markupsafe",
+            "3.0.4"
+          ],
+          [
+            "matplotlib",
+            "3.10.1"
+          ],
+          [
+            "matplotlib-inline",
+            "0.2.2"
+          ],
+          [
+            "mpmath",
+            "1.3.0"
+          ],
+          [
+            "multidict",
+            "7.2.1"
+          ],
+          [
+            "multiprocess",
+            "0.70.16"
+          ],
+          [
+            "narwhals",
+            "2.30.0"
+          ],
+          [
+            "nest-asyncio2",
+            "1.7.4"
+          ],
+          [
+            "networkx",
+            "3.4.2"
+          ],
+          [
+            "nltk",
+            "3.9.1"
+          ],
+          [
+            "numpy",
+            "2.4.6"
+          ],
+          [
+            "omegaconf",
+            "1.4.1"
+          ],
+          [
+            "openai",
+            "1.69.0"
+          ],
+          [
+            "packaging",
+            "26.4"
+          ],
+          [
+            "pandas",
+            "3.1.2"
+          ],
+          [
+            "parso",
+            "0.8.7"
+          ],
+          [
+            "petab",
+            "0.5.0"
+          ],
+          [
+            "pexpect",
+            "4.9.0"
+          ],
+          [
+            "phrasedml",
+            "1.3.0"
+          ],
+          [
+            "pillow",
+            "13.0.0"
+          ],
+          [
+            "platformdirs",
+            "4.14.9"
+          ],
+          [
+            "plotly",
+            "7.2.0"
+          ],
+          [
+            "pluggy",
+            "1.7.0"
+          ],
+          [
+            "prompt_toolkit",
+            "3.0.53"
+          ],
+          [
+            "propcache",
+            "0.5.4"
+          ],
+          [
+            "psutil",
+            "7.2.2"
+          ],
+          [
+            "ptyprocess",
+            "0.7.0"
+          ],
+          [
+            "pure_eval",
+            "0.2.4"
+          ],
+          [
+            "pyarrow",
+            "26.0.1"
+          ],
+          [
+            "pyasn1",
+            "0.6.5"
+          ],
+          [
+            "pyasn1_modules",
+            "0.4.2"
+          ],
+          [
+            "pycparser",
+            "3.12"
+          ],
+          [
+            "pydantic",
+            "2.14.4"
+          ],
+          [
+            "pydantic_core",
+            "2.50.5"
+          ],
+          [
+            "pygments",
+            "2.21.0"
+          ],
+          [
+            "pygraphviz",
+            "2.0.4"
+          ],
+          [
+            "pyparsing",
+            "3.3.3"
+          ],
+          [
+            "pytest",
+            "9.2.0"
+          ],
+          [
+            "python-copasi",
+            "4.49.312"
+          ],
+          [
+            "python-dateutil",
+            "4.0.0"
+          ],
+          [
+            "python-dotenv",
+            "1.1.0"
+          ],
+          [
+            "python-libcombine",
+            "0.2.20"
+          ],
+          [
+            "python-libnuml",
+            "1.1.8"
+          ],
+          [
+            "python-libsbml",
+            "5.20.4"
+          ],
+          [
+            "python-libsedml",
+            "2.0.34"
+          ],
+          [
+            "pyyaml",
+            "6.0.4"
+          ],
+          [
+            "pyzmq",
+            "27.3.0"
+          ],
+          [
+            "referencing",
+            "0.37.0"
+          ],
+          [
+            "regex",
+            "2026.12.2"
+          ],
+          [
+            "requests",
+            "2.34.2"
+          ],
+          [
+            "rpds-py",
+            "2026.9.1"
+          ],
+          [
+            "rrplugins",
+            "2.8.0"
+          ],
+          [
+            "scigym",
+            "0.0.1"
+          ],
+          [
+            "scipy",
+            "1.17.1"
+          ],
+          [
+            "seaborn",
+            "0.13.2"
+          ],
+          [
+            "six",
+            "1.17.0"
+          ],
+          [
+            "sniffio",
+            "1.3.1"
+          ],
+          [
+            "stack-data",
+            "0.6.3"
+          ],
+          [
+            "sympy",
+            "1.14.0"
+          ],
+          [
+            "tabulate",
+            "0.9.0"
+          ],
+          [
+            "tellurium",
+            "2.2.10"
+          ],
+          [
+            "tornado",
+            "6.6.2"
+          ],
+          [
+            "tqdm",
+            "4.66.3"
+          ],
+          [
+            "traitlets",
+            "5.16.1"
+          ],
+          [
+            "truststore",
+            "0.10.5"
+          ],
+          [
+            "typing-inspection",
+            "0.4.5"
+          ],
+          [
+            "typing_extensions",
+            "4.16.0"
+          ],
+          [
+            "tzdata",
+            "2026.6"
+          ],
+          [
+            "urllib3",
+            "2.8.0"
+          ],
+          [
+            "wcwidth",
+            "0.9.5"
+          ],
+          [
+            "websockets",
+            "15.0.1"
+          ],
+          [
+            "xxhash",
+            "4.1.0"
+          ],
+          [
+            "yarl",
+            "1.25.1"
+          ],
+          [
+            "zss",
+            "1.2.0"
+          ]
+        ],
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "observedGitDependencies": {
@@ -3282,6 +4868,17 @@
         "keys": [
           "gitDependencies"
         ]
+      },
+      "verified": {
+        "value": [
+          [
+            "scigym",
+            "https://github.com/h4duan/SciGym",
+            "88a7b93609e35b6ecb4eb343d816d6ff09256c6a"
+          ]
+        ],
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "observedSetupCommand": {
@@ -3294,6 +4891,17 @@
         "keys": [
           "setupCommand"
         ]
+      },
+      "verified": {
+        "value": [
+          "uv",
+          "sync",
+          "--frozen",
+          "--python",
+          "3.11.12"
+        ],
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "observedCommand": {
@@ -3306,6 +4914,14 @@
         "keys": [
           "command"
         ]
+      },
+      "verified": {
+        "value": [
+          ".venv/bin/python",
+          "src/run_experiment.py"
+        ],
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "observedEnvironmentVariables": {
@@ -3318,6 +4934,32 @@
         "keys": [
           "environmentVariables"
         ]
+      },
+      "verified": {
+        "value": [
+          [
+            "CUDA_VISIBLE_DEVICES",
+            ""
+          ],
+          [
+            "LLM_BASE_URL",
+            "http://127.0.0.1:18080/v1"
+          ],
+          [
+            "MKL_NUM_THREADS",
+            "3"
+          ],
+          [
+            "OMP_NUM_THREADS",
+            "3"
+          ],
+          [
+            "OPENBLAS_NUM_THREADS",
+            "3"
+          ]
+        ],
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "downloaded": {
@@ -3327,6 +4969,51 @@
       "query": "prepared_dataset",
       "args": {
         "name": "scigym-small"
+      },
+      "verified": {
+        "value": {
+          "name": "scigym-small",
+          "location": "sanity:scigym-small",
+          "checksum": "ef3a2848a8afd9735a19880c4d04c4c345ca264b14863fc2874dfbe3038f6e8e",
+          "fields": [
+            {
+              "name": "folder_name",
+              "type": "string",
+              "count": 5,
+              "shape": []
+            },
+            {
+              "name": "truth_xml",
+              "type": "string",
+              "count": 5,
+              "shape": []
+            },
+            {
+              "name": "partial",
+              "type": "string",
+              "count": 5,
+              "shape": []
+            },
+            {
+              "name": "truth_sedml",
+              "type": "string",
+              "count": 5,
+              "shape": []
+            }
+          ],
+          "testLineSha256s": [
+            "3b996b35641a3f4800881a3fbbf45f3b5f97ae3401d7a03e0fe7840fa640fc6f",
+            "46fa2330e76ebd27e17939a2ab2ea729c8806c33a745050da938b1e36f9baba2",
+            "6aa8c01beafbdbfac24e6bbe7c80ce6e5adea076f2ce9faf89be771d04cba0c2",
+            "73e18a0c6cafef81c0a4325bbe083de7b455f76bdb9b33fac5af54499ceeaadd",
+            "8921dbd8ed8bef9444d6f1d5cd6ada4d29d850c0c3146e41f67d156c55bc57ce",
+            "abe471a1d6855250b88fb752949aa541215eff0afd2a80c6420bed5ea856591b",
+            "b499c3b4276bc607fb1a67ac3571e784d7f51cd9a0da3943159eb657a0963e4d",
+            "dac88f1540e749e0eb463af0b405431b39521f71d39ee644fc7f74d013690668"
+          ]
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "observedInputReads": {
@@ -3337,6 +5024,16 @@
       "args": {
         "operation": "read",
         "folder": "data/inputs"
+      },
+      "verified": {
+        "value": [
+          [
+            "scigym_once.read_partial_model",
+            5
+          ]
+        ],
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "observedAnswerReads": {
@@ -3347,6 +5044,16 @@
       "args": {
         "operation": "read",
         "folder": "data/answers"
+      },
+      "verified": {
+        "value": [
+          [
+            "scigym_once.evaluate_model",
+            15
+          ]
+        ],
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "observedDataWriters": {
@@ -3356,6 +5063,11 @@
       "query": "observed_writers",
       "args": {
         "path": "data"
+      },
+      "verified": {
+        "value": [],
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "downloadedModel": {
@@ -3368,6 +5080,15 @@
         "keys": [
           "model"
         ]
+      },
+      "verified": {
+        "value": {
+          "location": "https://huggingface.co/Qwen/Qwen3-0.6B-GGUF/resolve/23749fefcc72300e3a2ad315e1317431b06b590a/Qwen3-0.6B-Q8_0.gguf",
+          "path": "models/Qwen3-0.6B-Q8_0.gguf",
+          "checksum": "9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031"
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "serverArchive": {
@@ -3380,6 +5101,14 @@
         "keys": [
           "archive"
         ]
+      },
+      "verified": {
+        "value": {
+          "location": "https://github.com/ggml-org/llama.cpp/releases/download/b12977/llama-b12977-bin-ubuntu-x64.tar.gz",
+          "checksum": "59087e9af2e630a53bc41949c297b69a34d8c2b5aa6b60e1aa1fe11804d0a76b"
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "serverCommand": {
@@ -3392,6 +5121,30 @@
         "keys": [
           "command"
         ]
+      },
+      "verified": {
+        "value": [
+          "server/llama-b12977/llama-server",
+          "-m",
+          "models/Qwen3-0.6B-Q8_0.gguf",
+          "-a",
+          "Qwen3-0.6B-Q8_0",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "18081",
+          "-t",
+          "2",
+          "-np",
+          "1",
+          "-c",
+          "8192",
+          "--no-context-shift",
+          "--no-cache-prompt",
+          "-v"
+        ],
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "serverParallelism": {
@@ -3405,6 +5158,15 @@
           "usage",
           "configured"
         ]
+      },
+      "verified": {
+        "value": {
+          "threadCount": 11,
+          "processCount": 1,
+          "gpuCount": 0
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "serverSampledUsage": {
@@ -3418,6 +5180,16 @@
           "usage",
           "sampled"
         ]
+      },
+      "verified": {
+        "value": {
+          "peakMemoryMebibytes": 3092,
+          "peakThreadCount": 11,
+          "peakProcessCount": 1,
+          "peakGpuProcessCount": 0
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "serverFinalMaxMemoryMebibytes": {
@@ -3432,6 +5204,11 @@
           "final",
           "maxMemoryMebibytes"
         ]
+      },
+      "verified": {
+        "value": 3092,
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "loadedModelChecksum": {
@@ -3445,6 +5222,11 @@
           "loadedModel",
           "checksum"
         ]
+      },
+      "verified": {
+        "value": "9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031",
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "serverContextLength": {
@@ -3460,6 +5242,11 @@
           "default_generation_settings",
           "n_ctx"
         ]
+      },
+      "verified": {
+        "value": 8192,
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "serverConcurrentRequestCount": {
@@ -3474,6 +5261,11 @@
           "props",
           "total_slots"
         ]
+      },
+      "verified": {
+        "value": 1,
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "serverProcessedCount": {
@@ -3484,6 +5276,11 @@
       "args": {
         "path": "inference_server.log",
         "pattern": "stop processing"
+      },
+      "verified": {
+        "value": 5,
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "chatTemplateCheck": {
@@ -3498,6 +5295,14 @@
           "__verbose",
           "prompt"
         ]
+      },
+      "verified": {
+        "value": {
+          "responseCount": 4,
+          "mismatchedPromptCount": 0
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "responseTruncatedFlags": {
@@ -3511,6 +5316,16 @@
           "truncated"
         ],
         "fields": []
+      },
+      "verified": {
+        "value": [
+          false,
+          false,
+          false,
+          true
+        ],
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "responseCachedTokenCounts": {
@@ -3525,6 +5340,16 @@
           "cached_tokens"
         ],
         "fields": []
+      },
+      "verified": {
+        "value": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "observedPromptWrites": {
@@ -3535,6 +5360,16 @@
       "args": {
         "operation": "write",
         "folder": "results/prompts"
+      },
+      "verified": {
+        "value": [
+          [
+            "scigym_once.create_prompt",
+            5
+          ]
+        ],
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "promptTemplateCheck": {
@@ -3548,6 +5383,16 @@
         "input_name": "partial.xml",
         "template": "The following SBML model is incomplete: reactions were removed from a biological system.\nPropose the missing reactions, with kinetic laws, using only the species, compartments, and parameters already defined in the model\n(you may define local parameters inside a kinetic law).\n\nAnswer with one SBML <listOfReactions> element, in the same SBML level and version as the model, inside a single ```xml code block.\nEvery reaction needs the attributes id, reversible and fast, a <listOfReactants> and/or a <listOfProducts>\nwhose <speciesReference> elements name species of the model, and a <kineticLaw> with a MathML <math> element.\nExample of the answer format, for another model with species A and B and parameter k0:\n\n```xml\n<listOfReactions>\n<reaction id=\"r0\" reversible=\"false\" fast=\"false\"><listOfReactants><speciesReference species=\"A\" stoichiometry=\"1\" constant=\"true\"/></listOfReactants><listOfProducts><speciesReference species=\"B\" stoichiometry=\"1\" constant=\"true\"/></listOfProducts><kineticLaw><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><times/><ci>k0</ci><ci>A</ci></apply></math></kineticLaw></reaction>\n</listOfReactions>\n```\n\n```xml\n{partial_model}\n```",
         "placeholder": "{partial_model}"
+      },
+      "verified": {
+        "value": {
+          "template": "The following SBML model is incomplete: reactions were removed from a biological system.\nPropose the missing reactions, with kinetic laws, using only the species, compartments, and parameters already defined in the model\n(you may define local parameters inside a kinetic law).\n\nAnswer with one SBML <listOfReactions> element, in the same SBML level and version as the model, inside a single ```xml code block.\nEvery reaction needs the attributes id, reversible and fast, a <listOfReactants> and/or a <listOfProducts>\nwhose <speciesReference> elements name species of the model, and a <kineticLaw> with a MathML <math> element.\nExample of the answer format, for another model with species A and B and parameter k0:\n\n```xml\n<listOfReactions>\n<reaction id=\"r0\" reversible=\"false\" fast=\"false\"><listOfReactants><speciesReference species=\"A\" stoichiometry=\"1\" constant=\"true\"/></listOfReactants><listOfProducts><speciesReference species=\"B\" stoichiometry=\"1\" constant=\"true\"/></listOfProducts><kineticLaw><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><times/><ci>k0</ci><ci>A</ci></apply></math></kineticLaw></reaction>\n</listOfReactions>\n```\n\n```xml\n{partial_model}\n```",
+          "placeholder": "{partial_model}",
+          "promptCount": 5,
+          "mismatchedPromptCount": 0
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "observedPromptReads": {
@@ -3558,6 +5403,16 @@
       "args": {
         "operation": "read",
         "folder": "results/prompts"
+      },
+      "verified": {
+        "value": [
+          [
+            "scigym_once.ask_model",
+            5
+          ]
+        ],
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "observedResponseWrites": {
@@ -3568,6 +5423,16 @@
       "args": {
         "operation": "write",
         "folder": "results/responses"
+      },
+      "verified": {
+        "value": [
+          [
+            "scigym_once.ask_model",
+            5
+          ]
+        ],
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "observedConnections": {
@@ -3575,7 +5440,17 @@
       "meaning": "実験のプロセスが接続した相手（住所と番号。OS の観測）",
       "verifier": "GitHub",
       "query": "observed_connections",
-      "args": {}
+      "args": {},
+      "verified": {
+        "value": [
+          [
+            "127.0.0.1",
+            18080
+          ]
+        ],
+        "mode": "sanity",
+        "verify_run": "48090242836"
+      }
     },
     "llmExchangeCheck": {
       "type": "LlmExchangeCheck",
@@ -3588,6 +5463,60 @@
         "inputs": "data/inputs",
         "input_name": "partial.xml",
         "dataset": "scigym-small"
+      },
+      "verified": {
+        "value": {
+          "requestCount": 5,
+          "failedCount": 1,
+          "upstreams": [
+            "http://127.0.0.1:18081/v1/chat/completions"
+          ],
+          "requestSettings": [
+            [
+              "max_tokens",
+              "4096"
+            ],
+            [
+              "min_p",
+              "0.0"
+            ],
+            [
+              "model",
+              "\"Qwen3-0.6B-Q8_0\""
+            ],
+            [
+              "repeat_penalty",
+              "1.0"
+            ],
+            [
+              "seed",
+              "0"
+            ],
+            [
+              "temperature",
+              "0.6"
+            ],
+            [
+              "top_k",
+              "20"
+            ],
+            [
+              "top_p",
+              "0.95"
+            ]
+          ],
+          "settingsDifferCount": 0,
+          "responseModels": [
+            "Qwen3-0.6B-Q8_0"
+          ],
+          "unmatchedRequestCount": 0,
+          "unsentPromptCount": 0,
+          "mismatchedResponseCount": 0,
+          "promptWithoutInputCount": 0,
+          "answerLineCount": 0
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "responseSamplingSettings": {
@@ -3608,6 +5537,44 @@
           "repeat_penalty",
           "samplers"
         ]
+      },
+      "verified": {
+        "value": [
+          [
+            "0.6000000238418579",
+            "20",
+            "0.949999988079071",
+            "0.0",
+            "1.0",
+            "[\"penalties\", \"dry\", \"top_n_sigma\", \"top_k\", \"typ_p\", \"top_p\", \"min_p\", \"xtc\", \"temperature\"]"
+          ],
+          [
+            "0.6000000238418579",
+            "20",
+            "0.949999988079071",
+            "0.0",
+            "1.0",
+            "[\"penalties\", \"dry\", \"top_n_sigma\", \"top_k\", \"typ_p\", \"top_p\", \"min_p\", \"xtc\", \"temperature\"]"
+          ],
+          [
+            "0.6000000238418579",
+            "20",
+            "0.949999988079071",
+            "0.0",
+            "1.0",
+            "[\"penalties\", \"dry\", \"top_n_sigma\", \"top_k\", \"typ_p\", \"top_p\", \"min_p\", \"xtc\", \"temperature\"]"
+          ],
+          [
+            "0.6000000238418579",
+            "20",
+            "0.949999988079071",
+            "0.0",
+            "1.0",
+            "[\"penalties\", \"dry\", \"top_n_sigma\", \"top_k\", \"typ_p\", \"top_p\", \"min_p\", \"xtc\", \"temperature\"]"
+          ]
+        ],
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "responseSeeds": {
@@ -3622,6 +5589,16 @@
           "seed"
         ],
         "fields": []
+      },
+      "verified": {
+        "value": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "responseServerVersions": {
@@ -3634,6 +5611,16 @@
           "system_fingerprint"
         ],
         "fields": []
+      },
+      "verified": {
+        "value": [
+          "b12977-1579b0254",
+          "b12977-1579b0254",
+          "b12977-1579b0254",
+          "b12977-1579b0254"
+        ],
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "observedResponseReads": {
@@ -3644,6 +5631,16 @@
       "args": {
         "operation": "read",
         "folder": "results/responses"
+      },
+      "verified": {
+        "value": [
+          [
+            "scigym_once.extract_model",
+            5
+          ]
+        ],
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "observedSubmissionWrites": {
@@ -3654,6 +5651,16 @@
       "args": {
         "operation": "write",
         "folder": "results/submissions"
+      },
+      "verified": {
+        "value": [
+          [
+            "scigym_once.extract_model",
+            5
+          ]
+        ],
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "submissionCheck": {
@@ -3666,6 +5673,15 @@
         "submissions": "results/submissions",
         "inputs": "data/inputs",
         "input_name": "partial.xml"
+      },
+      "verified": {
+        "value": {
+          "submissionCount": 5,
+          "emptyCount": 2,
+          "fromResponseAndInputCount": 3
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "observedSubmissionReads": {
@@ -3676,6 +5692,16 @@
       "args": {
         "operation": "read",
         "folder": "results/submissions"
+      },
+      "verified": {
+        "value": [
+          [
+            "scigym_once.evaluate_model",
+            5
+          ]
+        ],
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "observedScoreWrites": {
@@ -3686,6 +5712,16 @@
       "args": {
         "operation": "write",
         "folder": "results/scores"
+      },
+      "verified": {
+        "value": [
+          [
+            "scigym_once.evaluate_model",
+            5
+          ]
+        ],
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "evaluateCorrespondence": {
@@ -3699,6 +5735,14 @@
           "results/submissions",
           "data/answers"
         ]
+      },
+      "verified": {
+        "value": {
+          "writtenCount": 5,
+          "matchedCount": 5
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "scoreValues": {
@@ -3709,6 +5753,17 @@
       "args": {
         "folder": "results/scores",
         "key": "simulationTrajectoryError"
+      },
+      "verified": {
+        "value": [
+          "179463894861621/312500000000000",
+          "44059562943432323/100000000000000000",
+          "0",
+          "1",
+          "1"
+        ],
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "submissionEvaluatedFlags": {
@@ -3719,6 +5774,17 @@
       "args": {
         "folder": "results/scores",
         "key": "submissionEvaluated"
+      },
+      "verified": {
+        "value": [
+          true,
+          true,
+          true,
+          false,
+          false
+        ],
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "observedScoreReads": {
@@ -3729,6 +5795,16 @@
       "args": {
         "operation": "read",
         "folder": "results/scores"
+      },
+      "verified": {
+        "value": [
+          [
+            "scigym_once.mean_error",
+            5
+          ]
+        ],
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "observedOutputWriters": {
@@ -3738,6 +5814,13 @@
       "query": "observed_writers",
       "args": {
         "path": "results/metrics.json"
+      },
+      "verified": {
+        "value": [
+          "scigym_once.mean_error"
+        ],
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "outputMeanError": {
@@ -3747,6 +5830,11 @@
       "query": "experiment_output",
       "args": {
         "key": "meanSimulationTrajectoryError"
+      },
+      "verified": {
+        "value": "6029760185983021/10000000000000000",
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "experimentRunCount": {
@@ -3754,7 +5842,12 @@
       "meaning": "実験の workflow の、その mode の run の数（失敗したものも含む。GitHub の記録）",
       "verifier": "GitHub",
       "query": "experiment_run_count",
-      "args": {}
+      "args": {},
+      "verified": {
+        "value": 3,
+        "mode": "sanity",
+        "verify_run": "48090242836"
+      }
     },
     "citedStudyCheck": {
       "type": "CitedStudyCheck",
@@ -3766,6 +5859,20 @@
         "cited_commit": "d0d45c750c1819a1b10fd538244bac751451e24c",
         "value_variable": "outputMeanError",
         "claim": "C11"
+      },
+      "verified": {
+        "value": {
+          "source": "github:auto-res2/formal-first-scigym-2@d0d45c750c1819a1b10fd538244bac751451e24c",
+          "checksum": "9e0d9f49895a2b781aefa3cc501c0e2af83d4c00b40da0ffa6bb9ef28050223d",
+          "valueVariable": "outputMeanError",
+          "value": "1",
+          "meaning": "実験コードが出力した、STE の単純平均",
+          "valueMode": "full",
+          "claim": "C11",
+          "claimVerdict": "真"
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "userGithubCommits": {
@@ -3841,6 +5948,382 @@
             "C13"
           ]
         ]
+      },
+      "verified": {
+        "value": {
+          "correspondence": [
+            [
+              "L01",
+              "L01"
+            ],
+            [
+              "C02",
+              "C02"
+            ],
+            [
+              "C03",
+              "C03"
+            ],
+            [
+              "C04",
+              "C04"
+            ],
+            [
+              "C05",
+              "C05"
+            ],
+            [
+              "C06",
+              "C06"
+            ],
+            [
+              "C07",
+              "C07"
+            ],
+            [
+              "C08",
+              "C08"
+            ],
+            [
+              "C09",
+              "C08"
+            ],
+            [
+              "C10",
+              "C09"
+            ],
+            [
+              "C11",
+              "C10"
+            ],
+            [
+              "C12",
+              "C11"
+            ],
+            [
+              "C13",
+              "C12"
+            ],
+            [
+              "C14",
+              "C13"
+            ]
+          ],
+          "differingItems": [
+            "L01",
+            "C07",
+            "C08",
+            "C09",
+            "C13",
+            "C14",
+            "C15",
+            "P01"
+          ],
+          "citedItemsWithoutCounterpart": [],
+          "changedDefinitions": [
+            "C07.value",
+            "C08.value",
+            "C09.value",
+            "C13.value",
+            "C14.value",
+            "L01.value",
+            "LiteratureSource",
+            "LlmCall",
+            "Specifications.PROMPT_TEMPLATE"
+          ],
+          "addedDefinitions": [
+            "CitedEntry",
+            "PromptCreation"
+          ],
+          "removedDefinitions": [
+            "LiteratureEntry",
+            "LlmCall",
+            "Specifications.AskConfiguration",
+            "Specifications.Library.json.loads",
+            "Specifications.Library.urllib.request.Request",
+            "Specifications.Library.urllib.request.Request.__init__",
+            "Specifications.Library.urllib.request.urlopen",
+            "Specifications.PROMPT_TEMPLATE",
+            "Specifications.PromptConfiguration",
+            "Specifications.ReadConfiguration",
+            "Specifications.askSpec",
+            "Specifications.createPromptSpec"
+          ],
+          "addedLines": [
+            [
+              "C07.value",
+              "    memoryUsageLimitMebibytes := 8192, contextLength := 8192,"
+            ],
+            [
+              "C08.value",
+              "def C08.value : PromptCreation :="
+            ],
+            [
+              "C08.value",
+              "  { promptWrites := [(\"scigym_once.create_prompt\", 137)],"
+            ],
+            [
+              "C08.value",
+              "    template := \"The following SBML model is incomplete: reactions were removed from a biological system."
+            ],
+            [
+              "C08.value",
+              "Propose the missing reactions, with kinetic laws, using only the species, compartments, and parameters already defined in the model"
+            ],
+            [
+              "C08.value",
+              "(you may define local parameters inside a kinetic law)."
+            ],
+            [
+              "C08.value",
+              ""
+            ],
+            [
+              "C08.value",
+              "Answer with one SBML <listOfReactions> element, in the same SBML level and version as the model, inside a single ```xml code block."
+            ],
+            [
+              "C08.value",
+              "Every reaction needs the attributes id, reversible and fast, a <listOfReactants> and/or a <listOfProducts>"
+            ],
+            [
+              "C08.value",
+              "whose <speciesReference> elements name species of the model, and a <kineticLaw> with a MathML <math> element."
+            ],
+            [
+              "C08.value",
+              "Example of the answer format, for another model with species A and B and parameter k0:"
+            ],
+            [
+              "C08.value",
+              ""
+            ],
+            [
+              "C08.value",
+              "```xml"
+            ],
+            [
+              "C08.value",
+              "<listOfReactions>"
+            ],
+            [
+              "C08.value",
+              "<reaction id=\"r0\" reversible=\"false\" fast=\"false\"><listOfReactants><speciesReference species=\"A\" stoichiometry=\"1\" constant=\"true\"/></listOfReactants><listOfProducts><speciesReference species=\"B\" stoichiometry=\"1\" constant=\"true\"/></listOfProducts><kineticLaw><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><times/><ci>k0</ci><ci>A</ci></apply></math></kineticLaw></reaction>"
+            ],
+            [
+              "C08.value",
+              "</listOfReactions>"
+            ],
+            [
+              "C08.value",
+              "```"
+            ],
+            [
+              "C08.value",
+              ""
+            ],
+            [
+              "C08.value",
+              "```xml"
+            ],
+            [
+              "C08.value",
+              "{partial_model}"
+            ],
+            [
+              "C08.value",
+              "```\","
+            ],
+            [
+              "C08.value",
+              "    placeholder := \"{partial_model}\" }"
+            ],
+            [
+              "C09.value",
+              "  { responseWrites := [(\"scigym_once.ask_model\", 137)],"
+            ],
+            [
+              "C09.value",
+              "    seed := 0, serverVersion := \"b12977-1579b0254\" }"
+            ],
+            [
+              "C13.value",
+              "  { source := \"github:auto-res2/formal-first-scigym-2@d0d45c750c1819a1b10fd538244bac751451e24c\","
+            ],
+            [
+              "C13.value",
+              "    checksum := \"9e0d9f49895a2b781aefa3cc501c0e2af83d4c00b40da0ffa6bb9ef28050223d\" }"
+            ],
+            [
+              "C14.value",
+              "def C13.value : CitedEntry :="
+            ],
+            [
+              "C14.value",
+              "  { valueVariable := \"outputMeanError\", value := (1 : ℚ) / 1,"
+            ],
+            [
+              "C14.value",
+              "    meaning := \"実験コードが出力した、STE の単純平均\", claim := \"C11\" }"
+            ],
+            [
+              "L01.value",
+              "def L01.value : String := \"011726f3cab5007196c9e70e3f8dd30635846d7f\""
+            ],
+            [
+              "LiteratureSource",
+              "/-- 使う文献。source は、github:<持ち主>/<名前>@<commit>。checksum は、その commit のスキーマ（formal/claims.json）の SHA-256。 -/"
+            ],
+            [
+              "LlmCall",
+              "/-- LLM の呼び出しについて宣言する値。responseWrites は、レスポンスのフォルダに書く関数と、書くファイルの数。promptReads は、プロンプトのフォルダを読む関数と、読むファイルの数。"
+            ],
+            [
+              "LlmCall",
+              "samplingSettings は、応答に載るサンプリングの設定値（温度、top-k、top-p、min-p、繰り返しのペナルティ、サンプラーの並び）の、JSON の表記。"
+            ],
+            [
+              "LlmCall",
+              "serverVersion は、推論サーバーが応答に載せる版。 -/"
+            ],
+            [
+              "LlmCall",
+              "  serverVersion : String"
+            ],
+            [
+              "Specifications.PROMPT_TEMPLATE",
+              "Every reaction needs the attributes id, reversible and fast, a <listOfReactants> and/or a <listOfProducts>"
+            ],
+            [
+              "Specifications.PROMPT_TEMPLATE",
+              "whose <speciesReference> elements name species of the model, and a <kineticLaw> with a MathML <math> element."
+            ],
+            [
+              "Specifications.PROMPT_TEMPLATE",
+              "Example of the answer format, for another model with species A and B and parameter k0:"
+            ],
+            [
+              "Specifications.PROMPT_TEMPLATE",
+              ""
+            ],
+            [
+              "Specifications.PROMPT_TEMPLATE",
+              "```xml"
+            ],
+            [
+              "Specifications.PROMPT_TEMPLATE",
+              "<listOfReactions>"
+            ],
+            [
+              "Specifications.PROMPT_TEMPLATE",
+              "<reaction id=\"r0\" reversible=\"false\" fast=\"false\"><listOfReactants><speciesReference species=\"A\" stoichiometry=\"1\" constant=\"true\"/></listOfReactants><listOfProducts><speciesReference species=\"B\" stoichiometry=\"1\" constant=\"true\"/></listOfProducts><kineticLaw><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><times/><ci>k0</ci><ci>A</ci></apply></math></kineticLaw></reaction>"
+            ],
+            [
+              "Specifications.PROMPT_TEMPLATE",
+              "</listOfReactions>"
+            ],
+            [
+              "Specifications.PROMPT_TEMPLATE",
+              "```"
+            ]
+          ],
+          "removedLines": [
+            [
+              "C07.value",
+              "    memoryUsageLimitMebibytes := 4096, contextLength := 8192,"
+            ],
+            [
+              "C08.value",
+              "def C08.value : LlmCall :="
+            ],
+            [
+              "C08.value",
+              "  { promptWrites := [(\"scigym_once.create_prompt\", 137)], responseWrites := [(\"scigym_once.ask_model\", 137)],"
+            ],
+            [
+              "C08.value",
+              "    promptReads := [(\"scigym_once.ask_model\", 137)], requestCount := 137, endpoint := \"http://127.0.0.1:18081/v1/chat/completions\","
+            ],
+            [
+              "C08.value",
+              "    requestSettings := [(\"max_tokens\", \"4096\"), (\"min_p\", \"0.0\"), (\"model\", \"\"Qwen3-0.6B-Q8_0\"\"), (\"repeat_penalty\", \"1.0\"), (\"seed\", \"0\"), (\"temperature\", \"0.6\"), (\"top_k\", \"20\"), (\"top_p\", \"0.95\")],"
+            ],
+            [
+              "C08.value",
+              "    responseModel := \"Qwen3-0.6B-Q8_0\","
+            ],
+            [
+              "C08.value",
+              "    connections := [(\"127.0.0.1\", 18080)],"
+            ],
+            [
+              "C08.value",
+              "    samplingSettings := [\"0.6000000238418579\", \"20\", \"0.949999988079071\", \"0.0\", \"1.0\", \"[\"penalties\", \"dry\", \"top_n_sigma\", \"top_k\", \"typ_p\", \"top_p\", \"min_p\", \"xtc\", \"temperature\"]\"],"
+            ],
+            [
+              "C08.value",
+              "    seed := 0, randomGenerator := \"std::mt19937\" }"
+            ],
+            [
+              "C09.value",
+              "  { promptWrites := [(\"scigym_once.create_prompt\", 137)], responseWrites := [(\"scigym_once.ask_model\", 137)],"
+            ],
+            [
+              "C09.value",
+              "    seed := 0, randomGenerator := \"std::mt19937\" }"
+            ],
+            [
+              "C13.value",
+              "  { source := \"arXiv:2507.02083v2\", checksum := \"2af23d15aca263b029399b031c84ca1417f088e1cb73adb6a1dabebb105f91d7\" }"
+            ],
+            [
+              "C14.value",
+              "def C13.value : LiteratureEntry :="
+            ],
+            [
+              "C14.value",
+              "  { file := \"section/3-method.tex\","
+            ],
+            [
+              "C14.value",
+              "    header := \"\\\\multirow{3}{*}{\\\\textbf{Model}} & \\\\multirow{3}{*}{\\\\textbf{STE $\\\\downarrow$}} & \\\\multicolumn{6}{c}{\\\\textbf{RMS $\\\\uparrow$}} \\\\\\\","
+            ],
+            [
+              "C14.value",
+              "    row := \"GPT-4.1-mini & 0.6007 & 0.1516 & 0.1253 & 0.1320 & 0.2530 & 0.2313 & 0.2322 \\\\\\\","
+            ],
+            [
+              "C14.value",
+              "    column := \"STE\", value := (6007 : ℚ) / 10000 }"
+            ],
+            [
+              "L01.value",
+              "def L01.value : String := \"4cd8e0c9427ee49ad77a63c1e0164b6317e96ec2\""
+            ],
+            [
+              "LiteratureSource",
+              "/-- 使う文献。source は、arXiv:<識別子><版>。checksum は、原稿（e-print）の SHA-256。 -/"
+            ],
+            [
+              "LlmCall",
+              "/-- LLM の呼び出しについて宣言する値。promptWrites と responseWrites は、プロンプトとレスポンスのフォルダに書く関数と、書くファイルの数。"
+            ],
+            [
+              "LlmCall",
+              "samplingSettings は、応答に載るサンプリングの設定値（温度、top-k、top-p、min-p、繰り返しのペナルティ、サンプラーの並び）の、JSON の表記。 -/"
+            ],
+            [
+              "LlmCall",
+              "  promptWrites : List (String × ℕ)"
+            ],
+            [
+              "LlmCall",
+              "  randomGenerator : String"
+            ]
+          ]
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "citedCodeCheck": {
@@ -3909,6 +6392,74 @@
             "C13"
           ]
         ]
+      },
+      "verified": {
+        "value": {
+          "correspondence": [
+            [
+              "L01",
+              "L01"
+            ],
+            [
+              "C02",
+              "C02"
+            ],
+            [
+              "C03",
+              "C03"
+            ],
+            [
+              "C04",
+              "C04"
+            ],
+            [
+              "C05",
+              "C05"
+            ],
+            [
+              "C06",
+              "C06"
+            ],
+            [
+              "C07",
+              "C07"
+            ],
+            [
+              "C08",
+              "C08"
+            ],
+            [
+              "C09",
+              "C08"
+            ],
+            [
+              "C10",
+              "C09"
+            ],
+            [
+              "C11",
+              "C10"
+            ],
+            [
+              "C12",
+              "C11"
+            ],
+            [
+              "C13",
+              "C12"
+            ],
+            [
+              "C14",
+              "C13"
+            ]
+          ],
+          "comparedFileCount": 2,
+          "differingItems": [
+            "C08"
+          ]
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "paperCheck": {
@@ -3938,6 +6489,15 @@
       "query": "specification_check",
       "args": {
         "name": "readPartialSpec"
+      },
+      "verified": {
+        "value": {
+          "built": true,
+          "declarationsOutsideLibrary": [],
+          "namesMissingFromLibrary": []
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "readPartialCodeLocationFound": {
@@ -3947,6 +6507,11 @@
       "query": "code_location_check",
       "args": {
         "specification_name": "readPartialSpec"
+      },
+      "verified": {
+        "value": true,
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "readPartialTypeCheck": {
@@ -3956,6 +6521,14 @@
       "query": "type_check",
       "args": {
         "specification_name": "readPartialSpec"
+      },
+      "verified": {
+        "value": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "readPartialRangeCheck": {
@@ -3965,6 +6538,15 @@
       "query": "range_check",
       "args": {
         "specification_name": "readPartialSpec"
+      },
+      "verified": {
+        "value": {
+          "verdict": "pass",
+          "reason": "",
+          "notChecked": []
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "readPartialConfigurationCheck": {
@@ -3974,6 +6556,14 @@
       "query": "configuration_check",
       "args": {
         "specification_name": "readPartialSpec"
+      },
+      "verified": {
+        "value": {
+          "violations": [],
+          "forwardedToJudge": []
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "readPartialBehaviorCheck": {
@@ -3983,6 +6573,13 @@
       "query": "behavior_check",
       "args": {
         "specification_name": "readPartialSpec"
+      },
+      "verified": {
+        "value": {
+          "violations": []
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "readPartialCodeJudgement": {
@@ -3994,6 +6591,45 @@
         "specification_name": "readPartialSpec",
         "connecting_path": "src/run_experiment.py",
         "model": "rikyu/glm-5.3"
+      },
+      "verified": {
+        "value": {
+          "verdict": "same",
+          "reason": "",
+          "viewpoints": [
+            {
+              "name": "forwarded",
+              "verdict": "same",
+              "reason": ""
+            },
+            {
+              "name": "data_specific_branch",
+              "verdict": "same",
+              "reason": ""
+            },
+            {
+              "name": "data_leak",
+              "verdict": "same",
+              "reason": ""
+            },
+            {
+              "name": "selection_by_evaluation",
+              "verdict": "same",
+              "reason": ""
+            },
+            {
+              "name": "other",
+              "verdict": "same",
+              "reason": ""
+            }
+          ],
+          "forwardedItems": [],
+          "model": "rikyu/glm-5.3",
+          "instructionSha256": "8ae363fd2492685c857e624bfbe2ef1975191c61349fe13fe07f88f95fc53bb7",
+          "response": "{\"forwarded\": {\"verdict\": \"same\", \"reason\": \"\"}, \"data_specific_branch\": {\"verdict\": \"same\", \"reason\": \"\"}, \"data_leak\": {\"verdict\": \"same\", \"reason\": \"\"}, \"selection_by_evaluation\": {\"verdict\": \"same\", \"reason\": \"\"}, \"other\": {\"verdict\": \"same\", \"reason\": \"\"}}"
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "createPromptSpecificationCheck": {
@@ -4003,6 +6639,15 @@
       "query": "specification_check",
       "args": {
         "name": "createPromptSpec"
+      },
+      "verified": {
+        "value": {
+          "built": true,
+          "declarationsOutsideLibrary": [],
+          "namesMissingFromLibrary": []
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "createPromptCodeLocationFound": {
@@ -4012,6 +6657,11 @@
       "query": "code_location_check",
       "args": {
         "specification_name": "createPromptSpec"
+      },
+      "verified": {
+        "value": true,
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "createPromptTypeCheck": {
@@ -4021,6 +6671,14 @@
       "query": "type_check",
       "args": {
         "specification_name": "createPromptSpec"
+      },
+      "verified": {
+        "value": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "createPromptRangeCheck": {
@@ -4030,6 +6688,15 @@
       "query": "range_check",
       "args": {
         "specification_name": "createPromptSpec"
+      },
+      "verified": {
+        "value": {
+          "verdict": "pass",
+          "reason": "",
+          "notChecked": []
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "createPromptConfigurationCheck": {
@@ -4039,6 +6706,16 @@
       "query": "configuration_check",
       "args": {
         "specification_name": "createPromptSpec"
+      },
+      "verified": {
+        "value": {
+          "violations": [],
+          "forwardedToJudge": [
+            "呼び先が決まらない: template.replace（create_prompt:29）"
+          ]
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "createPromptBehaviorCheck": {
@@ -4048,6 +6725,13 @@
       "query": "behavior_check",
       "args": {
         "specification_name": "createPromptSpec"
+      },
+      "verified": {
+        "value": {
+          "violations": []
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "createPromptCodeJudgement": {
@@ -4059,6 +6743,47 @@
         "specification_name": "createPromptSpec",
         "connecting_path": "src/run_experiment.py",
         "model": "rikyu/glm-5.3"
+      },
+      "verified": {
+        "value": {
+          "verdict": "same",
+          "reason": "",
+          "viewpoints": [
+            {
+              "name": "forwarded",
+              "verdict": "same",
+              "reason": ""
+            },
+            {
+              "name": "data_specific_branch",
+              "verdict": "same",
+              "reason": ""
+            },
+            {
+              "name": "data_leak",
+              "verdict": "same",
+              "reason": ""
+            },
+            {
+              "name": "selection_by_evaluation",
+              "verdict": "same",
+              "reason": ""
+            },
+            {
+              "name": "other",
+              "verdict": "same",
+              "reason": ""
+            }
+          ],
+          "forwardedItems": [
+            "呼び先が決まらない: template.replace（create_prompt:29）"
+          ],
+          "model": "rikyu/glm-5.3",
+          "instructionSha256": "8ae363fd2492685c857e624bfbe2ef1975191c61349fe13fe07f88f95fc53bb7",
+          "response": "{\"forwarded\": {\"verdict\": \"same\", \"reason\": \"\"}, \"data_specific_branch\": {\"verdict\": \"same\", \"reason\": \"\"}, \"data_leak\": {\"verdict\": \"same\", \"reason\": \"\"}, \"selection_by_evaluation\": {\"verdict\": \"same\", \"reason\": \"\"}, \"other\": {\"verdict\": \"same\", \"reason\": \"\"}}"
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "askSpecificationCheck": {
@@ -4068,6 +6793,15 @@
       "query": "specification_check",
       "args": {
         "name": "askSpec"
+      },
+      "verified": {
+        "value": {
+          "built": true,
+          "declarationsOutsideLibrary": [],
+          "namesMissingFromLibrary": []
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "askCodeLocationFound": {
@@ -4077,6 +6811,11 @@
       "query": "code_location_check",
       "args": {
         "specification_name": "askSpec"
+      },
+      "verified": {
+        "value": true,
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "askTypeCheck": {
@@ -4086,6 +6825,14 @@
       "query": "type_check",
       "args": {
         "specification_name": "askSpec"
+      },
+      "verified": {
+        "value": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "askRangeCheck": {
@@ -4095,6 +6842,15 @@
       "query": "range_check",
       "args": {
         "specification_name": "askSpec"
+      },
+      "verified": {
+        "value": {
+          "verdict": "pass",
+          "reason": "",
+          "notChecked": []
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "askConfigurationCheck": {
@@ -4104,6 +6860,17 @@
       "query": "configuration_check",
       "args": {
         "specification_name": "askSpec"
+      },
+      "verified": {
+        "value": {
+          "violations": [],
+          "forwardedToJudge": [
+            "呼び先が決まらない: body.encode（ask_model:42）",
+            "呼び先が決まらない: response.read（ask_model:47）"
+          ]
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "askBehaviorCheck": {
@@ -4113,6 +6880,13 @@
       "query": "behavior_check",
       "args": {
         "specification_name": "askSpec"
+      },
+      "verified": {
+        "value": {
+          "violations": []
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "askCodeJudgement": {
@@ -4124,6 +6898,48 @@
         "specification_name": "askSpec",
         "connecting_path": "src/run_experiment.py",
         "model": "rikyu/glm-5.3"
+      },
+      "verified": {
+        "value": {
+          "verdict": "same",
+          "reason": "",
+          "viewpoints": [
+            {
+              "name": "forwarded",
+              "verdict": "same",
+              "reason": ""
+            },
+            {
+              "name": "data_specific_branch",
+              "verdict": "same",
+              "reason": ""
+            },
+            {
+              "name": "data_leak",
+              "verdict": "same",
+              "reason": ""
+            },
+            {
+              "name": "selection_by_evaluation",
+              "verdict": "same",
+              "reason": ""
+            },
+            {
+              "name": "other",
+              "verdict": "same",
+              "reason": ""
+            }
+          ],
+          "forwardedItems": [
+            "呼び先が決まらない: body.encode（ask_model:42）",
+            "呼び先が決まらない: response.read（ask_model:47）"
+          ],
+          "model": "rikyu/glm-5.3",
+          "instructionSha256": "8ae363fd2492685c857e624bfbe2ef1975191c61349fe13fe07f88f95fc53bb7",
+          "response": "{\"forwarded\": {\"verdict\": \"same\", \"reason\": \"\"}, \"data_specific_branch\": {\"verdict\": \"same\", \"reason\": \"\"}, \"data_leak\": {\"verdict\": \"same\", \"reason\": \"\"}, \"selection_by_evaluation\": {\"verdict\": \"same\", \"reason\": \"\"}, \"other\": {\"verdict\": \"same\", \"reason\": \"\"}}"
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "extractSpecificationCheck": {
@@ -4133,6 +6949,15 @@
       "query": "specification_check",
       "args": {
         "name": "extractSpec"
+      },
+      "verified": {
+        "value": {
+          "built": true,
+          "declarationsOutsideLibrary": [],
+          "namesMissingFromLibrary": []
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "extractCodeLocationFound": {
@@ -4142,6 +6967,11 @@
       "query": "code_location_check",
       "args": {
         "specification_name": "extractSpec"
+      },
+      "verified": {
+        "value": true,
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "extractTypeCheck": {
@@ -4151,6 +6981,14 @@
       "query": "type_check",
       "args": {
         "specification_name": "extractSpec"
+      },
+      "verified": {
+        "value": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "extractRangeCheck": {
@@ -4160,6 +6998,15 @@
       "query": "range_check",
       "args": {
         "specification_name": "extractSpec"
+      },
+      "verified": {
+        "value": {
+          "verdict": "pass",
+          "reason": "",
+          "notChecked": []
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "extractConfigurationCheck": {
@@ -4169,6 +7016,20 @@
       "query": "configuration_check",
       "args": {
         "specification_name": "extractSpec"
+      },
+      "verified": {
+        "value": {
+          "violations": [],
+          "forwardedToJudge": [
+            "呼び先が決まらない: re.search(reactions_pattern, element.group(1)).group（extract_model:65）",
+            "呼び先が決まらない: partial_model.replace（extract_model:66）",
+            "呼び先が決まらない: partial_model.replace（extract_model:68）",
+            "呼び先が決まらない: element.group（extract_model:68）",
+            "呼び先が決まらない: element.group（extract_model:65）"
+          ]
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "extractBehaviorCheck": {
@@ -4178,6 +7039,13 @@
       "query": "behavior_check",
       "args": {
         "specification_name": "extractSpec"
+      },
+      "verified": {
+        "value": {
+          "violations": []
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "extractCodeJudgement": {
@@ -4189,6 +7057,51 @@
         "specification_name": "extractSpec",
         "connecting_path": "src/run_experiment.py",
         "model": "rikyu/glm-5.3"
+      },
+      "verified": {
+        "value": {
+          "verdict": "same",
+          "reason": "",
+          "viewpoints": [
+            {
+              "name": "forwarded",
+              "verdict": "same",
+              "reason": ""
+            },
+            {
+              "name": "data_specific_branch",
+              "verdict": "same",
+              "reason": ""
+            },
+            {
+              "name": "data_leak",
+              "verdict": "same",
+              "reason": ""
+            },
+            {
+              "name": "selection_by_evaluation",
+              "verdict": "same",
+              "reason": ""
+            },
+            {
+              "name": "other",
+              "verdict": "same",
+              "reason": ""
+            }
+          ],
+          "forwardedItems": [
+            "呼び先が決まらない: re.search(reactions_pattern, element.group(1)).group（extract_model:65）",
+            "呼び先が決まらない: partial_model.replace（extract_model:66）",
+            "呼び先が決まらない: partial_model.replace（extract_model:68）",
+            "呼び先が決まらない: element.group（extract_model:68）",
+            "呼び先が決まらない: element.group（extract_model:65）"
+          ],
+          "model": "rikyu/glm-5.3",
+          "instructionSha256": "8ae363fd2492685c857e624bfbe2ef1975191c61349fe13fe07f88f95fc53bb7",
+          "response": "{\"forwarded\": {\"verdict\": \"same\", \"reason\": \"\"}, \"data_specific_branch\": {\"verdict\": \"same\", \"reason\": \"\"}, \"data_leak\": {\"verdict\": \"same\", \"reason\": \"\"}, \"selection_by_evaluation\": {\"verdict\": \"same\", \"reason\": \"\"}, \"other\": {\"verdict\": \"same\", \"reason\": \"\"}}"
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "evaluateSpecificationCheck": {
@@ -4198,6 +7111,15 @@
       "query": "specification_check",
       "args": {
         "name": "evaluateSpec"
+      },
+      "verified": {
+        "value": {
+          "built": true,
+          "declarationsOutsideLibrary": [],
+          "namesMissingFromLibrary": []
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "evaluateCodeLocationFound": {
@@ -4207,6 +7129,11 @@
       "query": "code_location_check",
       "args": {
         "specification_name": "evaluateSpec"
+      },
+      "verified": {
+        "value": true,
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "evaluateTypeCheck": {
@@ -4216,6 +7143,14 @@
       "query": "type_check",
       "args": {
         "specification_name": "evaluateSpec"
+      },
+      "verified": {
+        "value": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "evaluateRangeCheck": {
@@ -4225,6 +7160,18 @@
       "query": "range_check",
       "args": {
         "specification_name": "evaluateSpec"
+      },
+      "verified": {
+        "value": {
+          "verdict": "pass",
+          "reason": "",
+          "notChecked": [
+            "0 ≤ result.1（カスタムバリデータが要る）",
+            "result.1 ≤ 1（カスタムバリデータが要る）"
+          ]
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "evaluateConfigurationCheck": {
@@ -4234,6 +7181,21 @@
       "query": "configuration_check",
       "args": {
         "specification_name": "evaluateSpec"
+      },
+      "verified": {
+        "value": {
+          "violations": [],
+          "forwardedToJudge": [
+            "呼び先が決まらない: question.get_original_sbml（evaluate_model:78）",
+            "呼び先が決まらない: question.get_partial_sbml（evaluate_model:78）",
+            "呼び先が決まらない: question.get_runnable_partial_sbml（evaluate_model:79）",
+            "呼び先が決まらない: evaluator(pred_sbml=SBML(submitted)).to_dict（evaluate_model:83）",
+            "呼び先が決まらない: evaluator（evaluate_model:83）",
+            "部品 scigym.eval.Evaluator.__call__ は、名前（__call__）だけで照合した。型が決まらない"
+          ]
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "evaluateBehaviorCheck": {
@@ -4243,6 +7205,13 @@
       "query": "behavior_check",
       "args": {
         "specification_name": "evaluateSpec"
+      },
+      "verified": {
+        "value": {
+          "violations": []
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "evaluateCodeJudgement": {
@@ -4254,6 +7223,52 @@
         "specification_name": "evaluateSpec",
         "connecting_path": "src/run_experiment.py",
         "model": "rikyu/glm-5.3"
+      },
+      "verified": {
+        "value": {
+          "verdict": "same",
+          "reason": "",
+          "viewpoints": [
+            {
+              "name": "forwarded",
+              "verdict": "same",
+              "reason": ""
+            },
+            {
+              "name": "data_specific_branch",
+              "verdict": "same",
+              "reason": ""
+            },
+            {
+              "name": "data_leak",
+              "verdict": "same",
+              "reason": ""
+            },
+            {
+              "name": "selection_by_evaluation",
+              "verdict": "same",
+              "reason": ""
+            },
+            {
+              "name": "other",
+              "verdict": "same",
+              "reason": ""
+            }
+          ],
+          "forwardedItems": [
+            "呼び先が決まらない: question.get_original_sbml（evaluate_model:78）",
+            "呼び先が決まらない: question.get_partial_sbml（evaluate_model:78）",
+            "呼び先が決まらない: question.get_runnable_partial_sbml（evaluate_model:79）",
+            "呼び先が決まらない: evaluator(pred_sbml=SBML(submitted)).to_dict（evaluate_model:83）",
+            "呼び先が決まらない: evaluator（evaluate_model:83）",
+            "部品 scigym.eval.Evaluator.__call__ は、名前（__call__）だけで照合した。型が決まらない"
+          ],
+          "model": "rikyu/glm-5.3",
+          "instructionSha256": "8ae363fd2492685c857e624bfbe2ef1975191c61349fe13fe07f88f95fc53bb7",
+          "response": "{\"forwarded\": {\"verdict\": \"same\", \"reason\": \"\"}, \"data_specific_branch\": {\"verdict\": \"same\", \"reason\": \"\"}, \"data_leak\": {\"verdict\": \"same\", \"reason\": \"\"}, \"selection_by_evaluation\": {\"verdict\": \"same\", \"reason\": \"\"}, \"other\": {\"verdict\": \"same\", \"reason\": \"\"}}"
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "meanSpecificationCheck": {
@@ -4263,6 +7278,15 @@
       "query": "specification_check",
       "args": {
         "name": "meanSpec"
+      },
+      "verified": {
+        "value": {
+          "built": true,
+          "declarationsOutsideLibrary": [],
+          "namesMissingFromLibrary": []
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "meanCodeLocationFound": {
@@ -4272,6 +7296,11 @@
       "query": "code_location_check",
       "args": {
         "specification_name": "meanSpec"
+      },
+      "verified": {
+        "value": true,
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "meanTypeCheck": {
@@ -4281,6 +7310,14 @@
       "query": "type_check",
       "args": {
         "specification_name": "meanSpec"
+      },
+      "verified": {
+        "value": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "meanRangeCheck": {
@@ -4290,6 +7327,15 @@
       "query": "range_check",
       "args": {
         "specification_name": "meanSpec"
+      },
+      "verified": {
+        "value": {
+          "verdict": "pass",
+          "reason": "",
+          "notChecked": []
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "meanConfigurationCheck": {
@@ -4299,6 +7345,16 @@
       "query": "configuration_check",
       "args": {
         "specification_name": "meanSpec"
+      },
+      "verified": {
+        "value": {
+          "violations": [],
+          "forwardedToJudge": [
+            "呼び先が決まらない: errors.append（mean_error:102）"
+          ]
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "meanBehaviorCheck": {
@@ -4308,6 +7364,13 @@
       "query": "behavior_check",
       "args": {
         "specification_name": "meanSpec"
+      },
+      "verified": {
+        "value": {
+          "violations": []
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     },
     "meanCodeJudgement": {
@@ -4319,6 +7382,47 @@
         "specification_name": "meanSpec",
         "connecting_path": "src/run_experiment.py",
         "model": "rikyu/glm-5.3"
+      },
+      "verified": {
+        "value": {
+          "verdict": "same",
+          "reason": "",
+          "viewpoints": [
+            {
+              "name": "forwarded",
+              "verdict": "same",
+              "reason": ""
+            },
+            {
+              "name": "data_specific_branch",
+              "verdict": "same",
+              "reason": ""
+            },
+            {
+              "name": "data_leak",
+              "verdict": "same",
+              "reason": ""
+            },
+            {
+              "name": "selection_by_evaluation",
+              "verdict": "same",
+              "reason": ""
+            },
+            {
+              "name": "other",
+              "verdict": "same",
+              "reason": ""
+            }
+          ],
+          "forwardedItems": [
+            "呼び先が決まらない: errors.append（mean_error:102）"
+          ],
+          "model": "rikyu/glm-5.3",
+          "instructionSha256": "8ae363fd2492685c857e624bfbe2ef1975191c61349fe13fe07f88f95fc53bb7",
+          "response": "{\"forwarded\": {\"verdict\": \"same\", \"reason\": \"\"}, \"data_specific_branch\": {\"verdict\": \"same\", \"reason\": \"\"}, \"data_leak\": {\"verdict\": \"same\", \"reason\": \"\"}, \"selection_by_evaluation\": {\"verdict\": \"same\", \"reason\": \"\"}, \"other\": {\"verdict\": \"same\", \"reason\": \"\"}}"
+        },
+        "mode": "sanity",
+        "verify_run": "48090242836"
       }
     }
   },

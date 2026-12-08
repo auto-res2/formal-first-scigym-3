@@ -1,0 +1,155 @@
+\documentclass[twocolumn]{jarticle}
+\usepackage{jsaiac}
+\usepackage[dvipdfmx,hidelinks]{hyperref}
+% 値、判定、主張の番号は、\schema{名前} で書く。定義は、workflow が formal/claims.json から作る（values.tex）。数を、じかに書かない
+\input{values}
+
+\title{
+\jtitle{小さな言語モデルによる SBML の反応の復元: プロンプトに答えの形の指示と例を足す手法}
+\etitle{Recovering Missing SBML Reactions with a Small Language Model: Adding Format Instructions and an Example to the Prompt}
+}
+
+\jaddress{（連絡先）}
+
+\author{%
+\jname{（著者）\first}
+\ename{(Author)}
+}
+
+\affiliate{
+\jname{\first{}（所属）}
+\ename{(Affiliation)}
+}
+
+\begin{abstract}
+SciGym asks a model to recover reactions that were removed from a biological system written in SBML.
+A previous study gave each incomplete model once to a small language model and scored the answers with the official evaluator.
+We add, to the prompt template of that study, an instruction on the attributes and child elements that a reaction needs, and one example of the answer format.
+Everything else follows the previous study.
+Every value, verdict and claim number in this paper is embedded from a schema that is checked with Lean, and links to the line of the schema it comes from.
+The last section reports which claims are true, false, unverifiable or without a value.
+\end{abstract}
+
+\begin{document}
+\maketitle
+
+\section{はじめに}
+SciGym \cite{scigym} は、生化学の系のモデル（SBML）から反応を除き、欠けている反応をモデルに答えさせる課題である。
+引用する研究 \cite{cited} は、小さな言語モデル \schema{declared:C09.responseModel} に、反応を除いたモデルを一度だけ見せて答えさせ、公式の評価器で STE（Simulation Trajectory Error）を測った。
+その STE の平均は \schema{value:citedStudyCheck.value} である。
+この研究と引用する研究は、評価器が採点できない提出に、STE として \schema{declared:C11.invalidSubmissionError} を与える。
+
+本研究は、引用する研究のプロンプトのひな形に、反応の要素に要る属性と子の要素の指示と、答えの形の例を足す。
+データ、モデル、推論サーバーの設定、呼び出しの設定、答えの取り出し方、評価指標、集計は、引用する研究と同じにする。
+
+本稿は、形式化ファーストの手順で書いた。
+実験の前に、手法と設定を、スキーマ \cite{schema} に Lean の式で宣言する。
+実験の後に、検証器が実行の記録から値を取り、Lean が主張ごとに判定する。
+本稿の値、判定、主張の番号は、スキーマからの埋め込みであり、スキーマの元の行へのリンクになっている。
+
+\section{手法}
+\subsection{課題と評価}
+データは SciGym-small の \schema{declared:C12.valueCount} 問である。
+問題ごとに、反応を除いたモデルから、プロンプトを作り、言語モデルを一度だけ呼び出す。
+レスポンスの最後の xml のコードブロックから、反応の並びの要素を取り出し、反応を除いたモデルに入れて、提出とする。
+取り出せなければ、提出は空にする。
+提出を公式の評価器に渡して STE を測り、問題ごとの STE を単純平均する。
+
+\subsection{プロンプトのひな形に足す文}
+引用する研究のひな形は、課題の説明、答えの形の指示（反応の並びの要素を、xml のコードブロックに入れる）、反応を除いたモデルから成る。
+本研究は、答えの形の指示の後ろに、図 \ref{fig:added} の行を足す。
+足した行は、スキーマのプロンプトのひな形の定義を、引用する研究のスキーマの定義と比べて、この研究にだけある行として取ったものである。
+
+\begin{figure}[tb]
+\begin{flushleft}
+\footnotesize\ttfamily
+\schema{value:citedDeclarationCheck.addedLines.Specifications.PROMPT_TEMPLATE}
+\end{flushleft}
+\caption{プロンプトのひな形に足した行}
+\label{fig:added}
+\end{figure}
+
+\subsection{引用する研究との違い}
+宣言を、引用する研究の宣言と、宣言の番号ごとに比べると、違った番号は、表 \ref{tab:difference} のとおりである。
+実験コードを、引用する研究の実験コードと、行で比べると、違う行が割り当たった番号は \schema{value:citedCodeCheck.differingItems} だけである。
+データ、評価器、指標が、引用する研究のものと一致する、という主張 \schema{claim:R167} の判定は「\schema{verdict:R167}」である。
+
+\begin{table}[tb]
+\caption{宣言が、引用する研究と違った番号}
+\label{tab:difference}
+\begin{center}
+\begin{tabular}{lp{60mm}}
+\hline
+番号 & 違い \\
+\hline
+\schema{value:citedDeclarationCheck.differingItems.0} & 実行する commit \\
+\schema{value:citedDeclarationCheck.differingItems.1} & 推論サーバーのメモリ使用量の上限（\schema{declared:C07.memoryUsageLimitMebibytes} MiB） \\
+\schema{value:citedDeclarationCheck.differingItems.2} & プロンプトの作成。LLM の呼び出しから分けて、ひな形に図 \ref{fig:added} の行を足した \\
+\schema{value:citedDeclarationCheck.differingItems.3} & LLM の呼び出し。プロンプトの作成を分けて、推論サーバーの版の宣言を足した \\
+\schema{value:citedDeclarationCheck.differingItems.4} & 文献の取得。引用する研究を取得する \\
+\schema{value:citedDeclarationCheck.differingItems.5} & 文献の参照。引用する研究の STE の平均を参照する \\
+\schema{value:citedDeclarationCheck.differingItems.6} & 文献の利用。引用する研究と違う項目を宣言する \\
+\schema{value:citedDeclarationCheck.differingItems.7} & 論文の作成。引用する研究に無い \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+
+\section{実験}
+\subsection{設定}
+計算機の CPU は \schema{value:observedEnvironment.cpuModel}、論理 CPU は \schema{value:observedEnvironment.logicalCpuCount}、メモリは \schema{value:observedEnvironment.memoryGibibytes} GiB である。
+言語モデルは、llama.cpp の推論サーバー（応答に載る版は \schema{declared:C09.serverVersion}）で動かした。
+コンテキスト長は \schema{declared:C07.contextLength}、出力トークン数の上限は \schema{value:llmExchangeCheck.requestSettings.max_tokens}、温度は \schema{value:llmExchangeCheck.requestSettings.temperature}、シードは \schema{declared:C09.seed} である。
+
+\subsection{結果}
+表 \ref{tab:result} に結果を示す。
+呼び出しは \schema{value:llmExchangeCheck.requestCount} 回で、失敗した呼び出しは \schema{value:llmExchangeCheck.failedCount} 回である。
+提出は \schema{value:submissionCheck.submissionCount} 件で、そのうち空の提出は \schema{value:submissionCheck.emptyCount} 件である。
+
+\begin{table}[tb]
+\caption{STE の平均}
+\label{tab:result}
+\begin{center}
+\begin{tabular}{lr}
+\hline
+プロンプトのひな形 & STE の平均 \\
+\hline
+引用する研究 \cite{cited} & \schema{value:citedStudyCheck.value} \\
+本研究（指示と例を足す） & \schema{value:outputMeanError} \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+
+\section{検証}
+メインの主張 \schema{claim:C01} は、各工程の主張がすべて成り立ち、かつ、この研究の STE の平均が、引用する研究の STE の平均より小さい、という主張である。
+その判定は「\schema{verdict:C01}」である。
+
+メインの主張と、その下の主張は、合わせて \schema{count:all} 個ある。
+判定の内訳は、真が \schema{count:true} 個（うち、LLM as a judge の判定によるものが \schema{count:judged} 個）、偽が \schema{count:false} 個、公理（検証の仕組みを信用する行）が \schema{count:axiom} 個、検証不能が \schema{count:unverifiable} 個、値が取れないが \schema{count:unverified} 個、決められないが \schema{count:inconclusive} 個である。
+判定が真でない主張を、表 \ref{tab:nottrue} に示す。
+
+\begin{table}[tb]
+\caption{判定が真でない主張}
+\label{tab:nottrue}
+\begin{center}
+\begin{tabular}{lp{55mm}}
+\hline
+判定 & 主張の番号 \\
+\hline
+偽 & \schema{list:false} \\
+検証不能 & \schema{list:unverifiable} \\
+値が取れない & \schema{list:unverified} \\
+決められない & \schema{list:inconclusive} \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+
+\begin{thebibliography}{9}
+\bibitem{scigym} SciGym: Measuring Scientific Capabilities of Language Models with a Systems Biology Dry Lab, arXiv:2507.02083 (2025)
+\bibitem{cited} 引用する研究のリポジトリ: \url{https://github.com/auto-res2/formal-first-scigym-2}
+\bibitem{schema} この研究のスキーマ: \url{https://github.com/auto-res2/formal-first-scigym-3/blob/main/formal/claims.json}
+\end{thebibliography}
+
+\end{document}
