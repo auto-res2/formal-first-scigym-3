@@ -26,11 +26,13 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      # 引用する研究。宣言の commit の中身を読むので、履歴をすべて取る。非公開のリポジトリなので、読むだけの鍵で取り出す
+      # 引用する研究。宣言の commit の中身を読むので、履歴をすべて取る。非公開のリポジトリなので、読むだけのトークンで取り出す。
+      # 取り出せなければ、引用する研究を読む行だけが、値が取れない、になる
       - uses: actions/checkout@v4
+        continue-on-error: true
         with:
           repository: auto-res2/formal-first-scigym-2
-          ssh-key: ${{ secrets.CITED_STUDY_READ_KEY }}
+          token: ${{ secrets.CITED_STUDY_READ_TOKEN }}
           path: cited/auto-res2/formal-first-scigym-2
           fetch-depth: 0
       - uses: astral-sh/setup-uv@v6
