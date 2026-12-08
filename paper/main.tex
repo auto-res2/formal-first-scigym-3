@@ -25,7 +25,7 @@
 SciGym asks a model to recover reactions that were removed from a biological system written in SBML.
 A previous study gave each incomplete model once to a small language model and scored the answers with the official evaluator.
 We add, to the prompt template of that study, an instruction on the attributes and child elements that a reaction needs, and one example of the answer format.
-Everything else follows the previous study.
+The data, the model, the extraction of answers, the metric and the aggregation follow the previous study; Table \ref{tab:difference} lists the declared items that differ.
 Every value, verdict and claim number in this paper is embedded from a schema that is checked with Lean, and links to the line of the schema it comes from.
 The last section reports which claims are true, false, unverifiable or without a value.
 \end{abstract}
@@ -40,7 +40,8 @@ SciGym \cite{scigym} は、生化学の系のモデル（SBML）から反応を�
 この研究と引用する研究は、評価器が採点できない提出に、STE として \schema{declared:C11.invalidSubmissionError} を与える。
 
 本研究は、引用する研究のプロンプトのひな形に、反応の要素に要る属性と子の要素の指示と、答えの形の例を足す。
-データ、モデル、推論サーバーの設定、呼び出しの設定、答えの取り出し方、評価指標、集計は、引用する研究と同じにする。
+データ、モデル、答えの取り出し方、評価指標、集計は、引用する研究と同じにする。
+推論サーバーと、言語モデルの呼び出しは、宣言が、表 \ref{tab:difference} のとおりに違う。
 
 本稿は、形式化ファーストの手順で書いた。
 実験の前に、手法と設定を、スキーマ \cite{schema} に Lean の式で宣言する。
