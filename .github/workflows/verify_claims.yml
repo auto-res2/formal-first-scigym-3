@@ -16,7 +16,7 @@ permissions:
 
 env:
   # 検証機構。commit で指す
-  VERIFICATION: git+https://github.com/auto-res2/formal-first-verification@9b7f6d357b3fdf0efbea3023fa5871bec79fa305
+  VERIFICATION: git+https://github.com/auto-res2/formal-first-verification@6964bfd64d55d855dcb95bb20025accdc211b922
 
 jobs:
   verify:
