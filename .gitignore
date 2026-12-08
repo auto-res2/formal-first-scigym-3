@@ -1,0 +1,20 @@
+data/
+results/
+.venv/
+__pycache__/
+run-output/
+execution/
+formal/lean/.lake/
+formal/lean/Candidates.lean
+# claims.json から生成する
+formal/lean/Spec.lean
+formal/lean/Specifications.lean
+# 検証の workflow が取り出す、引用する研究
+cited/
+# 論文のビルドでできるもの（values.tex は、workflow が formal/claims.json から作る）
+paper/values.tex
+paper/*.aux
+paper/*.log
+paper/*.dvi
+paper/*.out
+paper/*.pdf

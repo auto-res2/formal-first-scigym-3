@@ -1,0 +1,46 @@
+name: build_paper
+# run の名前の末尾に mode を入れる。検証器はこれで、どの検証の結果から作った論文かを見分ける
+run-name: build_paper ${{ inputs.mode }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 論文に埋め込む値の元の検証。full = 本番、sanity = 試運転（仕組みの確認用）
+        type: choice
+        options: [sanity, full]
+        required: true
+
+permissions:
+  contents: read
+
+env:
+  # 検証機構。commit で指す
+  VERIFICATION: git+https://github.com/auto-res2/formal-first-verification@7904ed5170f75d78f871dcddd963e29dbaf52a71
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - name: TeX を入れる
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends texlive-lang-japanese texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended fonts-ipaexfont
+      # 論文（paper/main.tex）が使う埋め込みの定義を、この commit のスキーマ（formal/claims.json）から作る
+      - run: uv run --no-project --python 3.13 --with "$VERIFICATION" python -m formal_first_verification paper_values paper/main.tex paper/values.tex
+      - name: PDF をビルドする
+        working-directory: paper
+        run: |
+          platex -halt-on-error -interaction=nonstopmode main.tex
+          platex -halt-on-error -interaction=nonstopmode main.tex
+          dvipdfmx -f ptex-ipaex.map main.dvi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: paper
+          path: |
+            paper/main.tex
+            paper/values.tex
+            paper/main.pdf
+          if-no-files-found: error
