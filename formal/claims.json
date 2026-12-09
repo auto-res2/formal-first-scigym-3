@@ -3197,8 +3197,9 @@
       "verifier": "形式化の忠実性検証（LLM as a judge）",
       "condition": "コードの条件",
       "result": {
-        "status": "unverified",
-        "reason": "値が取れない: evaluateCodeJudgement（The read operation timed out）"
+        "status": "judged",
+        "verdict": "真",
+        "axioms": []
       }
     },
     {
@@ -3355,8 +3356,19 @@
         }
       },
       "result": {
-        "status": "unverified",
-        "reason": "値が取れない: evaluateCodeJudgement（The read operation timed out）"
+        "status": "verified",
+        "verdict": "真",
+        "axioms": [
+          "R001_axiom",
+          "R003_axiom",
+          "R004_axiom",
+          "R126_axiom",
+          "R127_axiom",
+          "R128_axiom"
+        ],
+        "reliesOnLlmJudgement": [
+          "R135"
+        ]
       }
     },
     {
@@ -4057,12 +4069,13 @@
       "comparison": true,
       "result": {
         "status": "unverified",
-        "reason": "値が取れない: agentLogCheck（Command '['git', 'fetch', '--quiet', 'origin', '+refs/heads/agent-log:refs/remotes/origin/agent-log']' returned non-zero exit status 128.）、evaluateCodeJudgement（The read operation timed out）、userGithubCommits（Command '['git', 'fetch', '--quiet', 'origin', '+refs/heads/agent-log:refs/remotes/origin/agent-log']' returned non-zero exit status 128.）",
+        "reason": "値が取れない: agentLogCheck（Command '['git', 'fetch', '--quiet', 'origin', '+refs/heads/agent-log:refs/remotes/origin/agent-log']' returned non-zero exit status 128.）、userGithubCommits（Command '['git', 'fetch', '--quiet', 'origin', '+refs/heads/agent-log:refs/remotes/origin/agent-log']' returned non-zero exit status 128.）",
         "reliesOnLlmJudgement": [
           "R040",
           "R083",
           "R097",
           "R119",
+          "R135",
           "R151"
         ]
       }
@@ -4222,7 +4235,7 @@
           "digest": "sha256:bb5d582416fbeb800cb69dc9cd781e57ba3515f7504cc4d6e128a5f8d8d227e7"
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "downloadedArtifactDigest": {
@@ -4234,7 +4247,7 @@
       "verified": {
         "value": "sha256:bb5d582416fbeb800cb69dc9cd781e57ba3515f7504cc4d6e128a5f8d8d227e7",
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "verifiedCommit": {
@@ -4251,7 +4264,7 @@
       "verified": {
         "value": "011726f3cab5007196c9e70e3f8dd30635846d7f",
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "declarationChecksumAtExperimentRunCommit": {
@@ -4265,7 +4278,7 @@
       "verified": {
         "value": "0defd19bec97cedc516c9950808742eeba8b818132a6d63ec43a0fcb822c47ed",
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "declarationChecksumAtVerification": {
@@ -4279,7 +4292,7 @@
       "verified": {
         "value": "0defd19bec97cedc516c9950808742eeba8b818132a6d63ec43a0fcb822c47ed",
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "agentLogCheck": {
@@ -4316,7 +4329,7 @@
           "nodeCount": 1
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "configuredParallelism": {
@@ -4337,7 +4350,7 @@
           "gpuCount": 0
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "sampledUsage": {
@@ -4359,7 +4372,7 @@
           "peakGpuProcessCount": 0
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "finalMaxMemoryMebibytes": {
@@ -4377,7 +4390,7 @@
       "verified": {
         "value": 438,
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "observedLanguage": {
@@ -4394,7 +4407,7 @@
       "verified": {
         "value": "CPython 3.11.12",
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "observedDependencies": {
@@ -4940,7 +4953,7 @@
           ]
         ],
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "observedGitDependencies": {
@@ -4963,7 +4976,7 @@
           ]
         ],
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "observedSetupCommand": {
@@ -4986,7 +4999,7 @@
           "3.11.12"
         ],
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "observedCommand": {
@@ -5006,7 +5019,7 @@
           "src/run_experiment.py"
         ],
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "observedEnvironmentVariables": {
@@ -5044,7 +5057,7 @@
           ]
         ],
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "downloaded": {
@@ -15236,7 +15249,7 @@
           ]
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "observedInputReads": {
@@ -15256,7 +15269,7 @@
           ]
         ],
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "observedAnswerReads": {
@@ -15276,7 +15289,7 @@
           ]
         ],
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "observedDataWriters": {
@@ -15290,7 +15303,7 @@
       "verified": {
         "value": [],
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "downloadedModel": {
@@ -15311,7 +15324,7 @@
           "checksum": "9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031"
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "serverArchive": {
@@ -15331,7 +15344,7 @@
           "checksum": "59087e9af2e630a53bc41949c297b69a34d8c2b5aa6b60e1aa1fe11804d0a76b"
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "serverCommand": {
@@ -15367,7 +15380,7 @@
           "-v"
         ],
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "serverParallelism": {
@@ -15389,7 +15402,7 @@
           "gpuCount": 0
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "serverSampledUsage": {
@@ -15412,7 +15425,7 @@
           "peakGpuProcessCount": 0
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "serverFinalMaxMemoryMebibytes": {
@@ -15431,7 +15444,7 @@
       "verified": {
         "value": 7092,
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "loadedModelChecksum": {
@@ -15449,7 +15462,7 @@
       "verified": {
         "value": "9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031",
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "serverContextLength": {
@@ -15469,7 +15482,7 @@
       "verified": {
         "value": 8192,
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "serverConcurrentRequestCount": {
@@ -15488,7 +15501,7 @@
       "verified": {
         "value": 1,
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "serverProcessedCount": {
@@ -15503,7 +15516,7 @@
       "verified": {
         "value": 137,
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "chatTemplateCheck": {
@@ -15525,7 +15538,7 @@
           "mismatchedPromptCount": 0
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "responseTruncatedFlags": {
@@ -15681,7 +15694,7 @@
           false
         ],
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "responseCachedTokenCounts": {
@@ -15838,7 +15851,7 @@
           0
         ],
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "observedPromptWrites": {
@@ -15858,7 +15871,7 @@
           ]
         ],
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "promptTemplateCheck": {
@@ -15881,7 +15894,7 @@
           "mismatchedPromptCount": 0
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "observedPromptReads": {
@@ -15901,7 +15914,7 @@
           ]
         ],
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "observedResponseWrites": {
@@ -15921,7 +15934,7 @@
           ]
         ],
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "observedConnections": {
@@ -15938,7 +15951,7 @@
           ]
         ],
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "llmExchangeCheck": {
@@ -16005,7 +16018,7 @@
           "answerLineCount": 0
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "responseSamplingSettings": {
@@ -17127,7 +17140,7 @@
           ]
         ],
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "responseSeeds": {
@@ -17284,7 +17297,7 @@
           0
         ],
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "responseServerVersions": {
@@ -17439,7 +17452,7 @@
           "b12977-1579b0254"
         ],
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "observedResponseReads": {
@@ -17459,7 +17472,7 @@
           ]
         ],
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "observedSubmissionWrites": {
@@ -17479,7 +17492,7 @@
           ]
         ],
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "submissionCheck": {
@@ -17500,7 +17513,7 @@
           "fromResponseAndInputCount": 136
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "observedSubmissionReads": {
@@ -17520,7 +17533,7 @@
           ]
         ],
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "observedScoreWrites": {
@@ -17540,7 +17553,7 @@
           ]
         ],
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "evaluateCorrespondence": {
@@ -17561,7 +17574,7 @@
           "matchedCount": 137
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "scoreValues": {
@@ -17714,7 +17727,7 @@
           "1"
         ],
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "submissionEvaluatedFlags": {
@@ -17867,7 +17880,7 @@
           false
         ],
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "observedScoreReads": {
@@ -17887,7 +17900,7 @@
           ]
         ],
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "observedOutputWriters": {
@@ -17903,7 +17916,7 @@
           "scigym_once.mean_error"
         ],
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "outputMeanError": {
@@ -17917,7 +17930,7 @@
       "verified": {
         "value": "1",
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "experimentRunCount": {
@@ -17929,7 +17942,7 @@
       "verified": {
         "value": 1,
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "citedStudyCheck": {
@@ -17955,7 +17968,7 @@
           "claimVerdict": "真"
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "userGithubCommits": {
@@ -18406,7 +18419,7 @@
           ]
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "citedCodeCheck": {
@@ -18542,7 +18555,7 @@
           ]
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "paperCheck": {
@@ -20087,7 +20100,7 @@
           "namesMissingFromLibrary": []
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "readPartialCodeLocationFound": {
@@ -20101,7 +20114,7 @@
       "verified": {
         "value": true,
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "readPartialTypeCheck": {
@@ -20118,7 +20131,7 @@
           "reason": ""
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "readPartialRangeCheck": {
@@ -20136,7 +20149,7 @@
           "notChecked": []
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "readPartialConfigurationCheck": {
@@ -20153,7 +20166,7 @@
           "forwardedToJudge": []
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "readPartialBehaviorCheck": {
@@ -20169,7 +20182,7 @@
           "violations": []
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "readPartialCodeJudgement": {
@@ -20219,7 +20232,7 @@
           "response": "{\"forwarded\": {\"verdict\": \"same\", \"reason\": \"\"}, \"data_specific_branch\": {\"verdict\": \"same\", \"reason\": \"\"}, \"data_leak\": {\"verdict\": \"same\", \"reason\": \"\"}, \"selection_by_evaluation\": {\"verdict\": \"same\", \"reason\": \"\"}, \"other\": {\"verdict\": \"same\", \"reason\": \"\"}}"
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "createPromptSpecificationCheck": {
@@ -20237,7 +20250,7 @@
           "namesMissingFromLibrary": []
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "createPromptCodeLocationFound": {
@@ -20251,7 +20264,7 @@
       "verified": {
         "value": true,
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "createPromptTypeCheck": {
@@ -20268,7 +20281,7 @@
           "reason": ""
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "createPromptRangeCheck": {
@@ -20286,7 +20299,7 @@
           "notChecked": []
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "createPromptConfigurationCheck": {
@@ -20305,7 +20318,7 @@
           ]
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "createPromptBehaviorCheck": {
@@ -20321,7 +20334,7 @@
           "violations": []
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "createPromptCodeJudgement": {
@@ -20373,7 +20386,7 @@
           "response": "{\"forwarded\": {\"verdict\": \"same\", \"reason\": \"\"}, \"data_specific_branch\": {\"verdict\": \"same\", \"reason\": \"\"}, \"data_leak\": {\"verdict\": \"same\", \"reason\": \"\"}, \"selection_by_evaluation\": {\"verdict\": \"same\", \"reason\": \"\"}, \"other\": {\"verdict\": \"same\", \"reason\": \"\"}}"
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "askSpecificationCheck": {
@@ -20391,7 +20404,7 @@
           "namesMissingFromLibrary": []
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "askCodeLocationFound": {
@@ -20405,7 +20418,7 @@
       "verified": {
         "value": true,
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "askTypeCheck": {
@@ -20422,7 +20435,7 @@
           "reason": ""
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "askRangeCheck": {
@@ -20440,7 +20453,7 @@
           "notChecked": []
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "askConfigurationCheck": {
@@ -20460,7 +20473,7 @@
           ]
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "askBehaviorCheck": {
@@ -20476,7 +20489,7 @@
           "violations": []
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "askCodeJudgement": {
@@ -20529,7 +20542,7 @@
           "response": "{\"forwarded\": {\"verdict\": \"same\", \"reason\": \"\"}, \"data_specific_branch\": {\"verdict\": \"same\", \"reason\": \"\"}, \"data_leak\": {\"verdict\": \"same\", \"reason\": \"\"}, \"selection_by_evaluation\": {\"verdict\": \"same\", \"reason\": \"\"}, \"other\": {\"verdict\": \"same\", \"reason\": \"\"}}"
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "extractSpecificationCheck": {
@@ -20547,7 +20560,7 @@
           "namesMissingFromLibrary": []
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "extractCodeLocationFound": {
@@ -20561,7 +20574,7 @@
       "verified": {
         "value": true,
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "extractTypeCheck": {
@@ -20578,7 +20591,7 @@
           "reason": ""
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "extractRangeCheck": {
@@ -20596,7 +20609,7 @@
           "notChecked": []
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "extractConfigurationCheck": {
@@ -20619,7 +20632,7 @@
           ]
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "extractBehaviorCheck": {
@@ -20635,7 +20648,7 @@
           "violations": []
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "extractCodeJudgement": {
@@ -20691,7 +20704,7 @@
           "response": "{\"forwarded\": {\"verdict\": \"same\", \"reason\": \"\"}, \"data_specific_branch\": {\"verdict\": \"same\", \"reason\": \"\"}, \"data_leak\": {\"verdict\": \"same\", \"reason\": \"\"}, \"selection_by_evaluation\": {\"verdict\": \"same\", \"reason\": \"\"}, \"other\": {\"verdict\": \"same\", \"reason\": \"\"}}"
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "evaluateSpecificationCheck": {
@@ -20709,7 +20722,7 @@
           "namesMissingFromLibrary": []
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "evaluateCodeLocationFound": {
@@ -20723,7 +20736,7 @@
       "verified": {
         "value": true,
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "evaluateTypeCheck": {
@@ -20740,7 +20753,7 @@
           "reason": ""
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "evaluateRangeCheck": {
@@ -20761,7 +20774,7 @@
           ]
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "evaluateConfigurationCheck": {
@@ -20785,7 +20798,7 @@
           ]
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "evaluateBehaviorCheck": {
@@ -20801,7 +20814,7 @@
           "violations": []
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "evaluateCodeJudgement": {
@@ -20813,6 +20826,52 @@
         "specification_name": "evaluateSpec",
         "connecting_path": "src/run_experiment.py",
         "model": "rikyu/glm-5.3"
+      },
+      "verified": {
+        "value": {
+          "verdict": "same",
+          "reason": "",
+          "viewpoints": [
+            {
+              "name": "forwarded",
+              "verdict": "same",
+              "reason": ""
+            },
+            {
+              "name": "data_specific_branch",
+              "verdict": "same",
+              "reason": ""
+            },
+            {
+              "name": "data_leak",
+              "verdict": "same",
+              "reason": ""
+            },
+            {
+              "name": "selection_by_evaluation",
+              "verdict": "same",
+              "reason": ""
+            },
+            {
+              "name": "other",
+              "verdict": "same",
+              "reason": ""
+            }
+          ],
+          "forwardedItems": [
+            "呼び先が決まらない: question.get_original_sbml（evaluate_model:78）",
+            "呼び先が決まらない: question.get_partial_sbml（evaluate_model:78）",
+            "呼び先が決まらない: question.get_runnable_partial_sbml（evaluate_model:79）",
+            "呼び先が決まらない: evaluator(pred_sbml=SBML(submitted)).to_dict（evaluate_model:83）",
+            "呼び先が決まらない: evaluator（evaluate_model:83）",
+            "部品 scigym.eval.Evaluator.__call__ は、名前（__call__）だけで照合した。型が決まらない"
+          ],
+          "model": "rikyu/glm-5.3",
+          "instructionSha256": "8ae363fd2492685c857e624bfbe2ef1975191c61349fe13fe07f88f95fc53bb7",
+          "response": "{\"forwarded\": {\"verdict\": \"same\", \"reason\": \"\"}, \"data_specific_branch\": {\"verdict\": \"same\", \"reason\": \"\"}, \"data_leak\": {\"verdict\": \"same\", \"reason\": \"\"}, \"selection_by_evaluation\": {\"verdict\": \"same\", \"reason\": \"\"}, \"other\": {\"verdict\": \"same\", \"reason\": \"\"}}"
+        },
+        "mode": "full",
+        "verify_run": "48325265622"
       }
     },
     "meanSpecificationCheck": {
@@ -20830,7 +20889,7 @@
           "namesMissingFromLibrary": []
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "meanCodeLocationFound": {
@@ -20844,7 +20903,7 @@
       "verified": {
         "value": true,
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "meanTypeCheck": {
@@ -20861,7 +20920,7 @@
           "reason": ""
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "meanRangeCheck": {
@@ -20879,7 +20938,7 @@
           "notChecked": []
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "meanConfigurationCheck": {
@@ -20898,7 +20957,7 @@
           ]
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "meanBehaviorCheck": {
@@ -20914,7 +20973,7 @@
           "violations": []
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     },
     "meanCodeJudgement": {
@@ -20966,7 +21025,7 @@
           "response": "{\"forwarded\": {\"verdict\": \"same\", \"reason\": \"\"}, \"data_specific_branch\": {\"verdict\": \"same\", \"reason\": \"\"}, \"data_leak\": {\"verdict\": \"same\", \"reason\": \"\"}, \"selection_by_evaluation\": {\"verdict\": \"same\", \"reason\": \"\"}, \"other\": {\"verdict\": \"same\", \"reason\": \"\"}}"
         },
         "mode": "full",
-        "verify_run": "48195618044"
+        "verify_run": "48325265622"
       }
     }
   },
