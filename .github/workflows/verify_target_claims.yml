@@ -1,0 +1,37 @@
+name: verify_target_claims
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  # 検証機構。commit で指す
+  VERIFICATION: git+https://github.com/auto-res2/formal-first-verification@8a35b4592273914ad8ddd37286fb240f6805d16b
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - name: Lean を入れる（版は formal/lean/lean-toolchain が決める）
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Mathlib のビルド済みのファイルを取得する
+        run: lake exe cache get
+        working-directory: formal/lean
+      # ターゲット主張（formal/target_claims.json）を、スキーマ（formal/claims.json）にある検証済みの値で判定する。検証器には問い合わせない
+      - run: uv run --no-project --python 3.13 --with "$VERIFICATION" python -m formal_first_verification verify_target_claims
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: verified-target-claims
+          path: |
+            formal/target_claims.json
+            formal/lean/Spec.lean
+            formal/lean/Values.lean
+            formal/lean/Theorems.lean
+          if-no-files-found: error
