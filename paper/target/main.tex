@@ -1,0 +1,99 @@
+\documentclass[twocolumn]{jarticle}
+\usepackage{jsaiac}
+\usepackage[dvipdfmx,hidelinks]{hyperref}
+% 値は \schema{名前} で書く。定義は、workflow が formal/claims.json から作る（values.tex）。数を、じかに書かない
+% ターゲット主張に当たる文は \target{番号}{文} で書く。番号は formal/target_claims.json のもの
+\input{values}
+
+% 題は日本語だけにする。英語の題と連絡先は書かない
+\title{
+\jtitle{小さな言語モデルによる SBML の反応の復元: プロンプトに答えの形の指示と例を足す手法}
+}
+
+% 著者と所属は書かない。所属の行を消すと jsaiac.sty が止まるので、空で置く
+\author{}
+\affiliate{}
+
+% 要旨は日本語で書く。要旨の中の \ref は「??」になるので、使わない
+\begin{abstract}
+SciGym は、生化学の系のモデル（SBML）から除いた反応を、モデルに答えさせる課題である。
+引用する研究は、反応を除いたモデルを、小さな言語モデルに一度ずつ見せて答えさせ、公式の評価器で採点した。
+本研究は、引用する研究のプロンプトのひな形に、反応に要る属性と子の要素の指示と、答えの形の例を足す。
+データ、モデル、答えの取り出し方、評価指標、集計は、引用する研究と同じにする。
+\end{abstract}
+
+\begin{document}
+\maketitle
+
+\section{はじめに}
+SciGym \cite{scigym} は、生化学の系のモデル（SBML）から反応を除き、欠けている反応をモデルに答えさせる課題である。
+引用する研究 \cite{cited} は、小さな言語モデル \schema{declared:C09.responseModel} に、反応を除いたモデルを一度だけ見せて答えさせ、公式の評価器で STE（Simulation Trajectory Error）を測った。
+\target{T17}{その STE の平均は \schema{value:citedStudyCheck.value} である。}
+この研究と引用する研究は、評価器が採点できない提出に、STE として \schema{declared:C11.invalidSubmissionError} を与える。
+
+本研究は、引用する研究のプロンプトのひな形に、反応の要素に要る属性と子の要素の指示と、答えの形の例を足す。
+データ、モデル、答えの取り出し方、評価指標、集計は、引用する研究と同じにする。
+推論サーバーと、言語モデルの呼び出しは、宣言が違う。
+
+本稿は、形式化ファーストの手順で書いた。
+実験の前に、手法と設定を、スキーマ \cite{schema} に Lean の式で宣言する。
+実験の後に、検証器が実行の記録から値を取り、Lean が主張ごとに判定する。
+本稿の値は、スキーマからの埋め込みであり、スキーマの元の行へのリンクになっている。
+
+\section{手法}
+\subsection{課題と評価}
+\target{T05}{データは SciGym-small の \schema{declared:C12.valueCount} 問である。}
+問題ごとに、反応を除いたモデルから、プロンプトを作り、言語モデルを一度だけ呼び出す。
+レスポンスの最後の xml のコードブロックから、反応の並びの要素を取り出し、反応を除いたモデルに入れて、提出とする。
+取り出せなければ、提出は空にする。
+提出を公式の評価器に渡して STE を測り、問題ごとの STE を単純平均する。
+
+\subsection{プロンプトのひな形に足す文}
+引用する研究のひな形は、課題の説明、答えの形の指示（反応の並びの要素を、xml のコードブロックに入れる）、反応を除いたモデルから成る。
+本研究は、答えの形の指示の後ろに、図 \ref{fig:added} の行を足す。
+足した行は、スキーマのプロンプトのひな形の定義を、引用する研究のスキーマの定義と比べて、この研究にだけある行として取ったものである。
+
+\begin{figure}[tb]
+\begin{flushleft}
+\footnotesize\ttfamily
+\schema{value:citedDeclarationCheck.addedLines.Specifications.PROMPT_TEMPLATE}
+\end{flushleft}
+\caption{プロンプトのひな形に足した行}
+\label{fig:added}
+\end{figure}
+
+\section{実験}
+\subsection{設定}
+\target{T01}{計算機の CPU は \schema{value:observedEnvironment.cpuModel}、論理 CPU は \schema{value:observedEnvironment.logicalCpuCount}、メモリは \schema{value:observedEnvironment.memoryGibibytes} GiB である。}
+言語モデルは、llama.cpp の推論サーバーで動かした。
+\target{T12}{推論サーバーが応答に載せた版は、どれも \schema{declared:C09.serverVersion} である。}
+\target{T07}{コンテキスト長は \schema{declared:C07.contextLength} である。}
+\target{T11}{出力トークン数の上限は \schema{value:llmExchangeCheck.requestSettings.max_tokens}、温度は \schema{value:llmExchangeCheck.requestSettings.temperature}、シードは \schema{declared:C09.seed} である。}
+
+\subsection{結果}
+表 \ref{tab:result} に結果を示す。
+\target{T10}{呼び出しは \schema{value:llmExchangeCheck.requestCount} 回で、失敗した呼び出しは \schema{value:llmExchangeCheck.failedCount} 回である。}
+\target{T13}{提出は \schema{value:submissionCheck.submissionCount} 件で、そのうち空の提出は \schema{value:submissionCheck.emptyCount} 件である。}
+
+\begin{table}[tb]
+\caption{STE の平均}
+\label{tab:result}
+\begin{center}
+\begin{tabular}{lr}
+\hline
+プロンプトのひな形 & STE の平均 \\
+\hline
+引用する研究 \cite{cited} & \schema{value:citedStudyCheck.value} \\
+本研究（指示と例を足す） & \schema{value:outputMeanError} \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+
+\begin{thebibliography}{9}
+\bibitem{scigym} SciGym: Measuring Scientific Capabilities of Language Models with a Systems Biology Dry Lab, arXiv:2507.02083 (2025)
+\bibitem{cited} 引用する研究のリポジトリ: \url{https://github.com/auto-res2/formal-first-scigym-2}
+\bibitem{schema} この研究のスキーマ: \url{https://github.com/auto-res2/formal-first-scigym-3/blob/main/formal/claims.json}
+\end{thebibliography}
+
+\end{document}
