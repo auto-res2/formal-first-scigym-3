@@ -2,129 +2,475 @@
   "target_claims": [
     {
       "id": "T01",
-      "premises": ["C02"],
+      "premises": [
+        "C02"
+      ],
       "content_proposition": "observedEnvironment.cpuModel = \"AMD Ryzen 9 7950X3D 16-Core Processor\" ∧ observedEnvironment.logicalCpuCount = 2 ∧ observedEnvironment.memoryGibibytes = 8",
-      "explanation": "C02 が成り立つ。Lean に渡された計算機の CPU の名前は AMD Ryzen 9 7950X3D 16-Core Processor、論理 CPU の数は 2、メモリの容量は 8 GiB である。"
+      "explanation": "C02 が成り立つ。Lean に渡された計算機の CPU の名前は AMD Ryzen 9 7950X3D 16-Core Processor、論理 CPU の数は 2、メモリの容量は 8 GiB である。",
+      "proposition": "abbrev T01 (artifact : Artifact) (downloadedArtifactDigest : String) (verifiedCommit : String) (declarationChecksumAtExperimentRunCommit : String) (declarationChecksumAtVerification : String) (observedEnvironment : Environment) (configuredParallelism : Parallelism) (sampledUsage : SampledUsage) (finalMaxMemoryMebibytes : ℕ) : Prop :=\n  C02 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification observedEnvironment configuredParallelism sampledUsage finalMaxMemoryMebibytes ∧\n  (observedEnvironment.cpuModel = \"AMD Ryzen 9 7950X3D 16-Core Processor\" ∧ observedEnvironment.logicalCpuCount = 2 ∧ observedEnvironment.memoryGibibytes = 8)",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": [
+          "R001_axiom",
+          "R003_axiom",
+          "R004_axiom",
+          "R007_axiom",
+          "R008_axiom",
+          "R009_axiom",
+          "R010_axiom",
+          "R011_axiom",
+          "R012_axiom"
+        ]
+      }
     },
     {
       "id": "T02",
-      "premises": ["C02"],
+      "premises": [
+        "C02"
+      ],
       "content_proposition": "observedEnvironment.osName = \"Ubuntu\" ∧ observedEnvironment.osVersion = \"24.04\" ∧ observedEnvironment.gpuNames = [] ∧ observedEnvironment.nodeCount = 1",
-      "explanation": "C02 が成り立つ。Lean に渡された計算機の OS の名前は Ubuntu、OS の版は 24.04、GPU の名前の並びは空、台数は 1 である。"
+      "explanation": "C02 が成り立つ。Lean に渡された計算機の OS の名前は Ubuntu、OS の版は 24.04、GPU の名前の並びは空、台数は 1 である。",
+      "proposition": "abbrev T02 (artifact : Artifact) (downloadedArtifactDigest : String) (verifiedCommit : String) (declarationChecksumAtExperimentRunCommit : String) (declarationChecksumAtVerification : String) (observedEnvironment : Environment) (configuredParallelism : Parallelism) (sampledUsage : SampledUsage) (finalMaxMemoryMebibytes : ℕ) : Prop :=\n  C02 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification observedEnvironment configuredParallelism sampledUsage finalMaxMemoryMebibytes ∧\n  (observedEnvironment.osName = \"Ubuntu\" ∧ observedEnvironment.osVersion = \"24.04\" ∧ observedEnvironment.gpuNames = [] ∧ observedEnvironment.nodeCount = 1)",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": [
+          "R001_axiom",
+          "R003_axiom",
+          "R004_axiom",
+          "R007_axiom",
+          "R008_axiom",
+          "R009_axiom",
+          "R010_axiom",
+          "R011_axiom",
+          "R012_axiom"
+        ]
+      }
     },
     {
       "id": "T03",
-      "premises": ["C03"],
+      "premises": [
+        "C03"
+      ],
       "content_proposition": "observedLanguage = \"CPython 3.11.12\" ∧ observedGitDependencies = [[\"scigym\", \"https://github.com/h4duan/SciGym\", \"88a7b93609e35b6ecb4eb343d816d6ff09256c6a\"]]",
-      "explanation": "C03 が成り立つ。Lean に渡された言語の処理系と版は CPython 3.11.12 であり、Lean に渡された、git から入れたライブラリは、名前 scigym、取得元 https://github.com/h4duan/SciGym、commit 88a7b93609e35b6ecb4eb343d816d6ff09256c6a の 1 つである。"
+      "explanation": "C03 が成り立つ。Lean に渡された言語の処理系と版は CPython 3.11.12 であり、Lean に渡された、git から入れたライブラリは、名前 scigym、取得元 https://github.com/h4duan/SciGym、commit 88a7b93609e35b6ecb4eb343d816d6ff09256c6a の 1 つである。",
+      "proposition": "abbrev T03 (artifact : Artifact) (downloadedArtifactDigest : String) (verifiedCommit : String) (declarationChecksumAtExperimentRunCommit : String) (declarationChecksumAtVerification : String) (observedLanguage : String) (observedDependencies : List (String × String)) (observedGitDependencies : List (List String)) (observedSetupCommand : List String) (observedCommand : List String) (observedEnvironmentVariables : List (String × String)) : Prop :=\n  C03 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification observedLanguage observedDependencies observedGitDependencies observedSetupCommand observedCommand observedEnvironmentVariables ∧\n  (observedLanguage = \"CPython 3.11.12\" ∧ observedGitDependencies = [[\"scigym\", \"https://github.com/h4duan/SciGym\", \"88a7b93609e35b6ecb4eb343d816d6ff09256c6a\"]])",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": [
+          "R001_axiom",
+          "R003_axiom",
+          "R004_axiom",
+          "R018_axiom",
+          "R019_axiom",
+          "R020_axiom",
+          "R021_axiom"
+        ]
+      }
     },
     {
       "id": "T04",
-      "premises": ["C04"],
+      "premises": [
+        "C04"
+      ],
       "content_proposition": "downloaded.name = \"scigym-small\" ∧ downloaded.location = \"https://huggingface.co/datasets/h4duan/scigym-sbml/resolve/dbb10c12a33427e8e05ebbac66de690c65b6acae/data/small-00000-of-00001.parquet\" ∧ downloaded.checksum = \"7e7e33afd953a6eedb8a43548c4a41ab1b9077b5c7f729484aae6a9aa41e5b76\"",
-      "explanation": "C04 が成り立つ。Lean に渡されたダウンロードの記録の、データセットの名前は scigym-small、URL は https://huggingface.co/datasets/h4duan/scigym-sbml/resolve/dbb10c12a33427e8e05ebbac66de690c65b6acae/data/small-00000-of-00001.parquet、チェックサムは 7e7e33afd953a6eedb8a43548c4a41ab1b9077b5c7f729484aae6a9aa41e5b76 である。"
+      "explanation": "C04 が成り立つ。Lean に渡されたダウンロードの記録の、データセットの名前は scigym-small、URL は https://huggingface.co/datasets/h4duan/scigym-sbml/resolve/dbb10c12a33427e8e05ebbac66de690c65b6acae/data/small-00000-of-00001.parquet、チェックサムは 7e7e33afd953a6eedb8a43548c4a41ab1b9077b5c7f729484aae6a9aa41e5b76 である。",
+      "proposition": "abbrev T04 (artifact : Artifact) (downloadedArtifactDigest : String) (verifiedCommit : String) (declarationChecksumAtExperimentRunCommit : String) (declarationChecksumAtVerification : String) (downloaded : Dataset) : Prop :=\n  C04 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification downloaded ∧\n  (downloaded.name = \"scigym-small\" ∧ downloaded.location = \"https://huggingface.co/datasets/h4duan/scigym-sbml/resolve/dbb10c12a33427e8e05ebbac66de690c65b6acae/data/small-00000-of-00001.parquet\" ∧ downloaded.checksum = \"7e7e33afd953a6eedb8a43548c4a41ab1b9077b5c7f729484aae6a9aa41e5b76\")",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": [
+          "R001_axiom",
+          "R003_axiom",
+          "R004_axiom",
+          "R025_axiom",
+          "R026_axiom",
+          "R027_axiom"
+        ]
+      }
     },
     {
       "id": "T05",
-      "premises": ["C04", "C05"],
+      "premises": [
+        "C04",
+        "C05"
+      ],
       "content_proposition": "downloaded.name = \"scigym-small\" ∧ observedInputReads = [(\"scigym_once.read_partial_model\", 137)]",
-      "explanation": "C04、C05 が成り立つ。Lean に渡されたダウンロードの記録の、データセットの名前は scigym-small であり、Lean に渡された、入力のフォルダのファイルの中身をすべて読んだ関数と、ファイルの数は、scigym_once.read_partial_model と 137 の 1 組である。"
+      "explanation": "C04、C05 が成り立つ。Lean に渡されたダウンロードの記録の、データセットの名前は scigym-small であり、Lean に渡された、入力のフォルダのファイルの中身をすべて読んだ関数と、ファイルの数は、scigym_once.read_partial_model と 137 の 1 組である。",
+      "proposition": "abbrev T05 (artifact : Artifact) (downloadedArtifactDigest : String) (verifiedCommit : String) (declarationChecksumAtExperimentRunCommit : String) (declarationChecksumAtVerification : String) (agentLogCheck : AgentLogCheck) (downloaded : Dataset) (observedInputReads : List (String × ℕ)) (observedAnswerReads : List (String × ℕ)) (observedDataWriters : List String) (readPartialSpecificationCheck : SpecificationCheck) (readPartialCodeLocationFound : Bool) (readPartialTypeCheck : TypeCheck) (readPartialRangeCheck : RangeCheck) (readPartialConfigurationCheck : ConfigurationCheck) (readPartialBehaviorCheck : BehaviorCheck) (readPartialCodeJudgement : CodeJudgement) : Prop :=\n  C04 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification downloaded ∧\n  C05 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification observedInputReads observedAnswerReads observedDataWriters readPartialSpecificationCheck readPartialCodeLocationFound readPartialTypeCheck readPartialRangeCheck readPartialConfigurationCheck readPartialBehaviorCheck readPartialCodeJudgement agentLogCheck ∧\n  (downloaded.name = \"scigym-small\" ∧ observedInputReads = [(\"scigym_once.read_partial_model\", 137)])",
+      "result": {
+        "status": "unverified",
+        "reason": "値が取れない: agentLogCheck（スキーマに、検証済みの値が無い）",
+        "reliesOnLlmJudgement": [
+          "R040"
+        ]
+      }
     },
     {
       "id": "T06",
-      "premises": ["C06"],
+      "premises": [
+        "C06"
+      ],
       "content_proposition": "downloadedModel.location = \"https://huggingface.co/Qwen/Qwen3-0.6B-GGUF/resolve/23749fefcc72300e3a2ad315e1317431b06b590a/Qwen3-0.6B-Q8_0.gguf\" ∧ downloadedModel.checksum = \"9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031\"",
-      "explanation": "C06 が成り立つ。Lean に渡された、ダウンロードしたモデルのファイルの URL は https://huggingface.co/Qwen/Qwen3-0.6B-GGUF/resolve/23749fefcc72300e3a2ad315e1317431b06b590a/Qwen3-0.6B-Q8_0.gguf、チェックサムは 9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031 である。"
+      "explanation": "C06 が成り立つ。Lean に渡された、ダウンロードしたモデルのファイルの URL は https://huggingface.co/Qwen/Qwen3-0.6B-GGUF/resolve/23749fefcc72300e3a2ad315e1317431b06b590a/Qwen3-0.6B-Q8_0.gguf、チェックサムは 9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031 である。",
+      "proposition": "abbrev T06 (artifact : Artifact) (downloadedArtifactDigest : String) (verifiedCommit : String) (declarationChecksumAtExperimentRunCommit : String) (declarationChecksumAtVerification : String) (downloadedModel : DownloadedFile) : Prop :=\n  C06 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification downloadedModel ∧\n  (downloadedModel.location = \"https://huggingface.co/Qwen/Qwen3-0.6B-GGUF/resolve/23749fefcc72300e3a2ad315e1317431b06b590a/Qwen3-0.6B-Q8_0.gguf\" ∧ downloadedModel.checksum = \"9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031\")",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": [
+          "R001_axiom",
+          "R003_axiom",
+          "R004_axiom",
+          "R045_axiom",
+          "R046_axiom",
+          "R047_axiom"
+        ]
+      }
     },
     {
       "id": "T07",
-      "premises": ["C07"],
+      "premises": [
+        "C07"
+      ],
       "content_proposition": "serverArchive.location = \"https://github.com/ggml-org/llama.cpp/releases/download/b12977/llama-b12977-bin-ubuntu-x64.tar.gz\" ∧ serverContextLength = 8192 ∧ serverConcurrentRequestCount = 1",
-      "explanation": "C07 が成り立つ。Lean に渡された、ダウンロードした推論サーバーのアーカイブの URL は https://github.com/ggml-org/llama.cpp/releases/download/b12977/llama-b12977-bin-ubuntu-x64.tar.gz であり、Lean に渡された、推論サーバーが答えたコンテキスト長は 8192、リクエストの同時処理数は 1 である。"
+      "explanation": "C07 が成り立つ。Lean に渡された、ダウンロードした推論サーバーのアーカイブの URL は https://github.com/ggml-org/llama.cpp/releases/download/b12977/llama-b12977-bin-ubuntu-x64.tar.gz であり、Lean に渡された、推論サーバーが答えたコンテキスト長は 8192、リクエストの同時処理数は 1 である。",
+      "proposition": "abbrev T07 (artifact : Artifact) (downloadedArtifactDigest : String) (verifiedCommit : String) (declarationChecksumAtExperimentRunCommit : String) (declarationChecksumAtVerification : String) (downloadedModel : DownloadedFile) (serverArchive : DownloadedFile) (serverCommand : List String) (serverParallelism : Parallelism) (serverSampledUsage : SampledUsage) (serverFinalMaxMemoryMebibytes : ℕ) (loadedModelChecksum : String) (serverContextLength : ℕ) (serverConcurrentRequestCount : ℕ) (serverProcessedCount : ℕ) (chatTemplateCheck : ChatTemplateCheck) (responseTruncatedFlags : List Bool) (responseCachedTokenCounts : List ℕ) (llmExchangeCheck : LlmExchangeCheck) : Prop :=\n  C07 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification serverArchive serverCommand serverParallelism serverSampledUsage serverFinalMaxMemoryMebibytes loadedModelChecksum serverContextLength serverConcurrentRequestCount serverProcessedCount chatTemplateCheck responseTruncatedFlags responseCachedTokenCounts downloadedModel llmExchangeCheck ∧\n  (serverArchive.location = \"https://github.com/ggml-org/llama.cpp/releases/download/b12977/llama-b12977-bin-ubuntu-x64.tar.gz\" ∧ serverContextLength = 8192 ∧ serverConcurrentRequestCount = 1)",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": [
+          "R001_axiom",
+          "R003_axiom",
+          "R004_axiom",
+          "R050_axiom",
+          "R051_axiom",
+          "R052_axiom",
+          "R053_axiom",
+          "R054_axiom",
+          "R055_axiom",
+          "R056_axiom",
+          "R057_axiom",
+          "R058_axiom",
+          "R059_axiom",
+          "R073_axiom"
+        ]
+      }
     },
     {
       "id": "T08",
-      "premises": ["C07"],
+      "premises": [
+        "C07"
+      ],
       "content_proposition": "serverProcessedCount = 137 ∧ serverSampledUsage.peakMemoryMebibytes = 7091",
-      "explanation": "C07 が成り立つ。Lean に渡された、推論サーバーの出力にあるリクエストの処理の終わりの行の数は 137 であり、Lean に渡された、推論サーバーのプロセスの実行中に測ったメモリ使用量の最大は 7091 MiB である。"
+      "explanation": "C07 が成り立つ。Lean に渡された、推論サーバーの出力にあるリクエストの処理の終わりの行の数は 137 であり、Lean に渡された、推論サーバーのプロセスの実行中に測ったメモリ使用量の最大は 7091 MiB である。",
+      "proposition": "abbrev T08 (artifact : Artifact) (downloadedArtifactDigest : String) (verifiedCommit : String) (declarationChecksumAtExperimentRunCommit : String) (declarationChecksumAtVerification : String) (downloadedModel : DownloadedFile) (serverArchive : DownloadedFile) (serverCommand : List String) (serverParallelism : Parallelism) (serverSampledUsage : SampledUsage) (serverFinalMaxMemoryMebibytes : ℕ) (loadedModelChecksum : String) (serverContextLength : ℕ) (serverConcurrentRequestCount : ℕ) (serverProcessedCount : ℕ) (chatTemplateCheck : ChatTemplateCheck) (responseTruncatedFlags : List Bool) (responseCachedTokenCounts : List ℕ) (llmExchangeCheck : LlmExchangeCheck) : Prop :=\n  C07 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification serverArchive serverCommand serverParallelism serverSampledUsage serverFinalMaxMemoryMebibytes loadedModelChecksum serverContextLength serverConcurrentRequestCount serverProcessedCount chatTemplateCheck responseTruncatedFlags responseCachedTokenCounts downloadedModel llmExchangeCheck ∧\n  (serverProcessedCount = 137 ∧ serverSampledUsage.peakMemoryMebibytes = 7091)",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": [
+          "R001_axiom",
+          "R003_axiom",
+          "R004_axiom",
+          "R050_axiom",
+          "R051_axiom",
+          "R052_axiom",
+          "R053_axiom",
+          "R054_axiom",
+          "R055_axiom",
+          "R056_axiom",
+          "R057_axiom",
+          "R058_axiom",
+          "R059_axiom",
+          "R073_axiom"
+        ]
+      }
     },
     {
       "id": "T09",
-      "premises": ["C08"],
+      "premises": [
+        "C08"
+      ],
       "content_proposition": "observedPromptWrites = [(\"scigym_once.create_prompt\", 137)] ∧ promptTemplateCheck.promptCount = 137 ∧ promptTemplateCheck.mismatchedPromptCount = 0",
-      "explanation": "C08 が成り立つ。Lean に渡された、プロンプトのフォルダに書き込んだ関数と、ファイルの数は、scigym_once.create_prompt と 137 の 1 組である。Lean に渡された、宣言したひな形と比べたプロンプトの数は 137 であり、そのうち合わないものの数は 0 である。"
+      "explanation": "C08 が成り立つ。Lean に渡された、プロンプトのフォルダに書き込んだ関数と、ファイルの数は、scigym_once.create_prompt と 137 の 1 組である。Lean に渡された、宣言したひな形と比べたプロンプトの数は 137 であり、そのうち合わないものの数は 0 である。",
+      "proposition": "abbrev T09 (artifact : Artifact) (downloadedArtifactDigest : String) (verifiedCommit : String) (declarationChecksumAtExperimentRunCommit : String) (declarationChecksumAtVerification : String) (observedPromptWrites : List (String × ℕ)) (promptTemplateCheck : PromptTemplateCheck) (createPromptSpecificationCheck : SpecificationCheck) (createPromptCodeLocationFound : Bool) (createPromptTypeCheck : TypeCheck) (createPromptRangeCheck : RangeCheck) (createPromptConfigurationCheck : ConfigurationCheck) (createPromptBehaviorCheck : BehaviorCheck) (createPromptCodeJudgement : CodeJudgement) : Prop :=\n  C08 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification observedPromptWrites promptTemplateCheck createPromptSpecificationCheck createPromptCodeLocationFound createPromptTypeCheck createPromptRangeCheck createPromptConfigurationCheck createPromptBehaviorCheck createPromptCodeJudgement ∧\n  (observedPromptWrites = [(\"scigym_once.create_prompt\", 137)] ∧ promptTemplateCheck.promptCount = 137 ∧ promptTemplateCheck.mismatchedPromptCount = 0)",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": [
+          "R001_axiom",
+          "R003_axiom",
+          "R004_axiom",
+          "R074_axiom",
+          "R075_axiom",
+          "R076_axiom"
+        ],
+        "reliesOnLlmJudgement": [
+          "R083"
+        ]
+      }
     },
     {
       "id": "T10",
-      "premises": ["C09"],
+      "premises": [
+        "C09"
+      ],
       "content_proposition": "llmExchangeCheck.requestCount = 137 ∧ llmExchangeCheck.failedCount = 0",
-      "explanation": "C09 が成り立つ。Lean に渡された呼び出しの数は 137 であり、Lean に渡された失敗した呼び出しの数は 0 である。"
+      "explanation": "C09 が成り立つ。Lean に渡された呼び出しの数は 137 であり、Lean に渡された失敗した呼び出しの数は 0 である。",
+      "proposition": "abbrev T10 (artifact : Artifact) (downloadedArtifactDigest : String) (verifiedCommit : String) (declarationChecksumAtExperimentRunCommit : String) (declarationChecksumAtVerification : String) (observedPromptReads : List (String × ℕ)) (observedResponseWrites : List (String × ℕ)) (observedConnections : List (String × ℕ)) (llmExchangeCheck : LlmExchangeCheck) (responseSamplingSettings : List (List String)) (responseSeeds : List ℕ) (responseServerVersions : List String) (askSpecificationCheck : SpecificationCheck) (askCodeLocationFound : Bool) (askTypeCheck : TypeCheck) (askRangeCheck : RangeCheck) (askConfigurationCheck : ConfigurationCheck) (askBehaviorCheck : BehaviorCheck) (askCodeJudgement : CodeJudgement) : Prop :=\n  C09 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification observedConnections observedPromptReads observedResponseWrites llmExchangeCheck responseSamplingSettings responseSeeds responseServerVersions askSpecificationCheck askCodeLocationFound askTypeCheck askRangeCheck askConfigurationCheck askBehaviorCheck askCodeJudgement ∧\n  (llmExchangeCheck.requestCount = 137 ∧ llmExchangeCheck.failedCount = 0)",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": [
+          "R001_axiom",
+          "R003_axiom",
+          "R004_axiom",
+          "R086_axiom",
+          "R087_axiom",
+          "R089_axiom",
+          "R090_axiom",
+          "R109_axiom"
+        ],
+        "reliesOnLlmJudgement": [
+          "R097"
+        ]
+      }
     },
     {
       "id": "T11",
-      "premises": ["C09"],
+      "premises": [
+        "C09"
+      ],
       "content_proposition": "llmExchangeCheck.responseModels = [\"Qwen3-0.6B-Q8_0\"] ∧ llmExchangeCheck.requestSettings = [(\"max_tokens\", \"4096\"), (\"min_p\", \"0.0\"), (\"model\", \"\\\"Qwen3-0.6B-Q8_0\\\"\"), (\"repeat_penalty\", \"1.0\"), (\"seed\", \"0\"), (\"temperature\", \"0.6\"), (\"top_k\", \"20\"), (\"top_p\", \"0.95\")]",
-      "explanation": "C09 が成り立つ。Lean に渡された、レスポンスに載るモデルの名前は Qwen3-0.6B-Q8_0 の 1 つである。Lean に渡された、リクエストの欄の名前と値は、max_tokens が 4096、min_p が 0.0、model が \"Qwen3-0.6B-Q8_0\"、repeat_penalty が 1.0、seed が 0、temperature が 0.6、top_k が 20、top_p が 0.95 である。"
+      "explanation": "C09 が成り立つ。Lean に渡された、レスポンスに載るモデルの名前は Qwen3-0.6B-Q8_0 の 1 つである。Lean に渡された、リクエストの欄の名前と値は、max_tokens が 4096、min_p が 0.0、model が \"Qwen3-0.6B-Q8_0\"、repeat_penalty が 1.0、seed が 0、temperature が 0.6、top_k が 20、top_p が 0.95 である。",
+      "proposition": "abbrev T11 (artifact : Artifact) (downloadedArtifactDigest : String) (verifiedCommit : String) (declarationChecksumAtExperimentRunCommit : String) (declarationChecksumAtVerification : String) (observedPromptReads : List (String × ℕ)) (observedResponseWrites : List (String × ℕ)) (observedConnections : List (String × ℕ)) (llmExchangeCheck : LlmExchangeCheck) (responseSamplingSettings : List (List String)) (responseSeeds : List ℕ) (responseServerVersions : List String) (askSpecificationCheck : SpecificationCheck) (askCodeLocationFound : Bool) (askTypeCheck : TypeCheck) (askRangeCheck : RangeCheck) (askConfigurationCheck : ConfigurationCheck) (askBehaviorCheck : BehaviorCheck) (askCodeJudgement : CodeJudgement) : Prop :=\n  C09 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification observedConnections observedPromptReads observedResponseWrites llmExchangeCheck responseSamplingSettings responseSeeds responseServerVersions askSpecificationCheck askCodeLocationFound askTypeCheck askRangeCheck askConfigurationCheck askBehaviorCheck askCodeJudgement ∧\n  (llmExchangeCheck.responseModels = [\"Qwen3-0.6B-Q8_0\"] ∧ llmExchangeCheck.requestSettings = [(\"max_tokens\", \"4096\"), (\"min_p\", \"0.0\"), (\"model\", \"\\\"Qwen3-0.6B-Q8_0\\\"\"), (\"repeat_penalty\", \"1.0\"), (\"seed\", \"0\"), (\"temperature\", \"0.6\"), (\"top_k\", \"20\"), (\"top_p\", \"0.95\")])",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": [
+          "R001_axiom",
+          "R003_axiom",
+          "R004_axiom",
+          "R086_axiom",
+          "R087_axiom",
+          "R089_axiom",
+          "R090_axiom",
+          "R109_axiom"
+        ],
+        "reliesOnLlmJudgement": [
+          "R097"
+        ]
+      }
     },
     {
       "id": "T12",
-      "premises": ["C09"],
+      "premises": [
+        "C09"
+      ],
       "content_proposition": "responseSeeds.length = 137 ∧ (∀ seed ∈ responseSeeds, seed = 0) ∧ (∀ version ∈ responseServerVersions, version = \"b12977-1579b0254\")",
-      "explanation": "C09 が成り立つ。Lean に渡された、レスポンスごとの、推論サーバーが実際に使ったシードは 137 個あり、どれも 0 である。Lean に渡された、レスポンスごとの、推論サーバーが応答に載せた版は、どれも b12977-1579b0254 である。"
+      "explanation": "C09 が成り立つ。Lean に渡された、レスポンスごとの、推論サーバーが実際に使ったシードは 137 個あり、どれも 0 である。Lean に渡された、レスポンスごとの、推論サーバーが応答に載せた版は、どれも b12977-1579b0254 である。",
+      "proposition": "abbrev T12 (artifact : Artifact) (downloadedArtifactDigest : String) (verifiedCommit : String) (declarationChecksumAtExperimentRunCommit : String) (declarationChecksumAtVerification : String) (observedPromptReads : List (String × ℕ)) (observedResponseWrites : List (String × ℕ)) (observedConnections : List (String × ℕ)) (llmExchangeCheck : LlmExchangeCheck) (responseSamplingSettings : List (List String)) (responseSeeds : List ℕ) (responseServerVersions : List String) (askSpecificationCheck : SpecificationCheck) (askCodeLocationFound : Bool) (askTypeCheck : TypeCheck) (askRangeCheck : RangeCheck) (askConfigurationCheck : ConfigurationCheck) (askBehaviorCheck : BehaviorCheck) (askCodeJudgement : CodeJudgement) : Prop :=\n  C09 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification observedConnections observedPromptReads observedResponseWrites llmExchangeCheck responseSamplingSettings responseSeeds responseServerVersions askSpecificationCheck askCodeLocationFound askTypeCheck askRangeCheck askConfigurationCheck askBehaviorCheck askCodeJudgement ∧\n  (responseSeeds.length = 137 ∧ (∀ seed ∈ responseSeeds, seed = 0) ∧ (∀ version ∈ responseServerVersions, version = \"b12977-1579b0254\"))",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": [
+          "R001_axiom",
+          "R003_axiom",
+          "R004_axiom",
+          "R086_axiom",
+          "R087_axiom",
+          "R089_axiom",
+          "R090_axiom",
+          "R109_axiom"
+        ],
+        "reliesOnLlmJudgement": [
+          "R097"
+        ]
+      }
     },
     {
       "id": "T13",
-      "premises": ["C10"],
+      "premises": [
+        "C10"
+      ],
       "content_proposition": "submissionCheck.submissionCount = 137 ∧ submissionCheck.emptyCount = 1",
-      "explanation": "C10 が成り立つ。Lean に渡された提出の数は 137 であり、そのうち空のものの数は 1 である。"
+      "explanation": "C10 が成り立つ。Lean に渡された提出の数は 137 であり、そのうち空のものの数は 1 である。",
+      "proposition": "abbrev T13 (artifact : Artifact) (downloadedArtifactDigest : String) (verifiedCommit : String) (declarationChecksumAtExperimentRunCommit : String) (declarationChecksumAtVerification : String) (llmExchangeCheck : LlmExchangeCheck) (observedResponseReads : List (String × ℕ)) (observedSubmissionWrites : List (String × ℕ)) (submissionCheck : SubmissionCheck) (extractSpecificationCheck : SpecificationCheck) (extractCodeLocationFound : Bool) (extractTypeCheck : TypeCheck) (extractRangeCheck : RangeCheck) (extractConfigurationCheck : ConfigurationCheck) (extractBehaviorCheck : BehaviorCheck) (extractCodeJudgement : CodeJudgement) : Prop :=\n  C10 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification observedResponseReads observedSubmissionWrites submissionCheck extractSpecificationCheck extractCodeLocationFound extractTypeCheck extractRangeCheck extractConfigurationCheck extractBehaviorCheck extractCodeJudgement llmExchangeCheck ∧\n  (submissionCheck.submissionCount = 137 ∧ submissionCheck.emptyCount = 1)",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": [
+          "R001_axiom",
+          "R003_axiom",
+          "R004_axiom",
+          "R110_axiom",
+          "R111_axiom",
+          "R112_axiom"
+        ],
+        "reliesOnLlmJudgement": [
+          "R119"
+        ]
+      }
     },
     {
       "id": "T14",
-      "premises": ["C11"],
+      "premises": [
+        "C11"
+      ],
       "content_proposition": "scoreValues.length = 137 ∧ (∀ score ∈ scoreValues, score = 1) ∧ (∀ evaluated ∈ submissionEvaluatedFlags, evaluated = false)",
-      "explanation": "C11 が成り立つ。Lean に渡された、問題ごとの STE は 137 個あり、どれも 1 である。Lean に渡された、問題ごとの、提出を採点できたかは、どれも false である。"
+      "explanation": "C11 が成り立つ。Lean に渡された、問題ごとの STE は 137 個あり、どれも 1 である。Lean に渡された、問題ごとの、提出を採点できたかは、どれも false である。",
+      "proposition": "abbrev T14 (artifact : Artifact) (downloadedArtifactDigest : String) (verifiedCommit : String) (declarationChecksumAtExperimentRunCommit : String) (declarationChecksumAtVerification : String) (observedAnswerReads : List (String × ℕ)) (submissionCheck : SubmissionCheck) (observedSubmissionReads : List (String × ℕ)) (observedScoreWrites : List (String × ℕ)) (evaluateCorrespondence : CorrespondenceCheck) (scoreValues : List ℚ) (submissionEvaluatedFlags : List Bool) (evaluateSpecificationCheck : SpecificationCheck) (evaluateCodeLocationFound : Bool) (evaluateTypeCheck : TypeCheck) (evaluateRangeCheck : RangeCheck) (evaluateConfigurationCheck : ConfigurationCheck) (evaluateBehaviorCheck : BehaviorCheck) (evaluateCodeJudgement : CodeJudgement) : Prop :=\n  C11 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification observedSubmissionReads observedScoreWrites evaluateCorrespondence scoreValues submissionEvaluatedFlags evaluateSpecificationCheck evaluateCodeLocationFound evaluateTypeCheck evaluateRangeCheck evaluateConfigurationCheck evaluateBehaviorCheck evaluateCodeJudgement observedAnswerReads submissionCheck ∧\n  (scoreValues.length = 137 ∧ (∀ score ∈ scoreValues, score = 1) ∧ (∀ evaluated ∈ submissionEvaluatedFlags, evaluated = false))",
+      "result": {
+        "status": "unverified",
+        "reason": "値が取れない: evaluateCodeJudgement（スキーマに、検証済みの値が無い）"
+      }
     },
     {
       "id": "T15",
-      "premises": ["C11", "C12"],
+      "premises": [
+        "C11",
+        "C12"
+      ],
       "content_proposition": "experimentRunCount = 1 ∧ scoreValues.length = 137 ∧ outputMeanError = 1",
-      "explanation": "C11、C12 が成り立つ。Lean に渡された本番の run の数は 1、Lean に渡された、問題ごとの STE の数は 137、Lean に渡された、実験コードが出力した STE の単純平均は 1 である。"
+      "explanation": "C11、C12 が成り立つ。Lean に渡された本番の run の数は 1、Lean に渡された、問題ごとの STE の数は 137、Lean に渡された、実験コードが出力した STE の単純平均は 1 である。",
+      "proposition": "abbrev T15 (artifact : Artifact) (downloadedArtifactDigest : String) (verifiedCommit : String) (declarationChecksumAtExperimentRunCommit : String) (declarationChecksumAtVerification : String) (observedAnswerReads : List (String × ℕ)) (submissionCheck : SubmissionCheck) (observedSubmissionReads : List (String × ℕ)) (observedScoreWrites : List (String × ℕ)) (evaluateCorrespondence : CorrespondenceCheck) (scoreValues : List ℚ) (submissionEvaluatedFlags : List Bool) (observedScoreReads : List (String × ℕ)) (observedOutputWriters : List String) (outputMeanError : ℚ) (experimentRunCount : ℕ) (evaluateSpecificationCheck : SpecificationCheck) (evaluateCodeLocationFound : Bool) (evaluateTypeCheck : TypeCheck) (evaluateRangeCheck : RangeCheck) (evaluateConfigurationCheck : ConfigurationCheck) (evaluateBehaviorCheck : BehaviorCheck) (evaluateCodeJudgement : CodeJudgement) (meanSpecificationCheck : SpecificationCheck) (meanCodeLocationFound : Bool) (meanTypeCheck : TypeCheck) (meanRangeCheck : RangeCheck) (meanConfigurationCheck : ConfigurationCheck) (meanBehaviorCheck : BehaviorCheck) (meanCodeJudgement : CodeJudgement) : Prop :=\n  C11 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification observedSubmissionReads observedScoreWrites evaluateCorrespondence scoreValues submissionEvaluatedFlags evaluateSpecificationCheck evaluateCodeLocationFound evaluateTypeCheck evaluateRangeCheck evaluateConfigurationCheck evaluateBehaviorCheck evaluateCodeJudgement observedAnswerReads submissionCheck ∧\n  C12 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification observedScoreReads observedOutputWriters outputMeanError experimentRunCount meanSpecificationCheck meanCodeLocationFound meanTypeCheck meanRangeCheck meanConfigurationCheck meanBehaviorCheck meanCodeJudgement scoreValues ∧\n  (experimentRunCount = 1 ∧ scoreValues.length = 137 ∧ outputMeanError = 1)",
+      "result": {
+        "status": "unverified",
+        "reason": "値が取れない: evaluateCodeJudgement（スキーマに、検証済みの値が無い）",
+        "reliesOnLlmJudgement": [
+          "R151"
+        ]
+      }
     },
     {
       "id": "T16",
-      "premises": ["C13"],
+      "premises": [
+        "C13"
+      ],
       "content_proposition": "citedStudyCheck.source = \"github:auto-res2/formal-first-scigym-2@d0d45c750c1819a1b10fd538244bac751451e24c\"",
-      "explanation": "C13 が成り立つ。Lean に渡された、引用する研究の取得元は github:auto-res2/formal-first-scigym-2@d0d45c750c1819a1b10fd538244bac751451e24c である。"
+      "explanation": "C13 が成り立つ。Lean に渡された、引用する研究の取得元は github:auto-res2/formal-first-scigym-2@d0d45c750c1819a1b10fd538244bac751451e24c である。",
+      "proposition": "abbrev T16 (artifact : Artifact) (downloadedArtifactDigest : String) (verifiedCommit : String) (declarationChecksumAtExperimentRunCommit : String) (declarationChecksumAtVerification : String) (agentLogCheck : AgentLogCheck) (citedStudyCheck : CitedStudyCheck) (userGithubCommits : List String) : Prop :=\n  C13 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification userGithubCommits citedStudyCheck agentLogCheck ∧\n  (citedStudyCheck.source = \"github:auto-res2/formal-first-scigym-2@d0d45c750c1819a1b10fd538244bac751451e24c\")",
+      "result": {
+        "status": "unverified",
+        "reason": "値が取れない: agentLogCheck（スキーマに、検証済みの値が無い）、userGithubCommits（スキーマに、検証済みの値が無い）"
+      }
     },
     {
       "id": "T17",
-      "premises": ["C13", "C14"],
+      "premises": [
+        "C13",
+        "C14"
+      ],
       "content_proposition": "citedStudyCheck.value = 1",
-      "explanation": "C13、C14 が成り立つ。Lean に渡された、引用する研究のスキーマから読んだ値は 1 である。"
+      "explanation": "C13、C14 が成り立つ。Lean に渡された、引用する研究のスキーマから読んだ値は 1 である。",
+      "proposition": "abbrev T17 (artifact : Artifact) (downloadedArtifactDigest : String) (verifiedCommit : String) (declarationChecksumAtExperimentRunCommit : String) (declarationChecksumAtVerification : String) (agentLogCheck : AgentLogCheck) (citedStudyCheck : CitedStudyCheck) (userGithubCommits : List String) : Prop :=\n  C13 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification userGithubCommits citedStudyCheck agentLogCheck ∧\n  C14 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification citedStudyCheck ∧\n  (citedStudyCheck.value = 1)",
+      "result": {
+        "status": "unverified",
+        "reason": "値が取れない: agentLogCheck（スキーマに、検証済みの値が無い）、userGithubCommits（スキーマに、検証済みの値が無い）"
+      }
     },
     {
       "id": "T18",
-      "premises": ["C15"],
+      "premises": [
+        "C15"
+      ],
       "content_proposition": "citedDeclarationCheck.differingItems = [\"L01\", \"C07\", \"C08\", \"C09\", \"C13\", \"C14\", \"C15\", \"P01\"]",
-      "explanation": "C15 が成り立つ。Lean に渡された、宣言が引用する研究と違う番号は、L01、C07、C08、C09、C13、C14、C15、P01 である。"
+      "explanation": "C15 が成り立つ。Lean に渡された、宣言が引用する研究と違う番号は、L01、C07、C08、C09、C13、C14、C15、P01 である。",
+      "proposition": "abbrev T18 (artifact : Artifact) (downloadedArtifactDigest : String) (verifiedCommit : String) (declarationChecksumAtExperimentRunCommit : String) (declarationChecksumAtVerification : String) (citedDeclarationCheck : CitedDeclarationCheck) (citedCodeCheck : CitedCodeCheck) : Prop :=\n  C15 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification citedDeclarationCheck citedCodeCheck ∧\n  (citedDeclarationCheck.differingItems = [\"L01\", \"C07\", \"C08\", \"C09\", \"C13\", \"C14\", \"C15\", \"P01\"])",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": [
+          "R001_axiom",
+          "R003_axiom",
+          "R004_axiom"
+        ]
+      }
     },
     {
       "id": "T19",
-      "premises": ["C15"],
+      "premises": [
+        "C15"
+      ],
       "content_proposition": "citedCodeCheck.differingItems = [\"C08\"]",
-      "explanation": "C15 が成り立つ。Lean に渡された、実験コードが引用する研究と違う番号は、C08 である。"
+      "explanation": "C15 が成り立つ。Lean に渡された、実験コードが引用する研究と違う番号は、C08 である。",
+      "proposition": "abbrev T19 (artifact : Artifact) (downloadedArtifactDigest : String) (verifiedCommit : String) (declarationChecksumAtExperimentRunCommit : String) (declarationChecksumAtVerification : String) (citedDeclarationCheck : CitedDeclarationCheck) (citedCodeCheck : CitedCodeCheck) : Prop :=\n  C15 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification citedDeclarationCheck citedCodeCheck ∧\n  (citedCodeCheck.differingItems = [\"C08\"])",
+      "result": {
+        "status": "verified",
+        "verdict": "真",
+        "axioms": [
+          "R001_axiom",
+          "R003_axiom",
+          "R004_axiom"
+        ]
+      }
     },
     {
       "id": "T20",
-      "premises": ["C02", "C03", "C04", "C05", "C06", "C07", "C08", "C09", "C10", "C11", "C12", "C13", "C14", "C15"],
+      "premises": [
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C14",
+        "C15"
+      ],
       "content_proposition": "outputMeanError < C14.value.value",
-      "explanation": "C02、C03、C04、C05、C06、C07、C08、C09、C10、C11、C12、C13、C14、C15 が、すべて成り立つ。Lean に渡された、実験コードが出力した STE の単純平均は、C14 で参照した記載より小さい。"
+      "explanation": "C02、C03、C04、C05、C06、C07、C08、C09、C10、C11、C12、C13、C14、C15 が、すべて成り立つ。Lean に渡された、実験コードが出力した STE の単純平均は、C14 で参照した記載より小さい。",
+      "proposition": "abbrev T20 (artifact : Artifact) (downloadedArtifactDigest : String) (verifiedCommit : String) (declarationChecksumAtExperimentRunCommit : String) (declarationChecksumAtVerification : String) (agentLogCheck : AgentLogCheck) (observedEnvironment : Environment) (configuredParallelism : Parallelism) (sampledUsage : SampledUsage) (finalMaxMemoryMebibytes : ℕ) (observedLanguage : String) (observedDependencies : List (String × String)) (observedGitDependencies : List (List String)) (observedSetupCommand : List String) (observedCommand : List String) (observedEnvironmentVariables : List (String × String)) (downloaded : Dataset) (observedInputReads : List (String × ℕ)) (observedAnswerReads : List (String × ℕ)) (observedDataWriters : List String) (downloadedModel : DownloadedFile) (serverArchive : DownloadedFile) (serverCommand : List String) (serverParallelism : Parallelism) (serverSampledUsage : SampledUsage) (serverFinalMaxMemoryMebibytes : ℕ) (loadedModelChecksum : String) (serverContextLength : ℕ) (serverConcurrentRequestCount : ℕ) (serverProcessedCount : ℕ) (chatTemplateCheck : ChatTemplateCheck) (responseTruncatedFlags : List Bool) (responseCachedTokenCounts : List ℕ) (observedPromptWrites : List (String × ℕ)) (promptTemplateCheck : PromptTemplateCheck) (observedPromptReads : List (String × ℕ)) (observedResponseWrites : List (String × ℕ)) (observedConnections : List (String × ℕ)) (llmExchangeCheck : LlmExchangeCheck) (responseSamplingSettings : List (List String)) (responseSeeds : List ℕ) (responseServerVersions : List String) (observedResponseReads : List (String × ℕ)) (observedSubmissionWrites : List (String × ℕ)) (submissionCheck : SubmissionCheck) (observedSubmissionReads : List (String × ℕ)) (observedScoreWrites : List (String × ℕ)) (evaluateCorrespondence : CorrespondenceCheck) (scoreValues : List ℚ) (submissionEvaluatedFlags : List Bool) (observedScoreReads : List (String × ℕ)) (observedOutputWriters : List String) (outputMeanError : ℚ) (experimentRunCount : ℕ) (citedStudyCheck : CitedStudyCheck) (userGithubCommits : List String) (citedDeclarationCheck : CitedDeclarationCheck) (citedCodeCheck : CitedCodeCheck) (readPartialSpecificationCheck : SpecificationCheck) (readPartialCodeLocationFound : Bool) (readPartialTypeCheck : TypeCheck) (readPartialRangeCheck : RangeCheck) (readPartialConfigurationCheck : ConfigurationCheck) (readPartialBehaviorCheck : BehaviorCheck) (readPartialCodeJudgement : CodeJudgement) (createPromptSpecificationCheck : SpecificationCheck) (createPromptCodeLocationFound : Bool) (createPromptTypeCheck : TypeCheck) (createPromptRangeCheck : RangeCheck) (createPromptConfigurationCheck : ConfigurationCheck) (createPromptBehaviorCheck : BehaviorCheck) (createPromptCodeJudgement : CodeJudgement) (askSpecificationCheck : SpecificationCheck) (askCodeLocationFound : Bool) (askTypeCheck : TypeCheck) (askRangeCheck : RangeCheck) (askConfigurationCheck : ConfigurationCheck) (askBehaviorCheck : BehaviorCheck) (askCodeJudgement : CodeJudgement) (extractSpecificationCheck : SpecificationCheck) (extractCodeLocationFound : Bool) (extractTypeCheck : TypeCheck) (extractRangeCheck : RangeCheck) (extractConfigurationCheck : ConfigurationCheck) (extractBehaviorCheck : BehaviorCheck) (extractCodeJudgement : CodeJudgement) (evaluateSpecificationCheck : SpecificationCheck) (evaluateCodeLocationFound : Bool) (evaluateTypeCheck : TypeCheck) (evaluateRangeCheck : RangeCheck) (evaluateConfigurationCheck : ConfigurationCheck) (evaluateBehaviorCheck : BehaviorCheck) (evaluateCodeJudgement : CodeJudgement) (meanSpecificationCheck : SpecificationCheck) (meanCodeLocationFound : Bool) (meanTypeCheck : TypeCheck) (meanRangeCheck : RangeCheck) (meanConfigurationCheck : ConfigurationCheck) (meanBehaviorCheck : BehaviorCheck) (meanCodeJudgement : CodeJudgement) : Prop :=\n  C02 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification observedEnvironment configuredParallelism sampledUsage finalMaxMemoryMebibytes ∧\n  C03 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification observedLanguage observedDependencies observedGitDependencies observedSetupCommand observedCommand observedEnvironmentVariables ∧\n  C04 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification downloaded ∧\n  C05 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification observedInputReads observedAnswerReads observedDataWriters readPartialSpecificationCheck readPartialCodeLocationFound readPartialTypeCheck readPartialRangeCheck readPartialConfigurationCheck readPartialBehaviorCheck readPartialCodeJudgement agentLogCheck ∧\n  C06 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification downloadedModel ∧\n  C07 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification serverArchive serverCommand serverParallelism serverSampledUsage serverFinalMaxMemoryMebibytes loadedModelChecksum serverContextLength serverConcurrentRequestCount serverProcessedCount chatTemplateCheck responseTruncatedFlags responseCachedTokenCounts downloadedModel llmExchangeCheck ∧\n  C08 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification observedPromptWrites promptTemplateCheck createPromptSpecificationCheck createPromptCodeLocationFound createPromptTypeCheck createPromptRangeCheck createPromptConfigurationCheck createPromptBehaviorCheck createPromptCodeJudgement ∧\n  C09 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification observedConnections observedPromptReads observedResponseWrites llmExchangeCheck responseSamplingSettings responseSeeds responseServerVersions askSpecificationCheck askCodeLocationFound askTypeCheck askRangeCheck askConfigurationCheck askBehaviorCheck askCodeJudgement ∧\n  C10 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification observedResponseReads observedSubmissionWrites submissionCheck extractSpecificationCheck extractCodeLocationFound extractTypeCheck extractRangeCheck extractConfigurationCheck extractBehaviorCheck extractCodeJudgement llmExchangeCheck ∧\n  C11 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification observedSubmissionReads observedScoreWrites evaluateCorrespondence scoreValues submissionEvaluatedFlags evaluateSpecificationCheck evaluateCodeLocationFound evaluateTypeCheck evaluateRangeCheck evaluateConfigurationCheck evaluateBehaviorCheck evaluateCodeJudgement observedAnswerReads submissionCheck ∧\n  C12 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification observedScoreReads observedOutputWriters outputMeanError experimentRunCount meanSpecificationCheck meanCodeLocationFound meanTypeCheck meanRangeCheck meanConfigurationCheck meanBehaviorCheck meanCodeJudgement scoreValues ∧\n  C13 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification userGithubCommits citedStudyCheck agentLogCheck ∧\n  C14 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification citedStudyCheck ∧\n  C15 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification citedDeclarationCheck citedCodeCheck ∧\n  (outputMeanError < C14.value.value)",
+      "result": {
+        "status": "unverified",
+        "reason": "値が取れない: agentLogCheck（スキーマに、検証済みの値が無い）、evaluateCodeJudgement（スキーマに、検証済みの値が無い）、userGithubCommits（スキーマに、検証済みの値が無い）",
+        "reliesOnLlmJudgement": [
+          "R040",
+          "R083",
+          "R097",
+          "R119",
+          "R151"
+        ]
+      }
     },
     {
       "id": "T21",
-      "premises": ["C02", "C03", "C04", "C05", "C06", "C07", "C08", "C09", "C10", "C11", "C12", "C13", "C14", "C15"],
+      "premises": [
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C14",
+        "C15"
+      ],
       "content_proposition": "outputMeanError = C14.value.value",
-      "explanation": "C02、C03、C04、C05、C06、C07、C08、C09、C10、C11、C12、C13、C14、C15 が、すべて成り立つ。Lean に渡された、実験コードが出力した STE の単純平均は、C14 で参照した記載と等しい。"
+      "explanation": "C02、C03、C04、C05、C06、C07、C08、C09、C10、C11、C12、C13、C14、C15 が、すべて成り立つ。Lean に渡された、実験コードが出力した STE の単純平均は、C14 で参照した記載と等しい。",
+      "proposition": "abbrev T21 (artifact : Artifact) (downloadedArtifactDigest : String) (verifiedCommit : String) (declarationChecksumAtExperimentRunCommit : String) (declarationChecksumAtVerification : String) (agentLogCheck : AgentLogCheck) (observedEnvironment : Environment) (configuredParallelism : Parallelism) (sampledUsage : SampledUsage) (finalMaxMemoryMebibytes : ℕ) (observedLanguage : String) (observedDependencies : List (String × String)) (observedGitDependencies : List (List String)) (observedSetupCommand : List String) (observedCommand : List String) (observedEnvironmentVariables : List (String × String)) (downloaded : Dataset) (observedInputReads : List (String × ℕ)) (observedAnswerReads : List (String × ℕ)) (observedDataWriters : List String) (downloadedModel : DownloadedFile) (serverArchive : DownloadedFile) (serverCommand : List String) (serverParallelism : Parallelism) (serverSampledUsage : SampledUsage) (serverFinalMaxMemoryMebibytes : ℕ) (loadedModelChecksum : String) (serverContextLength : ℕ) (serverConcurrentRequestCount : ℕ) (serverProcessedCount : ℕ) (chatTemplateCheck : ChatTemplateCheck) (responseTruncatedFlags : List Bool) (responseCachedTokenCounts : List ℕ) (observedPromptWrites : List (String × ℕ)) (promptTemplateCheck : PromptTemplateCheck) (observedPromptReads : List (String × ℕ)) (observedResponseWrites : List (String × ℕ)) (observedConnections : List (String × ℕ)) (llmExchangeCheck : LlmExchangeCheck) (responseSamplingSettings : List (List String)) (responseSeeds : List ℕ) (responseServerVersions : List String) (observedResponseReads : List (String × ℕ)) (observedSubmissionWrites : List (String × ℕ)) (submissionCheck : SubmissionCheck) (observedSubmissionReads : List (String × ℕ)) (observedScoreWrites : List (String × ℕ)) (evaluateCorrespondence : CorrespondenceCheck) (scoreValues : List ℚ) (submissionEvaluatedFlags : List Bool) (observedScoreReads : List (String × ℕ)) (observedOutputWriters : List String) (outputMeanError : ℚ) (experimentRunCount : ℕ) (citedStudyCheck : CitedStudyCheck) (userGithubCommits : List String) (citedDeclarationCheck : CitedDeclarationCheck) (citedCodeCheck : CitedCodeCheck) (readPartialSpecificationCheck : SpecificationCheck) (readPartialCodeLocationFound : Bool) (readPartialTypeCheck : TypeCheck) (readPartialRangeCheck : RangeCheck) (readPartialConfigurationCheck : ConfigurationCheck) (readPartialBehaviorCheck : BehaviorCheck) (readPartialCodeJudgement : CodeJudgement) (createPromptSpecificationCheck : SpecificationCheck) (createPromptCodeLocationFound : Bool) (createPromptTypeCheck : TypeCheck) (createPromptRangeCheck : RangeCheck) (createPromptConfigurationCheck : ConfigurationCheck) (createPromptBehaviorCheck : BehaviorCheck) (createPromptCodeJudgement : CodeJudgement) (askSpecificationCheck : SpecificationCheck) (askCodeLocationFound : Bool) (askTypeCheck : TypeCheck) (askRangeCheck : RangeCheck) (askConfigurationCheck : ConfigurationCheck) (askBehaviorCheck : BehaviorCheck) (askCodeJudgement : CodeJudgement) (extractSpecificationCheck : SpecificationCheck) (extractCodeLocationFound : Bool) (extractTypeCheck : TypeCheck) (extractRangeCheck : RangeCheck) (extractConfigurationCheck : ConfigurationCheck) (extractBehaviorCheck : BehaviorCheck) (extractCodeJudgement : CodeJudgement) (evaluateSpecificationCheck : SpecificationCheck) (evaluateCodeLocationFound : Bool) (evaluateTypeCheck : TypeCheck) (evaluateRangeCheck : RangeCheck) (evaluateConfigurationCheck : ConfigurationCheck) (evaluateBehaviorCheck : BehaviorCheck) (evaluateCodeJudgement : CodeJudgement) (meanSpecificationCheck : SpecificationCheck) (meanCodeLocationFound : Bool) (meanTypeCheck : TypeCheck) (meanRangeCheck : RangeCheck) (meanConfigurationCheck : ConfigurationCheck) (meanBehaviorCheck : BehaviorCheck) (meanCodeJudgement : CodeJudgement) : Prop :=\n  C02 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification observedEnvironment configuredParallelism sampledUsage finalMaxMemoryMebibytes ∧\n  C03 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification observedLanguage observedDependencies observedGitDependencies observedSetupCommand observedCommand observedEnvironmentVariables ∧\n  C04 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification downloaded ∧\n  C05 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification observedInputReads observedAnswerReads observedDataWriters readPartialSpecificationCheck readPartialCodeLocationFound readPartialTypeCheck readPartialRangeCheck readPartialConfigurationCheck readPartialBehaviorCheck readPartialCodeJudgement agentLogCheck ∧\n  C06 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification downloadedModel ∧\n  C07 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification serverArchive serverCommand serverParallelism serverSampledUsage serverFinalMaxMemoryMebibytes loadedModelChecksum serverContextLength serverConcurrentRequestCount serverProcessedCount chatTemplateCheck responseTruncatedFlags responseCachedTokenCounts downloadedModel llmExchangeCheck ∧\n  C08 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification observedPromptWrites promptTemplateCheck createPromptSpecificationCheck createPromptCodeLocationFound createPromptTypeCheck createPromptRangeCheck createPromptConfigurationCheck createPromptBehaviorCheck createPromptCodeJudgement ∧\n  C09 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification observedConnections observedPromptReads observedResponseWrites llmExchangeCheck responseSamplingSettings responseSeeds responseServerVersions askSpecificationCheck askCodeLocationFound askTypeCheck askRangeCheck askConfigurationCheck askBehaviorCheck askCodeJudgement ∧\n  C10 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification observedResponseReads observedSubmissionWrites submissionCheck extractSpecificationCheck extractCodeLocationFound extractTypeCheck extractRangeCheck extractConfigurationCheck extractBehaviorCheck extractCodeJudgement llmExchangeCheck ∧\n  C11 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification observedSubmissionReads observedScoreWrites evaluateCorrespondence scoreValues submissionEvaluatedFlags evaluateSpecificationCheck evaluateCodeLocationFound evaluateTypeCheck evaluateRangeCheck evaluateConfigurationCheck evaluateBehaviorCheck evaluateCodeJudgement observedAnswerReads submissionCheck ∧\n  C12 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification observedScoreReads observedOutputWriters outputMeanError experimentRunCount meanSpecificationCheck meanCodeLocationFound meanTypeCheck meanRangeCheck meanConfigurationCheck meanBehaviorCheck meanCodeJudgement scoreValues ∧\n  C13 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification userGithubCommits citedStudyCheck agentLogCheck ∧\n  C14 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification citedStudyCheck ∧\n  C15 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification citedDeclarationCheck citedCodeCheck ∧\n  (outputMeanError = C14.value.value)",
+      "result": {
+        "status": "unverified",
+        "reason": "値が取れない: agentLogCheck（スキーマに、検証済みの値が無い）、evaluateCodeJudgement（スキーマに、検証済みの値が無い）、userGithubCommits（スキーマに、検証済みの値が無い）",
+        "reliesOnLlmJudgement": [
+          "R040",
+          "R083",
+          "R097",
+          "R119",
+          "R151"
+        ]
+      }
     }
   ]
 }
