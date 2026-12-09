@@ -1,4 +1,59 @@
 {
+  "paper": {
+    "title": "小さな言語モデルによる SBML の反応の復元: プロンプトに答えの形の指示と例を足す手法",
+    "sections": [
+      {
+        "heading": "計算環境",
+        "targets": [
+          "T01",
+          "T02",
+          "T03"
+        ]
+      },
+      {
+        "heading": "データとモデル",
+        "targets": [
+          "T04",
+          "T05",
+          "T06"
+        ]
+      },
+      {
+        "heading": "推論サーバー",
+        "targets": [
+          "T07",
+          "T08"
+        ]
+      },
+      {
+        "heading": "プロンプトと LLM の呼び出し",
+        "targets": [
+          "T09",
+          "T10",
+          "T11",
+          "T12"
+        ]
+      },
+      {
+        "heading": "提出と評価",
+        "targets": [
+          "T13",
+          "T14",
+          "T15"
+        ]
+      },
+      {
+        "heading": "引用する研究との比較",
+        "targets": [
+          "T16",
+          "T17",
+          "T20",
+          "T21"
+        ]
+      }
+    ]
+  },
+  "sentence_check_model": "rikyu/kimi-k3.1-pro",
   "target_claims": [
     {
       "id": "T01",
@@ -22,7 +77,8 @@
           "R011_axiom",
           "R012_axiom"
         ]
-      }
+      },
+      "sentence": "計算機の CPU は \\schema{value:observedEnvironment.cpuModel}、論理 CPU の数は \\schema{value:observedEnvironment.logicalCpuCount}、メモリの容量は \\schema{value:observedEnvironment.memoryGibibytes} GiB である。"
     },
     {
       "id": "T02",
@@ -46,7 +102,8 @@
           "R011_axiom",
           "R012_axiom"
         ]
-      }
+      },
+      "sentence": "計算機の OS は \\schema{value:observedEnvironment.osName} \\schema{value:observedEnvironment.osVersion} で、GPU は無く、台数は \\schema{value:observedEnvironment.nodeCount} である。"
     },
     {
       "id": "T03",
@@ -68,7 +125,8 @@
           "R020_axiom",
           "R021_axiom"
         ]
-      }
+      },
+      "sentence": "実験を実行した処理系は \\schema{value:observedLanguage} で、git から入れたライブラリは、\\schema{value:observedGitDependencies.0.1} の commit \\schema{value:observedGitDependencies.0.2} の \\schema{value:observedGitDependencies.0.0} だけである。"
     },
     {
       "id": "T04",
@@ -89,7 +147,8 @@
           "R026_axiom",
           "R027_axiom"
         ]
-      }
+      },
+      "sentence": "データセットは \\schema{value:downloaded.name} で、\\schema{value:downloaded.location} から取得し、そのチェックサムは \\schema{value:downloaded.checksum} である。"
     },
     {
       "id": "T05",
@@ -106,7 +165,8 @@
         "reliesOnLlmJudgement": [
           "R040"
         ]
-      }
+      },
+      "sentence": "データセット \\schema{value:downloaded.name} の入力のファイルの中身をすべて読んだ関数は scigym\\_once.read\\_partial\\_model だけで、読んだファイルは \\schema{value:observedInputReads.scigym_once.read_partial_model} 個である。"
     },
     {
       "id": "T06",
@@ -127,7 +187,8 @@
           "R046_axiom",
           "R047_axiom"
         ]
-      }
+      },
+      "sentence": "モデルは \\schema{value:downloadedModel.location} から取得し、そのチェックサムは \\schema{value:downloadedModel.checksum} である。"
     },
     {
       "id": "T07",
@@ -156,7 +217,8 @@
           "R059_axiom",
           "R073_axiom"
         ]
-      }
+      },
+      "sentence": "推論サーバーは \\schema{value:serverArchive.location} から取得し、推論サーバーが答えたコンテキスト長は \\schema{value:serverContextLength}、リクエストの同時処理数は \\schema{value:serverConcurrentRequestCount} である。"
     },
     {
       "id": "T08",
@@ -185,7 +247,8 @@
           "R059_axiom",
           "R073_axiom"
         ]
-      }
+      },
+      "sentence": "推論サーバーの出力には、リクエストの処理の終わりの行が \\schema{value:serverProcessedCount} 行あり、推論サーバーのプロセスのメモリ使用量の最大は \\schema{value:serverSampledUsage.peakMemoryMebibytes} MiB である。"
     },
     {
       "id": "T09",
@@ -209,7 +272,8 @@
         "reliesOnLlmJudgement": [
           "R083"
         ]
-      }
+      },
+      "sentence": "プロンプトのフォルダに書いた関数は scigym\\_once.create\\_prompt だけで、書いたファイルは \\schema{value:observedPromptWrites.scigym_once.create_prompt} 個であり、宣言したひな形と比べたプロンプト \\schema{value:promptTemplateCheck.promptCount} 個のうち、合わないものは \\schema{value:promptTemplateCheck.mismatchedPromptCount} 個である。"
     },
     {
       "id": "T10",
@@ -235,7 +299,8 @@
         "reliesOnLlmJudgement": [
           "R097"
         ]
-      }
+      },
+      "sentence": "LLM の呼び出しは \\schema{value:llmExchangeCheck.requestCount} 回で、失敗した呼び出しは \\schema{value:llmExchangeCheck.failedCount} 回である。"
     },
     {
       "id": "T11",
@@ -261,7 +326,8 @@
         "reliesOnLlmJudgement": [
           "R097"
         ]
-      }
+      },
+      "sentence": "レスポンスに載るモデルの名前は \\schema{value:llmExchangeCheck.responseModels.0} だけで、リクエストの欄の値は、max\\_tokens が \\schema{value:llmExchangeCheck.requestSettings.max_tokens}、min\\_p が \\schema{value:llmExchangeCheck.requestSettings.min_p}、model が \\schema{value:llmExchangeCheck.requestSettings.model}、repeat\\_penalty が \\schema{value:llmExchangeCheck.requestSettings.repeat_penalty}、seed が \\schema{value:llmExchangeCheck.requestSettings.seed}、temperature が \\schema{value:llmExchangeCheck.requestSettings.temperature}、top\\_k が \\schema{value:llmExchangeCheck.requestSettings.top_k}、top\\_p が \\schema{value:llmExchangeCheck.requestSettings.top_p} で、ほかの欄は無い。"
     },
     {
       "id": "T12",
@@ -287,7 +353,8 @@
         "reliesOnLlmJudgement": [
           "R097"
         ]
-      }
+      },
+      "sentence": "レスポンスごとに推論サーバーが使ったシードは 137 個あり、どれも 0 で、推論サーバーが応答に載せた版は、どれも b12977-1579b0254 である。"
     },
     {
       "id": "T13",
@@ -311,7 +378,8 @@
         "reliesOnLlmJudgement": [
           "R119"
         ]
-      }
+      },
+      "sentence": "提出は \\schema{value:submissionCheck.submissionCount} 件で、そのうち空の提出は \\schema{value:submissionCheck.emptyCount} 件である。"
     },
     {
       "id": "T14",
@@ -324,7 +392,8 @@
       "result": {
         "status": "unverified",
         "reason": "値が取れない: evaluateCodeJudgement（スキーマに、検証済みの値が無い）"
-      }
+      },
+      "sentence": "問題ごとの STE は 137 個あり、どれも 1 で、提出を採点できた問題は無い。"
     },
     {
       "id": "T15",
@@ -341,7 +410,8 @@
         "reliesOnLlmJudgement": [
           "R151"
         ]
-      }
+      },
+      "sentence": "本番の実行は \\schema{value:experimentRunCount} 回で、問題ごとの STE は 137 個あり、実験コードが出力した STE の単純平均は \\schema{value:outputMeanError} である。"
     },
     {
       "id": "T16",
@@ -354,7 +424,8 @@
       "result": {
         "status": "unverified",
         "reason": "値が取れない: agentLogCheck（スキーマに、検証済みの値が無い）、userGithubCommits（スキーマに、検証済みの値が無い）"
-      }
+      },
+      "sentence": "引用する研究は \\schema{value:citedStudyCheck.source} である。"
     },
     {
       "id": "T17",
@@ -368,7 +439,8 @@
       "result": {
         "status": "unverified",
         "reason": "値が取れない: agentLogCheck（スキーマに、検証済みの値が無い）、userGithubCommits（スキーマに、検証済みの値が無い）"
-      }
+      },
+      "sentence": "引用する研究のスキーマから読んだ、STE の単純平均の値は \\schema{value:citedStudyCheck.value} である。"
     },
     {
       "id": "T18",
@@ -386,7 +458,8 @@
           "R003_axiom",
           "R004_axiom"
         ]
-      }
+      },
+      "sentence": "宣言を、引用する研究の宣言と比べて、違った番号は L01、C07、C08、C09、C13、C14、C15、P01 である。"
     },
     {
       "id": "T19",
@@ -404,7 +477,8 @@
           "R003_axiom",
           "R004_axiom"
         ]
-      }
+      },
+      "sentence": "実験コードを、引用する研究の実験コードと比べて、違った番号は C08 だけである。"
     },
     {
       "id": "T20",
@@ -437,7 +511,8 @@
           "R119",
           "R151"
         ]
-      }
+      },
+      "sentence": "実験コードが出力した STE の単純平均は、引用する研究の STE の単純平均より小さい。"
     },
     {
       "id": "T21",
@@ -470,7 +545,8 @@
           "R119",
           "R151"
         ]
-      }
+      },
+      "sentence": "実験コードが出力した STE の単純平均は、引用する研究の STE の単純平均と等しい。"
     }
   ]
 }

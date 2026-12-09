@@ -1,5 +1,5 @@
 name: build_target_paper
-# ターゲット主張から組む論文（paper/target/）。正式の論文（paper/main.tex）のビルド build_paper.yml とは別にする。論文の検証は、build_paper.yml の run を読むため
+# ターゲット主張から組む論文（paper/target/。ファイルは、ここで formal/target_claims.json から作る）。正式の論文（paper/main.tex）のビルド build_paper.yml とは別にする。論文の検証は、build_paper.yml の run を読むため
 
 on:
   workflow_dispatch:
@@ -9,7 +9,7 @@ permissions:
 
 env:
   # 検証機構。commit で指す
-  VERIFICATION: git+https://github.com/auto-res2/formal-first-verification@7722d60748c1fd6ca86f4a78ba89db125636ca13
+  VERIFICATION: git+https://github.com/auto-res2/formal-first-verification@0b6996449b35594e04159da38ee6948fdbd274c3
 
 jobs:
   build:
@@ -21,10 +21,12 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends texlive-lang-japanese texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended fonts-ipaexfont
-      # 埋め込みの定義は、この commit のスキーマ（formal/claims.json）から作る
-      - run: uv run --no-project --python 3.13 --with "$VERIFICATION" python -m formal_first_verification paper_values paper/target/main.tex paper/target/values.tex
-      # 開発用の版（文の番号と、真のターゲット主張に当たらない文の色分け）。色は formal/target_claims.json の判定で決まる
-      - run: uv run --no-project --python 3.13 --with "$VERIFICATION" python -m formal_first_verification paper_review_view paper/target/main.tex paper/target/review.tex
+      # 論文には、Lean で真になり、文の照合が same のターゲット主張の文だけが出る。開発用の版は、すべての文に番号と、証明のツリーへのリンクが付く
+      - run: |
+          mkdir -p paper/target
+          uv run --no-project --python 3.13 --with "$VERIFICATION" python -m formal_first_verification target_paper paper/target/main.tex paper/target/review.tex
+      # 埋め込みの定義は、この commit のスキーマ（formal/claims.json）から作る。開発用の版は、論文の文をすべて含む
+      - run: uv run --no-project --python 3.13 --with "$VERIFICATION" python -m formal_first_verification paper_values paper/target/review.tex paper/target/values.tex
       - name: PDF をビルドする
         working-directory: paper/target
         run: |

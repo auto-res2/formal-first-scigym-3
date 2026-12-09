@@ -8,7 +8,7 @@ permissions:
 
 env:
   # 検証機構。commit で指す
-  VERIFICATION: git+https://github.com/auto-res2/formal-first-verification@8a35b4592273914ad8ddd37286fb240f6805d16b
+  VERIFICATION: git+https://github.com/auto-res2/formal-first-verification@0b6996449b35594e04159da38ee6948fdbd274c3
 
 jobs:
   verify:
@@ -23,8 +23,12 @@ jobs:
       - name: Mathlib のビルド済みのファイルを取得する
         run: lake exe cache get
         working-directory: formal/lean
-      # ターゲット主張（formal/target_claims.json）を、スキーマ（formal/claims.json）にある検証済みの値で判定する。検証器には問い合わせない
+      # ターゲット主張（formal/target_claims.json）を、スキーマ（formal/claims.json）にある検証済みの値で判定する。検証器には問い合わせない。
+      # 文（sentence）が内容の式の言うことだけを言っているかは、LLM が照らす（sentence_check_model）
       - run: uv run --no-project --python 3.13 --with "$VERIFICATION" python -m formal_first_verification verify_target_claims
+        env:
+          RIKYU_API_KEY: ${{ secrets.RIKYU_API_KEY }}
+          VERCEL_AI_GATEWAY_API_KEY: ${{ secrets.VERCEL_AI_GATEWAY_API_KEY }}
       - if: always()
         uses: actions/upload-artifact@v4
         with:
