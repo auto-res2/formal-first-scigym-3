@@ -9,7 +9,7 @@ permissions:
 
 env:
   # 検証機構。commit で指す
-  VERIFICATION: git+https://github.com/auto-res2/formal-first-verification@0b6996449b35594e04159da38ee6948fdbd274c3
+  VERIFICATION: git+https://github.com/auto-res2/formal-first-verification@fc660c771c1a7028281ce70a3e1284bdde3adaf2
 
 jobs:
   build:
@@ -21,7 +21,7 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends texlive-lang-japanese texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended fonts-ipaexfont
-      # 論文には、Lean で真になり、文の照合が same のターゲット主張の文だけが出る。開発用の版は、すべての文に番号と、証明のツリーへのリンクが付く
+      # 論文には、真のターゲット主張の文と、検証不能のターゲット主張の文が出る。開発用の版は、真の文に証明のツリーへのリンク、検証不能の文に赤と理由が付く
       - run: |
           mkdir -p paper/target
           uv run --no-project --python 3.13 --with "$VERIFICATION" python -m formal_first_verification target_paper paper/target/main.tex paper/target/review.tex

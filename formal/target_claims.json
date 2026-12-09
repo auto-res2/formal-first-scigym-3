@@ -3,24 +3,36 @@
     "title": "小さな言語モデルによる SBML の反応の復元: プロンプトに答えの形の指示と例を足す手法",
     "sections": [
       {
+        "heading": "はじめに",
+        "targets": [
+          "T22"
+        ]
+      },
+      {
         "heading": "計算環境",
         "targets": [
+          "TC02",
           "T01",
           "T02",
+          "TC03",
           "T03"
         ]
       },
       {
         "heading": "データとモデル",
         "targets": [
+          "TC04",
           "T04",
+          "TC05",
           "T05",
+          "TC06",
           "T06"
         ]
       },
       {
         "heading": "推論サーバー",
         "targets": [
+          "TC07",
           "T07",
           "T08"
         ]
@@ -28,7 +40,9 @@
       {
         "heading": "プロンプトと LLM の呼び出し",
         "targets": [
+          "TC08",
           "T09",
+          "TC09",
           "T10",
           "T11",
           "T12"
@@ -37,18 +51,25 @@
       {
         "heading": "提出と評価",
         "targets": [
+          "TC10",
           "T13",
+          "TC11",
           "T14",
+          "TC12",
           "T15"
         ]
       },
       {
         "heading": "引用する研究との比較",
         "targets": [
+          "TC13",
           "T16",
+          "TC14",
           "T17",
+          "TC15",
           "T20",
-          "T21"
+          "T21",
+          "TC01"
         ]
       }
     ]
@@ -547,6 +568,71 @@
         ]
       },
       "sentence": "実験コードが出力した STE の単純平均は、引用する研究の STE の単純平均と等しい。"
+    },
+    {
+      "id": "T22",
+      "unverifiable": "研究の目的の説明で、検証する値が無い",
+      "sentence": "本研究では、小さな言語モデルに、SBML のモデルから除いた反応を答えさせるとき、プロンプトに、答えの形の指示と例を足す手法を試す。"
+    },
+    {
+      "id": "TC02",
+      "sentence": "計算環境は、宣言したもの（OS \\schema{declared:C02.osName} \\schema{declared:C02.osVersion}、CPU \\schema{declared:C02.cpuModel}、論理 CPU \\schema{declared:C02.logicalCpuCount} 個、メモリ \\schema{declared:C02.memoryGibibytes} GiB、GPU なし、\\schema{declared:C02.nodeCount} 台）と同じだった。"
+    },
+    {
+      "id": "TC03",
+      "sentence": "実験の処理系 \\schema{declared:C03.language} と、依存ライブラリの名前と版、git から入れたライブラリ、実行したコマンドと環境変数は、宣言したものと同じだった。"
+    },
+    {
+      "id": "TC04",
+      "sentence": "ダウンロードしたデータセットのファイルの場所とチェックサムは、宣言したものと同じで、項目の数も宣言と同じで、どの項目も、宣言した項目のどれかと同じだった。"
+    },
+    {
+      "id": "TC05",
+      "sentence": "データセットを読み込む工程は、agent のログが無く、検証できなかった。"
+    },
+    {
+      "id": "TC06",
+      "sentence": "ダウンロードしたモデルのファイルの場所とチェックサムは、宣言したものと同じだった。"
+    },
+    {
+      "id": "TC07",
+      "sentence": "推論サーバーは、宣言したチェックサムのアーカイブのものを、宣言したコマンドと並列数で動かし、コンテキスト長 \\schema{declared:C07.contextLength} と、リクエストの同時処理数 \\schema{declared:C07.concurrentRequestCount} は、宣言と同じだった。推論サーバーが読み込んだモデルのチェックサムは、ダウンロードしたモデルのものと同じで、どのレスポンスも途中で切れておらず、キャッシュから使ったトークンは無かった。"
+    },
+    {
+      "id": "TC08",
+      "sentence": "プロンプトのひな形と、データを入れる印 \\schema{declared:C08.placeholder} は、宣言したものと同じで、ひな形と合わないプロンプトは無く、プロンプトのフォルダに書いた関数とファイルの数は、宣言と同じだった。"
+    },
+    {
+      "id": "TC09",
+      "sentence": "LLM の呼び出しは、宣言した宛先に、宣言したリクエストの欄の値で送り、呼び出しの数、レスポンスに載るモデルの名前 \\schema{declared:C09.responseModel}、サンプリングの設定値、シード \\schema{declared:C09.seed}、推論サーバーの版 \\schema{declared:C09.serverVersion} は、宣言と同じだった。"
+    },
+    {
+      "id": "TC10",
+      "sentence": "提出の数は、宣言した \\schema{declared:C10.submissionCount} 件で、どの提出も、空か、どの行もレスポンスか入力にあるものだった。"
+    },
+    {
+      "id": "TC11",
+      "sentence": "評価を書いた問題の数は、宣言した問題の数 \\schema{declared:C11.problemCount} と同じで、採点できなかった提出の STE は、宣言した値 \\schema{declared:C11.invalidSubmissionError} だった。"
+    },
+    {
+      "id": "TC12",
+      "sentence": "本番の実行の回数は、宣言した \\schema{declared:C12.runCount} 回で、集計した STE の数は、宣言した \\schema{declared:C12.valueCount} 個だった。"
+    },
+    {
+      "id": "TC13",
+      "sentence": "引用する研究を取得する工程は、agent のログが無く、検証できなかった。"
+    },
+    {
+      "id": "TC14",
+      "sentence": "引用する研究のスキーマから読んだ値は、変数 \\schema{declared:C14.valueVariable}（\\schema{declared:C14.meaning}）の、本番の検証の値で、宣言と同じだった。その値を出した工程の主張 \\schema{declared:C14.claim} は、引用する研究で真である。"
+    },
+    {
+      "id": "TC15",
+      "sentence": "比べる数の条件に当たる宣言（データ、評価器、指標）は、引用する研究と、宣言でも実験コードでも違わず、引用する研究と違った宣言と実験コードは、どれも、違うと宣言したものだった。"
+    },
+    {
+      "id": "TC01",
+      "sentence": "このため、メインの主張（この研究の STE の単純平均が、引用する研究のものより小さいこと）は、検証できなかった。"
     }
   ]
 }
