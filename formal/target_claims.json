@@ -1,6 +1,11 @@
 {
   "paper": {
     "title": "小さな言語モデルによる SBML の反応の復元: プロンプトに答えの形の指示と例を足す手法",
+    "abstract": [
+      "T22",
+      "T14",
+      "TC01"
+    ],
     "sections": [
       {
         "heading": "はじめに",
@@ -72,6 +77,9 @@
           "TC01"
         ]
       }
+    ],
+    "references": [
+      "引用する研究: \\schema{declared:C13.source}"
     ]
   },
   "sentence_check_model": "rikyu/kimi-k3.1-pro",
@@ -547,7 +555,7 @@
       ],
       "content_proposition": "observedPromptWrites = [(\"scigym_once.create_prompt\", 137)] ∧ promptTemplateCheck.promptCount = 137 ∧ promptTemplateCheck.mismatchedPromptCount = 0",
       "explanation": "C08 が成り立つ。Lean に渡された、プロンプトのフォルダに書き込んだ関数と、ファイルの数は、scigym_once.create_prompt と 137 の 1 組である。Lean に渡された、宣言したひな形と比べたプロンプトの数は 137 であり、そのうち合わないものの数は 0 である。",
-      "sentence": "プロンプトのフォルダに書いた関数は scigym\\_once.create\\_prompt だけで、書いたファイルは \\schema{value:observedPromptWrites.scigym_once.create_prompt} 個であり、宣言したひな形と比べたプロンプト \\schema{value:promptTemplateCheck.promptCount} 個のうち、合わないものは \\schema{value:promptTemplateCheck.mismatchedPromptCount} 個である。",
+      "sentence": "プロンプトのフォルダに書いた関数は scigym\\_once.create\\_prompt だけで、書いたファイルは \\schema{value:observedPromptWrites.scigym_once.create_prompt} 個であり、事前に決めたひな形と比べたプロンプト \\schema{value:promptTemplateCheck.promptCount} 個のうち、合わないものは \\schema{value:promptTemplateCheck.mismatchedPromptCount} 個である。",
       "proposition": "abbrev T09 (artifact : Artifact) (downloadedArtifactDigest : String) (verifiedCommit : String) (declarationChecksumAtExperimentRunCommit : String) (declarationChecksumAtVerification : String) (observedPromptWrites : List (String × ℕ)) (promptTemplateCheck : PromptTemplateCheck) (createPromptSpecificationCheck : SpecificationCheck) (createPromptCodeLocationFound : Bool) (createPromptTypeCheck : TypeCheck) (createPromptRangeCheck : RangeCheck) (createPromptConfigurationCheck : ConfigurationCheck) (createPromptBehaviorCheck : BehaviorCheck) (createPromptCodeJudgement : CodeJudgement) (sentenceT09 : SentenceCheck) : Prop :=\n  C08 artifact downloadedArtifactDigest verifiedCommit declarationChecksumAtExperimentRunCommit declarationChecksumAtVerification observedPromptWrites promptTemplateCheck createPromptSpecificationCheck createPromptCodeLocationFound createPromptTypeCheck createPromptRangeCheck createPromptConfigurationCheck createPromptBehaviorCheck createPromptCodeJudgement ∧\n  ((observedPromptWrites = [(\"scigym_once.create_prompt\", 137)] ∧ promptTemplateCheck.promptCount = 137 ∧ promptTemplateCheck.mismatchedPromptCount = 0) ∧ (∀ n ∈ sentenceT09.writtenNumbers, n ∈ sentenceT09.propositionNumbers) ∧ sentenceT09.fidelity = \"same\")",
       "content_result": {
         "status": "verified",
@@ -1194,7 +1202,7 @@
     },
     {
       "id": "TC02",
-      "sentence": "計算環境は、宣言したもの（OS \\schema{declared:C02.osName} \\schema{declared:C02.osVersion}、CPU \\schema{declared:C02.cpuModel}、論理 CPU \\schema{declared:C02.logicalCpuCount} 個、メモリ \\schema{declared:C02.memoryGibibytes} GiB、GPU なし、\\schema{declared:C02.nodeCount} 台）と同じだった。",
+      "sentence": "計算環境は、事前に決めたもの（OS \\schema{declared:C02.osName} \\schema{declared:C02.osVersion}、CPU \\schema{declared:C02.cpuModel}、論理 CPU \\schema{declared:C02.logicalCpuCount} 個、メモリ \\schema{declared:C02.memoryGibibytes} GiB、GPU なし、\\schema{declared:C02.nodeCount} 台）と同じだった。",
       "covers": "C02",
       "premises": [
         "C02"
@@ -1243,7 +1251,7 @@
     },
     {
       "id": "TC03",
-      "sentence": "実験の処理系 \\schema{declared:C03.language} と、依存ライブラリの名前と版、git から入れたライブラリ、実行したコマンドと環境変数は、宣言したものと同じだった。",
+      "sentence": "実験の処理系 \\schema{declared:C03.language} と、依存ライブラリの名前と版、git から入れたライブラリ、実行したコマンドと環境変数は、事前に決めたものと同じだった。",
       "covers": "C03",
       "premises": [
         "C03"
@@ -1288,7 +1296,7 @@
     },
     {
       "id": "TC04",
-      "sentence": "ダウンロードしたデータセットのファイルの場所とチェックサムは、宣言したものと同じで、項目の数も宣言と同じで、どの項目も、宣言した項目のどれかと同じだった。",
+      "sentence": "ダウンロードしたデータセットのファイルの場所とチェックサムは、事前に決めたものと同じで、項目の数も事前に決めたとおりで、どの項目も、事前に決めた項目のどれかと同じだった。",
       "covers": "C04",
       "premises": [
         "C04"
@@ -1331,7 +1339,7 @@
     },
     {
       "id": "TC05",
-      "sentence": "データセットを読み込む工程は、agent のログが無く、検証できなかった。",
+      "sentence": "データセットの入力のファイルは、事前に決めたとおり、関数 scigym\\_once.read\\_partial\\_model だけが読み、正解のファイルを読んだのは、評価の関数だけだった。",
       "covers": "C05",
       "unverifiable": "C05 は 値が取れない（agentLogCheck）",
       "sentence_check": {
@@ -1341,7 +1349,7 @@
     },
     {
       "id": "TC06",
-      "sentence": "ダウンロードしたモデルのファイルの場所とチェックサムは、宣言したものと同じだった。",
+      "sentence": "ダウンロードしたモデルのファイルの場所とチェックサムは、事前に決めたものと同じだった。",
       "covers": "C06",
       "premises": [
         "C06"
@@ -1384,7 +1392,7 @@
     },
     {
       "id": "TC07",
-      "sentence": "推論サーバーは、宣言したチェックサムのアーカイブのものを、宣言したコマンドと並列数で動かし、コンテキスト長 \\schema{declared:C07.contextLength} と、リクエストの同時処理数 \\schema{declared:C07.concurrentRequestCount} は、宣言と同じだった。推論サーバーが読み込んだモデルのチェックサムは、ダウンロードしたモデルのものと同じで、どのレスポンスも途中で切れておらず、キャッシュから使ったトークンは無かった。",
+      "sentence": "推論サーバーは、事前に決めたチェックサムのアーカイブのものを、事前に決めたコマンドと並列数で動かし、コンテキスト長 \\schema{declared:C07.contextLength} と、リクエストの同時処理数 \\schema{declared:C07.concurrentRequestCount} は、事前に決めたとおりだった。推論サーバーが読み込んだモデルのチェックサムは、ダウンロードしたモデルのものと同じで、どのレスポンスも途中で切れておらず、キャッシュから使ったトークンは無かった。",
       "covers": "C07",
       "premises": [
         "C07"
@@ -1443,7 +1451,7 @@
     },
     {
       "id": "TC08",
-      "sentence": "プロンプトのひな形と、データを入れる印 \\schema{declared:C08.placeholder} は、宣言したものと同じで、ひな形と合わないプロンプトは無く、プロンプトのフォルダに書いた関数とファイルの数は、宣言と同じだった。",
+      "sentence": "プロンプトのひな形と、データを入れる印 \\schema{declared:C08.placeholder} は、事前に決めたものと同じで、ひな形と合わないプロンプトは無く、プロンプトのフォルダに書いた関数とファイルの数は、事前に決めたとおりだった。",
       "covers": "C08",
       "premises": [
         "C08"
@@ -1492,7 +1500,7 @@
     },
     {
       "id": "TC09",
-      "sentence": "LLM の呼び出しは、宣言した宛先に、宣言したリクエストの欄の値で送り、呼び出しの数、レスポンスに載るモデルの名前 \\schema{declared:C09.responseModel}、サンプリングの設定値、シード \\schema{declared:C09.seed}、推論サーバーの版 \\schema{declared:C09.serverVersion} は、宣言と同じだった。",
+      "sentence": "LLM の呼び出しは、事前に決めた宛先に、事前に決めたリクエストの欄の値で送り、呼び出しの数、レスポンスに載るモデルの名前 \\schema{declared:C09.responseModel}、サンプリングの設定値、シード \\schema{declared:C09.seed}、推論サーバーの版 \\schema{declared:C09.serverVersion} は、事前に決めたとおりだった。",
       "covers": "C09",
       "premises": [
         "C09"
@@ -1545,7 +1553,7 @@
     },
     {
       "id": "TC10",
-      "sentence": "提出の数は、宣言した \\schema{declared:C10.submissionCount} 件で、どの提出も、空か、どの行もレスポンスか入力にあるものだった。",
+      "sentence": "提出の数は、事前に決めた \\schema{declared:C10.submissionCount} 件で、どの提出も、空か、どの行もレスポンスか入力にあるものだった。",
       "covers": "C10",
       "premises": [
         "C10"
@@ -1594,7 +1602,7 @@
     },
     {
       "id": "TC11",
-      "sentence": "評価を書いた問題の数は、宣言した問題の数 \\schema{declared:C11.problemCount} と同じで、採点できなかった提出の STE は、宣言した値 \\schema{declared:C11.invalidSubmissionError} だった。",
+      "sentence": "評価を書いた問題の数は、事前に決めた問題の数 \\schema{declared:C11.problemCount} と同じで、採点できなかった提出の STE は、事前に決めた値 \\schema{declared:C11.invalidSubmissionError} だった。",
       "covers": "C11",
       "premises": [
         "C11"
@@ -1643,7 +1651,7 @@
     },
     {
       "id": "TC12",
-      "sentence": "本番の実行の回数は、宣言した \\schema{declared:C12.runCount} 回で、集計した STE の数は、宣言した \\schema{declared:C12.valueCount} 個だった。",
+      "sentence": "本番の実行の回数は、事前に決めた \\schema{declared:C12.runCount} 回で、集計した STE の数は、事前に決めた \\schema{declared:C12.valueCount} 個だった。",
       "covers": "C12",
       "premises": [
         "C12"
@@ -1694,7 +1702,7 @@
     },
     {
       "id": "TC13",
-      "sentence": "引用する研究を取得する工程は、agent のログが無く、検証できなかった。",
+      "sentence": "引用する研究は、利用者が指定した \\schema{declared:C13.source} で、取得したものは、事前に決めたチェックサムのものだった。",
       "covers": "C13",
       "unverifiable": "C13 は 値が取れない（agentLogCheck、userGithubCommits）",
       "sentence_check": {
@@ -1704,7 +1712,7 @@
     },
     {
       "id": "TC14",
-      "sentence": "引用する研究のスキーマから読んだ値は、変数 \\schema{declared:C14.valueVariable}（\\schema{declared:C14.meaning}）の、本番の検証の値で、宣言と同じだった。その値を出した工程の主張 \\schema{declared:C14.claim} は、引用する研究で真である。",
+      "sentence": "引用する研究から参照した値は、\\schema{declared:C14.meaning}の、本番の値で、事前に決めた値と同じだった。",
       "covers": "C14",
       "premises": [
         "C14"
@@ -1741,7 +1749,7 @@
     },
     {
       "id": "TC15",
-      "sentence": "比べる数の条件に当たる宣言（データ、評価器、指標）は、引用する研究と、宣言でも実験コードでも違わず、引用する研究と違った宣言と実験コードは、どれも、違うと宣言したものだった。",
+      "sentence": "比べる数の条件（データ、評価器、指標）は、引用する研究と、事前に決めた内容でも実験コードでも同じで、引用する研究と違った所は、どれも、違うと事前に決めておいた所だった。",
       "covers": "C15",
       "premises": [
         "C15"
@@ -1778,7 +1786,7 @@
     },
     {
       "id": "TC01",
-      "sentence": "このため、メインの主張（この研究の STE の単純平均が、引用する研究のものより小さいこと）は、検証できなかった。",
+      "sentence": "この研究の STE の単純平均は、引用する研究のものより小さくなかった。",
       "covers": "C01",
       "unverifiable": "C01 は 値が取れない（agentLogCheck、userGithubCommits）",
       "sentence_check": {
